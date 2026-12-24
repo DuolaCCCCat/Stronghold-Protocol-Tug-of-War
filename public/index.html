@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN" class="rb-page">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#0c0f0e" />
+  <meta name="color-scheme" content="dark" />
+  <meta name="format-detection" content="telephone=no" />
+  <!-- "Add to Home Screen" (iOS / Android) opens full screen without browser bars -->
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="卫戍协议：拉锯战" />
+  <meta name="description" content="卫戍协议：拉锯战 · 网页联机复刻（非官方同人作品）" />
+  <link rel="manifest" href="/rb/manifest.webmanifest" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/rb/icons/app-192.png" />
+    <link rel="apple-touch-icon" href="/rb/icons/apple-touch-icon.png" />
+    <title>卫戍协议：拉锯战</title>
+
+  <!-- Web fonts: never render-blocking (LAN/offline play must still start); system fallbacks in theme.css. -->
+  <!-- Self-hosted Bender / Novecento (provided by the assets pipeline). -->
+  <link rel="stylesheet" href="/fonts/fonts.css" />
+
+  <link rel="stylesheet" href="/css/theme.css" />
+  <link rel="stylesheet" href="/css/components.css" />
+  <link rel="stylesheet" href="/css/screens/lobby.css" />
+  <link rel="stylesheet" href="/css/devices.css" />
+
+  <link rel="stylesheet" href="/rb/styles/rb_theme.css" />
+  <link rel="stylesheet" href="/rb/lobby.css" />
+  <script type="importmap">
+    { "imports": { "preact": "/vendor/preact.module.js", "preact/hooks": "/vendor/hooks.module.js", "htm": "/vendor/htm.module.js" } }
+  </script>
+  <link rel="modulepreload" href="/vendor/preact.module.js" />
+  <link rel="modulepreload" href="/vendor/hooks.module.js" />
+  <link rel="modulepreload" href="/vendor/htm.module.js" />
+  <link rel="modulepreload" href="/rb/Alliance.js" />
+  <link rel="prefetch" href="/vendor/pixi.min.js" as="script" />
+  <link rel="prefetch" href="/vendor/pixi-spine.js" as="script" />
+</head>
+<body>
+  <div id="app"></div>
+
+  <div id="boot" class="boot" hidden aria-hidden="true">
+    <div class="boot__inner">
+      <div class="boot__hex"></div>
+      <div id="boot-err" class="boot__err"></div>
+    </div>
+  </div>
+
+  <div class="rotate-hint" role="alert">
+    <div class="rotate-hint__phone"></div>
+    <div class="rotate-hint__title">请将设备横屏</div>
+    <div>卫戍协议：拉锯战 需要横屏显示以获得完整体验</div>
+    <div class="rotate-hint__micro">ROTATE DEVICE</div>
+  </div>
+
+  <noscript><p style="color:#c3cbc7;text-align:center;padding:40px">需要启用 JavaScript 才能运行本游戏。</p></noscript>
+
+  <script type="module" src="/rb/Alliance.js" id="sp-main"></script>
+
+</body>
+</html>

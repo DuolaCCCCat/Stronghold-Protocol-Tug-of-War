@@ -1,0 +1,17 @@
+{
+  "id": "/",
+  "name": "卫戍协议：拉锯战",
+  "short_name": "卫戍协议：拉锯战",
+  "lang": "zh-CN",
+  "start_url": "/",
+  "scope": "/",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#0a0e14",
+  "theme_color": "#0a0e14",
+  "icons": [
+    { "src": "/rb/icons/app-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/rb/icons/app-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/rb/icons/app-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

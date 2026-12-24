@@ -1,0 +1,92 @@
+/* SettingsBrowser uses the same markup as the shared settings dialog. */
+.settings-modal { width: 8.6rem; display: flex; flex-direction: column; gap: 0.14rem; }
+.settings-modal :is(.modal__body, .settings-browser, .settings-layout, .settings-content) { min-width: 0; min-height: 0; }
+.settings-modal .modal__body { display: grid; }
+.settings-browser { display: grid; grid-template-rows: auto minmax(0, 1fr); gap: 0.14rem; }
+.settings-search, .settings-search__field { gap: 0.08rem; min-width: 0; }
+.settings-search__field {
+  flex: 1;
+  background: #070e1866;
+  padding: 0 0.12rem;
+  border: var(--line);
+  border-radius: var(--md);
+  color: var(--muted);
+}
+.settings-search__field:focus-within { border-color: var(--mint); }
+.settings-search input {
+  user-select: text;
+  background: transparent;
+  color: var(--text);
+  padding: 0.1rem 0;
+  flex: 1;
+  min-width: 0;
+  border: none;
+  outline: none;
+}
+.settings-search input::-webkit-search-cancel-button { display: none; }
+.settings-layout { display: grid; grid-template-columns: 1.8rem minmax(0, 1fr); gap: 0.16rem; height: min(58dvh, 6.15rem); }
+.settings-nav, .settings-content { overflow: auto; overscroll-behavior: contain; }
+.settings-nav__item {
+  width: 100%;
+  padding: 0.12rem;
+  text-align: left;
+  gap: 0.12rem;
+  border-color: transparent;
+  margin-bottom: 0.06rem;
+  background: transparent;
+  border-radius: var(--md);
+}
+.settings-nav__index { color: var(--muted); font-size: .85em; }
+.settings-modal .is-on { color: var(--mint); background-color: #76efd015; border-color: #76efd040; }
+.settings-modal .micro { display: block; font-size: 0.1rem; letter-spacing: .09em; color: var(--muted); margin-top: 3px; }
+.settings-search__status:empty { display: none; }
+.settings-category__title { margin: 0.14rem 0 0.07rem; color: var(--mint); }
+.settings-entry { border-radius: var(--md); background: var(--surface); padding: 0.16rem; margin-bottom: 0.09rem; }
+.set-hint { font-size: .88em; margin: 0.09rem 0 0; }
+.set-row { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 0.12rem; }
+.set-row:has(.set-range) { grid-template-columns: 1fr 1.35fr 3em; }
+.set-row__label { font-weight: 600; }
+.set-row__label svg { margin-right: 0.05rem; }
+.set-seg { flex-wrap: wrap; gap: 4px; }
+.set-seg button { font-size: .95em; padding: 0.07rem 0.1rem; }
+.set-toggle { gap: 0.1rem; background: transparent; border: none; }
+.set-toggle i {
+  width: 0.42rem;
+  height: 0.24rem;
+  padding: 3px;
+  border-radius: var(--pill);
+  background: #596879;
+}
+.set-toggle i::after {
+  content: '';
+  display: block;
+  width: 0.18rem;
+  height: 0.18rem;
+  background: white;
+  border-radius: 50%;
+  transition: transform .16s;
+}
+.set-toggle.is-on i { background: var(--mint); }
+.set-toggle.is-on i::after { background: #13382e; transform: translateX(0.18rem); }
+.set-range {
+  appearance: none;
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+  height: 0.28rem;
+  background: linear-gradient(to right, var(--mint) var(--pct), #ffffff25 var(--pct)) center / 100% 0.05rem no-repeat;
+  accent-color: var(--mint);
+  border: none;
+  cursor: pointer;
+}
+.set-range::-webkit-slider-thumb {
+  appearance: none;
+  background: var(--mint);
+  border-radius: 50%;
+  width: 0.17rem;
+  height: 0.17rem;
+  box-shadow: 0 0 0.12rem #76efd057;
+}
+.set-row__val { text-align: right; color: var(--mint); }
+
+.settings-modal :is(.set-toggle, .set-seg) { display: flex; align-items: center; }

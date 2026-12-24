@@ -1,0 +1,47 @@
+{
+  "name": "stronghold-protocol-tug-of-war",
+  "version": "0.1.0",
+  "private": true,
+  "description": "卫戍协议：拉锯战（Stronghold Protocol: Tug of War）· 非官方同人联机对战",
+  "license": "GPL-3.0-or-later",
+  "homepage": "https://github.com/DuolaCCCCat/Stronghold-Protocol-Tug-of-War#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DuolaCCCCat/Stronghold-Protocol-Tug-of-War.git"
+  },
+  "bugs": {
+    "url": "https://github.com/DuolaCCCCat/Stronghold-Protocol-Tug-of-War/issues"
+  },
+  "keywords": ["arknights", "tug-of-war", "pvp", "auto-battler", "browser-game", "fan-game"],
+  "type": "module",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "vendor": "node tools/vendor.mjs",
+    "postinstall": "node tools/vendor.mjs",
+    "assets": "node tools/vendor.mjs && node tools/fetch-assets.mjs",
+    "setup": "node tools/setup.mjs",
+    "doctor": "node tools/doctor.mjs",
+    "package": "node tools/package.mjs",
+    "package:lite": "node tools/package.mjs --lite",
+    "launch": "node scripts/launch.mjs",
+    "build:rb": "node tools/build-data.mjs --rb-economy && node tools/build-rb-units.mjs && node tools/rb-catalog.mjs",
+    "test": "node --test \"tools/rb*.test.mjs\" \"test/*.test.js\" && node tools/check-rb-attack-fx.mjs && node tools/check-rb-crowd.mjs && node tools/i18n.mjs check --all --strict && node tools/i18n.mjs check --all --strict public/rb shared"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "htm": "^3.1.1",
+    "pixi-spine": "^4.0.6",
+    "pixi.js": "^7.4.2",
+    "preact": "^10.29.8",
+    "three": "^0.186.1",
+    "ws": "^8.22.0",
+    "acorn": "8.18.0",
+    "@pixi/core": "7.4.3",
+    "@pixi-spine/base": "4.0.6",
+    "@pixi-spine/runtime-3.8": "4.0.6"
+  }
+}

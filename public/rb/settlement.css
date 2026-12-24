@@ -1,0 +1,211 @@
+.settlement {
+  position: fixed; inset: 0; overflow: hidden; height: 100dvh;
+  --tone: var(--mint);
+  background: radial-gradient(ellipse at 25% -15%, #15535366, transparent 47%),
+    radial-gradient(ellipse at 94% 63%, #682b3529, transparent 55%),
+    linear-gradient(#ffffff04 1px, transparent 1px) 0 0/.36rem .36rem,
+    linear-gradient(90deg,#ffffff04 1px, transparent 1px) 0 0/.36rem .36rem, #090e15;
+  font-size: .17rem;
+}
+.settlement.loss { --tone: var(--rb-danger); background-color: #170f17; }
+.settle-page {
+  --pad: .26rem;
+  max-width: 20rem; height: 100%; margin: auto;
+  display: grid; grid-template: auto minmax(0,1fr) auto / minmax(0,1fr); gap: .16rem;
+  padding: max(var(--pad),env(safe-area-inset-top)) max(var(--pad),env(safe-area-inset-right))
+    max(var(--pad),env(safe-area-inset-bottom)) max(var(--pad),env(safe-area-inset-left));
+}
+.settle-head { display: grid; gap: .14rem; }
+.settle-line, .settle-legend, .settle-tags, .settle-id, .settle-stamps, .settle-trophy {
+  display: flex; align-items: center; gap: .14rem;
+}
+.settle-line, .settle-stamps { justify-content: space-between; }
+:is(.settle-ratio,.settle-trophy,.settle-card,.settle-table) {
+  border: 1px solid #ffffff21; border-radius: var(--lg); background: #121b25b8;
+  box-shadow: inset 0 1px #ffffff06, 0 .1rem .3rem #0002;
+}
+.settlement h1 { margin: 0 0 .12rem; font-size: .35rem; line-height: 1.1; letter-spacing: .04em; }
+.settlement h1 strong { font: 900 .56rem/1 var(--rb-font-mono); letter-spacing: .08em; color: var(--tone); }
+.settlement h1 span { color: #ffffff40; font-weight: 400; margin: 0 .08rem; }
+.settle-tags span, .settle-stamps span, .settle-badge, .settlement em {
+  font-size: .15rem; padding: .04rem .11rem; background: #ffffff0d; border-radius: .06rem;
+  font-style: normal; font-weight: 600;
+}
+.settle-tags span:last-child { color: var(--tone); }
+.settlement em { color: var(--mint); }
+.settlement .settle-trophy { width: 5.6rem; padding: .15rem .2rem; background: linear-gradient(105deg,#f5b94213,#141b24); }
+.settle-trophy > div { flex: 1; }
+.settle-trophy svg { fill: none; width: .56rem; height: .56rem; }
+.settle-trophy :is(strong:not(.settle-badge),svg,.earned) { color: var(--gold); }
+.settle-trophy strong:not(.settle-badge) { margin-left: auto; font: 800 .28rem var(--rb-font-mono); }
+.settle-trophy .settle-mix i { background: var(--rb-gold); }
+.settlement .BLUE { --team: var(--rb-blue); }
+.settlement .RED { --team: var(--rb-red); }
+.settle-ratio { padding: .12rem .22rem .08rem; }
+.settle-ratio .settle-line { flex-wrap: wrap; }
+.settle-ratio .settle-line > div { color: var(--team); font-weight: 700; }
+.settle-ratio b { color: white; padding: 0 .12rem; font: 750 .24rem var(--rb-font-mono); }
+.settle-ratio .RED { order: 1; }
+.settle-ratio small { letter-spacing: .14em; }
+.settle-mix { height: .08rem; background: #ffffff13; display: flex; border-radius: 1rem; overflow: hidden; margin: .1rem 0; }
+.settle-ratio .settle-mix { height: .12rem; gap: 3px; }
+.settle-legend { color: #cad4e1; gap: .24rem; font-size: .15rem; }
+.settle-legend i { display: inline-block; width: .11rem; height: .11rem; border-radius: .03rem; margin-right: .07rem; }
+.settlement nav button { margin-right: .08rem; padding: .1rem .23rem; font-weight: 650; }
+.settlement nav button[aria-pressed=true] { background: #2ce5b51c; border-color: #2ce5b57a; color: var(--mint); }
+.settle-stage { min-width: 0; min-height: 0; overflow: auto; }
+.settle-wall { display: grid; grid-template-columns: minmax(0,1fr) .55rem minmax(0,1fr); min-height: 100%; }
+.settle-wall > div { display: flex; gap: .14rem; min-width: 0; justify-content: center; }
+.settle-wall > .RED { grid-column: 3; grid-row: 1; }
+.settle-wall > b {
+  align-self: center; text-align: center; color: #b9c7d8; font: italic 800 .22rem var(--rb-font-mono);
+  background: linear-gradient(transparent,#ffffff29,transparent) center / 1px 100% no-repeat;
+  line-height: 1;
+}
+.settlement .settle-card {
+  flex: 1; min-width: 0; max-width: 5rem; position: relative; padding: 0; text-align: left;
+  overflow: hidden; border-top: .04rem solid var(--team); display: flex; flex-direction: column; align-items: stretch;
+  background: linear-gradient(150deg, color-mix(in srgb, var(--team) 25%, #111821), #0b1017);
+}
+@media (hover: hover) and (pointer: fine) {
+  .settlement .settle-card:hover { border-color: var(--team); transform: none; }
+}
+.settle-image { position: relative; flex: 1; min-height: .95rem; overflow: hidden; }
+.settle-art {
+  position: absolute; inset: 0; width: 100%; height: 100%;
+  object-fit: cover; object-position: center 18%; transition: transform 200ms var(--ease-out);
+}
+@media (hover: hover) and (pointer: fine) {
+  .settle-card:hover .settle-art { transform: scale(1.045); }
+}
+.settle-stamps { position: absolute; inset: .14rem .14rem auto; }
+.settle-stamps span { background: #08121ccf; margin-left: auto; }
+.settle-badge { font: italic 900 .16rem var(--rb-font-mono); background: var(--gold); color: #211705; }
+.settle-badge.SVP { background: #ceafff; color: #260c41; }
+.settle-data {
+  position: relative; padding: .16rem; background: linear-gradient(#101924ec,#0c131d 75%);
+  border-top: var(--line); backdrop-filter: blur(.14rem);
+}
+.settle-id { min-width: 0; gap: .1rem; }
+.settle-id img { width: .52rem; height: .52rem; border: var(--line); border-radius: var(--sm); object-fit: cover; object-position: center 20%; }
+.settle-id > div { min-width: 0; flex: 1; }
+.settle-id :is(b,small), .settle-tier span { display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.settle-data .settle-id { padding-bottom: .15rem; }
+.settle-data strong { font: 800 .28rem var(--rb-font-mono); }
+.settle-data .settle-line > b, .settle-link, .settle-table td:nth-child(4) { color: var(--team); }
+.settle-line > div > small { display: block; }
+.settle-data .settle-line > div:last-child { text-align: right; }
+.settle-tier { display: flex; align-items: center; gap: .08rem; font-size: .145rem; color: var(--muted); margin: .1rem 0; }
+.settle-tier span { color: var(--text); }
+.settle-link { text-align: center; border-top: var(--line); padding-top: .1rem; font-size: .15rem; }
+.settle-table { width: 100%; border-spacing: 0; white-space: nowrap; text-align: right; }
+.settle-table :is(th,td) { padding: .18rem .14rem; border-bottom: 1px solid #ffffff10; }
+.settle-table th { color: var(--muted); font-size: .15rem; }
+.settle-table :is(th,td):first-child { text-align: left; }
+.settle-table td:first-child { border-left: .05rem solid var(--team); }
+.settle-table td:nth-child(5) { width: 18%; min-width: 1.7rem; }
+.settle-table .settle-id { max-width: 2.45rem; }
+@media (hover: hover) and (pointer: fine) {
+  .settle-table tr:hover td { background: #ffffff08; }
+}
+.settle-table tbody { cursor: pointer; }
+.settle-table td:nth-child(7) { color: var(--rb-text-primary); }
+.settle-table td:nth-child(10) { color: var(--rb-text-primary); }
+.settlement footer { border-top: var(--line); padding-top: .21rem; color: #c4cede; }
+.settlement footer button { min-height: 44px; height: .56rem; padding: .15rem .26rem; font-weight: 650; }
+.settle-count { margin-right: auto; }
+.settlement footer button:last-child { width: 2.48rem; justify-content: center; }
+.settle-table th { position: sticky; top: 0; z-index: 1; background: #172331; }
+.settle-table tr > :first-child { position: sticky; left: 0; background: #111b27; }
+.settle-table th:first-child { z-index: 2; }
+@media (hover: hover) and (pointer: fine) {
+  .settle-table tr:hover td:first-child { background: #1b2836; }
+}
+.settlement footer .settle-return { padding-inline: .5rem; }
+.settlement:not(.personal) footer .settle-return { color: #081613; background: var(--mint); }
+@media (hover: hover) and (pointer: fine) {
+  .settle-return:hover { filter: brightness(1.15); }
+}
+.settle-overlay { position: absolute; z-index: 4; inset: 0; background: #01060d77; display: flex; justify-content: flex-end; }
+.settle-overlay aside {
+  width: min(6.4rem,100%); background: #0c131df7; box-shadow: -.1rem 0 .55rem #0008; backdrop-filter: blur(.18rem);
+  padding: .3rem; border-left: var(--line); display: flex; flex-direction: column; gap: .21rem;
+
+}
+.settle-overlay aside > div:first-child { color: var(--mint); letter-spacing: .08em; }
+.settle-overlay button { font-size: .24rem; line-height: 1; }
+.settle-switches, .settle-switches > div { display: flex; gap: .055rem; }
+.settle-switches { flex-wrap: wrap; justify-content: space-between; }
+.settle-switches button { padding: .095rem .13rem; font-size: .155rem; font-weight: 650; }
+.settle-switches button[aria-pressed=true] { color: var(--mint); border-color: #2ce5b56b; background: #2ce5b51c; }
+.settle-list { overflow: auto; min-height: 0; flex: 1; }
+.settle-list article { padding: .14rem .07rem .14rem 0; border-bottom: var(--line); }
+.settle-list b { flex: 1; }
+.settle-final { margin-bottom: .06rem; }
+.settle-final b { text-align: right; font-variant-numeric: tabular-nums; }
+.settle-list strong { color: white; }
+.settle-share { height: .1rem; background: #a5bbce24; }
+.settle-unit { gap: .1rem; font-variant-numeric: tabular-nums; }
+.settle-unit img { width: .61rem; height: .61rem; border: var(--line); border-radius: var(--sm); object-fit: cover; }
+.settle-unit > div { flex: 1; min-width: 0; }
+.settle-unit .settle-line { gap: .1rem; }
+.settle-unit b { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.settle-unit strong { font: 700 .17rem var(--rb-font-mono); }
+.settle-unit .settle-share { margin: .08rem 0; height: .085rem; }
+.settle-unit .settle-line:last-child { margin-top: .03rem; font-size: .15rem; }
+.settle-unit .settle-line:last-child small { color: #9aaac1; }
+@media (max-width: 1050px) {
+  .settlement nav { flex-wrap: wrap; }
+  .settlement nav .settle-line { flex-wrap: wrap; }
+}
+@keyframes settle-in { from { transform: translateY(.1rem); opacity: 0; } }
+.settle-content { display: contents; }
+@media (max-width: 1550px), (max-height: 900px) {
+  .settle-page { --pad: .16rem; gap: .1rem; font-size: .14rem; }
+  .settle-head { gap: .08rem; }
+  .settlement h1 { font-size: .26rem; margin-bottom: .06rem; }
+  .settlement h1 strong { font-size: .36rem; }
+  .settlement .settle-trophy, .settle-ratio { padding: .06rem .14rem; }
+  .settle-line, .settle-legend, .settle-tags, .settle-wall > div { gap: .08rem; }
+  .settle-mix { margin: .06rem 0; }
+  .settle-id img { width: .36rem; height: .36rem; }
+  .settle-data { padding: .1rem; }
+  .settle-data strong { font-size: .2rem; }
+  .settle-data .settle-id { padding-bottom: .08rem; }
+  .settle-tier { margin: .06rem 0; }
+  .settle-link { padding-top: .06rem; }
+  .settlement footer { padding-top: .08rem; }
+  .settlement footer button, .settlement footer .settle-return { height: .48rem; padding: .08rem .18rem; }
+  .settle-table :is(th,td) { padding: .1rem; }
+}
+@media (max-width: 1100px), (max-height: 620px) {
+  .settle-page { --pad: 8px; gap: 6px; font-size: 12px; }
+  .settle-head { gap: 4px; }
+  .settle-head header > div { display: flex; align-items: center; gap: 12px; }
+  .settle-head h1 { font-size: 16px; margin: 0; white-space: nowrap; }
+  .settle-head h1 strong { font-size: 21px; }
+  .settle-head .settle-trophy, .settle-count span, .settle-wall > b,
+  .settle-ratio small, .settle-ratio .settle-mix, .settle-head nav small, .settle-image,
+  .settle-data > :is(.settle-final,.settle-tier,.settle-link,.settle-mix,.settle-final + div),
+  .settle-data .settle-id small, .settle-stamps span { display: none; }
+  .settle-tags span, .settlement em, .settle-legend, .settle-table th, .settle-badge { font-size: 12px; padding: 2px 4px; }
+  .settle-ratio { padding: 4px 8px; }
+  .settle-ratio b { font-size: 14px; padding: 0 4px; }
+  .settlement nav button, .settlement footer button, .settlement footer .settle-return {
+    height: 44px; font-size: 12px; padding: 4px 10px;
+  }
+  .settlement footer { padding-top: 4px; white-space: nowrap; }
+  .settlement footer > button { flex-shrink: 0; }
+  .settlement footer button:last-child { width: 164px; }
+  .settle-wall { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 8px; }
+  .settle-wall > div { flex-direction: column; gap: 4px; }
+  .settle-wall > .RED { grid-column: 2; }
+  .settlement .settle-card { max-width: none; border-top: var(--line); border-left: 3px solid var(--team); justify-content: center; }
+  .settle-stamps { inset: 4px auto auto 4px; z-index: 1; }
+  .settle-data { display: grid; grid-template-columns: minmax(0,1fr) minmax(120px,46%); padding: 5px 8px; border: 0; background: none; backdrop-filter: none; }
+  .settle-data .settle-id { grid-row: span 2; padding: 0 6px 0 0; gap: 5px; }
+  .settle-data strong { font-size: 15px; }
+  .settle-table .settle-id { max-width: 144px; }
+  .settle-overlay aside { gap: 5px; padding: 8px; font-size: 12px; }
+  .settle-switches button { padding: 7px 10px; }
+}

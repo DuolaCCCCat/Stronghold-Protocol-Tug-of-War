@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN" class="rb-page">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="theme-color" content="#0b111b" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="卫戍协议：拉锯战" />
+    <link rel="manifest" href="/rb/manifest.webmanifest" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/rb/icons/app-192.png" />
+    <link rel="apple-touch-icon" href="/rb/icons/apple-touch-icon.png" />
+    <title>卫戍协议：拉锯战</title>
+    <link rel="stylesheet" href="/rb/reconnect.css" />
+    <link rel="modulepreload" href="/rb/reconnectBoot.js" />
+    <link rel="stylesheet" href="/fonts/fonts.css" />
+    <link rel="stylesheet" class="lobby-style" href="/css/theme.css" />
+    <link rel="stylesheet" class="lobby-style" href="/css/components.css" />
+    <link rel="stylesheet" class="lobby-style" href="/css/screens/lobby.css" />
+    <link rel="stylesheet" class="lobby-style" href="/css/screens/room.css" />
+    <link rel="stylesheet" href="/rb/styles/rb_theme.css" />
+    <link rel="stylesheet" class="lobby-style" href="/rb/lobby.css" />
+    <link rel="stylesheet" class="lobby-style" href="/rb/room.css" />
+    <link rel="stylesheet" class="lobby-style" href="/rb/laneDraft.css" />
+    <link rel="stylesheet" media="not all" id="match-style" href="/rb/style.css" />
+  </head>
+  <body>
+    <div id="reconnect" hidden role="status">
+      <section>
+        <strong></strong>
+        <progress max="100"></progress>
+        <small></small>
+        <footer hidden><button class="retry"></button><button class="home"></button></footer>
+      </section>
+    </div>
+    <script type="module" src="/rb/reconnectBoot.js"></script>
+    <div id="field"></div>
+    <main id="app"></main>
+    <script type="module" src="/rb/RbApp.js"></script>
+  </body>
+</html>

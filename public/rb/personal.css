@@ -1,0 +1,133 @@
+.hud[inert] { animation: end-hud .34s ease-in-out both; }
+.end-film {
+  position: fixed; inset: 0; z-index: 1000; touch-action: none;
+  background: radial-gradient(ellipse, transparent 30%, #030911bb 100%);
+  animation: end-scope .8s ease-out both;
+}
+.end-film button {
+  position: absolute; top: max(7%, var(--top)); right: var(--right);
+  font-size: .16rem; background: #080e16ac; padding: .1rem .23rem;
+}
+.end-shade { position: absolute; inset: 0; pointer-events: none; opacity: 0; --tone: var(--mint); }
+.end-shade.loss { --tone: var(--rb-danger); }
+@keyframes end-hud { to { opacity: 0; } }
+@keyframes end-scope {
+  from { opacity: 0; box-shadow: inset 0 0 #06090f, inset 0 0 #06090f; }
+  to { opacity: 1; box-shadow: inset 0 5.5vh #06090f, inset 0 -5.5vh #06090f; }
+}
+
+.end-shade, .settlement.personal {
+  --wash: color-mix(in srgb, var(--tone) 19%, transparent);
+  background:
+    radial-gradient(ellipse 26% 47% at 27% 48%, var(--wash), transparent 100%),
+    linear-gradient(#beeaff06 1px, transparent 1px) 0 0/.55rem .55rem,
+    linear-gradient(90deg, #beeaff06 1px, transparent 1px) 0 0/.55rem .55rem,
+    linear-gradient(110deg, #101923, #090e15 92%);
+}
+.personal-page {
+  margin: auto; width: min(100%, 21rem); min-height: 100%;
+  display: grid; grid-template-columns: 47% 53%; align-items: center; isolation: isolate;
+  position: relative;
+}
+.personal-hero { position: absolute; inset: 0 42% 0 0; background: transparent; }
+.premiere .personal-page { animation: settle-in 200ms var(--ease-out) both; }
+.personal-art {
+  position: absolute; width: 100%; height: 100%; object-fit: cover; object-position: center 26%;
+  --art-fade-x: 12%;
+  --art-fade-y: 13%;
+  --art-fade-right: 36%;
+  --art-fade-bottom: 30%;
+}
+.personal-sign { text-shadow: 0 2px 6px #050b10; position: absolute; z-index: 1; left: max(10%,var(--left)); bottom: 10%; max-width: 72%; }
+.personal-sign .settle-id { gap: .2rem; }
+.personal-sign .settle-id img { width: .89rem; height: .89rem; box-shadow: 0 .08rem .25rem #0006; }
+.personal-sign .settle-id b { font-size: .35rem; }
+.personal-sign .settle-id small { font-size: .19rem; color: #d2dee7; }
+.personal-sign .settle-id em { display: none; }
+.personal-body {
+  position: relative; grid-column: 2; width: min(8.6rem, 95%); padding-right: var(--right);
+  display: grid; gap: .22rem;
+}
+.personal-label {
+  display: flex; align-items: center; gap: .16rem; letter-spacing: .18em;
+  color: var(--tone); font-size: .19rem; font-weight: 700;
+}
+.personal-label span { font: 600 .14rem var(--rb-font-mono); letter-spacing: .24em; opacity: .67; }
+.personal-label::after { content: ""; flex: 1; height: 1px; background: linear-gradient(90deg, var(--tone), transparent); opacity: .4; }
+.personal h1 { display: flex; align-items: baseline; gap: .3rem; font-size: .34rem; margin: 0; }
+.personal h1 strong {
+  font: italic 950 1.08rem/.96 var(--rb-font-sans); letter-spacing: -.04em;
+  text-shadow: 0 0 .46rem color-mix(in srgb, var(--tone) 19%, transparent);
+}
+.personal .settle-tags { flex-wrap: wrap; gap: .09rem; margin-bottom: .12rem; }
+.personal .settle-trophy { width: 100%; padding: .19rem .26rem; }
+.personal-stats { display: grid; grid-template-columns: 1.12fr 1fr; gap: .14rem; }
+.personal-stats > div {
+  display: grid; align-content: center; min-width: 0;
+  background: linear-gradient(125deg,#a6e1ff0e,#ffffff05), #101822cc;
+  border: var(--line); border-radius: var(--lg); padding: .2rem .24rem;
+}
+.personal-stats small { display: block; font-size: .16rem; margin-bottom: .04rem; }
+.personal-stats b { display: block; font: 750 .28rem/1.16 var(--rb-font-mono); }
+.personal-total .settle-mix { margin-block: .17rem; }
+.personal-total .settle-legend { justify-content: space-between; gap: .04rem; }
+.personal-stats > .personal-pair { grid-template-columns: auto auto; gap: .18rem; justify-content: space-between; }
+.personal-stats > .personal-pair:last-child b { font: 700 .21rem var(--rb-font-sans); color: var(--rb-text-primary); }
+.personal-stats :is(.settle-line,.personal-pair) > div:last-child { text-align: right; }
+.personal-stats .settle-line > div:last-child b { color: var(--tone); }
+.personal .personal-next {
+  padding: .12rem;
+  display: flex; gap: .12rem; align-items: center; font-weight: 750; font-size: .21rem;
+  color: #071519; background: var(--mint); border-radius: var(--md);
+}
+@media (hover: hover) and (pointer: fine) {
+  .personal .personal-next:hover { background: var(--mint); filter: brightness(1.1); }
+}
+.personal .personal-next:focus-visible { outline-offset: .04rem; }
+
+@media (max-height: 890px), (max-width: 1500px) {
+  .personal-page { grid-template-columns: 40% 60%; }
+  .personal-hero { right: 50%; }
+  .personal-body { gap: .12rem; }
+  .personal h1 strong { font-size: .68rem; }
+  .personal-stats > div, .personal .settle-trophy { padding: .12rem; }
+  .personal-stats b { font-size: .22rem; }
+}
+@media (max-height: 650px), (max-width: 1100px) {
+  .personal-page { grid-template-columns: 33% 67%; }
+  .personal-hero { right: 62%; }
+  .personal-body { gap: .06rem; width: 100%; padding: 0 6px; font-size: .14rem; }
+  .personal-label, .personal-label span { font-size: .11rem; }
+  .personal h1 { font-size: .2rem; }
+  .personal h1 strong { font-size: .44rem; }
+  .personal .settle-tags { margin: 0; }
+  .personal .settle-tags span { padding: .02rem .06rem; font-size: .12rem; }
+  .personal-stats { gap: .06rem; }
+  .personal-stats > div, .personal .settle-trophy { padding: .05rem .12rem; }
+  .personal-stats b, .personal-stats > .personal-pair:last-child b { font-size: .16rem; }
+  .personal-stats small, .personal .settle-legend { font-size: .115rem; }
+  .personal .settle-mix { margin-block: .05rem; height: .05rem; }
+  .personal .settle-trophy svg { width: .32rem; height: .32rem; }
+  .personal .settle-trophy strong:not(.settle-badge) { font-size: .2rem; }
+  .personal .personal-next { font-size: .15rem; padding: .08rem .2rem; margin: 0; }
+  .personal-sign .settle-id img { width: .44rem; height: .44rem; }
+  .personal-sign .settle-id b { font-size: .2rem; }
+  .personal-sign .settle-id small { font-size: .13rem; }
+}
+@media (max-height: 500px) {
+  .personal .settle-trophy .settle-line:last-child, .personal .settle-trophy .settle-mix { display: none; }
+  .personal .personal-next { font-size: 13px; padding: 4px; }
+  .personal footer .personal-next { margin: 0; padding: 4px; }
+  .personal h1 strong { font-size: 32px; }
+  .personal-stats > div { padding: 5px; }
+  .personal .settle-legend { padding: 0; }
+  .personal .settle-legend i { width: 7px; height: 7px; margin-right: 3px; }
+  .personal-stats > .personal-pair { gap: 4px; }
+  .personal-sign .settle-id { gap: 5px; }
+}
+@media (orientation: portrait) and (max-width: 760px) {
+  .personal-page { grid-template-columns: 1fr; }
+  .personal-hero { inset: 0; opacity: .25; }
+  .personal-sign { display: none; }
+  .personal-body { grid-column: 1; padding-left: var(--left); }
+}

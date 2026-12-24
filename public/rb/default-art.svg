@@ -1,0 +1,24 @@
+<svg viewBox="0 0 240 320" xmlns="http://www.w3.org/2000/svg">
+    <style>
+      @media (prefers-reduced-motion: no-preference) {
+        rect { animation: drift 3.2s ease-in-out infinite alternate; }
+        rect:last-child { animation-delay: -2.3s; animation-duration: 4s; }
+      }
+      @keyframes drift { from { translate: 0 -5px; } to { translate: 0 5px; } }
+    </style>
+    <defs>
+      <linearGradient id="rb-gradient" x1="0%" y1="0%" x2="0%" y2="100%">
+        <stop offset="0%" stop-color="#2CE5B5" stop-opacity="0.85"/>
+        <stop offset="55%" stop-color="#38BDF8" stop-opacity="0.35"/>
+        <stop offset="100%" stop-color="#0A0D10" stop-opacity="0.05"/>
+      </linearGradient>
+    </defs>
+    <polygon points="120,26 206,150 120,274 34,150" fill="rgba(10,13,16,0.45)" stroke="#2CE5B5" stroke-opacity="0.28" stroke-width="1"/>
+    <circle cx="120" cy="145" r="76" fill="none" stroke="#38BDF8" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="6 6"/>
+    <circle cx="120" cy="96" r="22" fill="url(#rb-gradient)"/>
+    <path d="M98 84 L106 66 L114 80 M142 84 L134 66 L126 80" fill="none" stroke="#2CE5B5" stroke-width="2" stroke-linecap="round"/>
+    <path d="M84 134 C84 120, 156 120, 156 134 L178 268 L62 268 Z" fill="url(#rb-gradient)"/>
+    <path d="M92 146 L120 192 L148 146" fill="none" stroke="#2CE5B5" stroke-width="1.5" opacity="0.85"/>
+    <rect x="36" y="116" width="12" height="34" rx="2" fill="#2CE5B5" fill-opacity="0.2" stroke="#2CE5B5" stroke-width="1" transform="rotate(-14 42 133)"/>
+    <rect x="192" y="138" width="12" height="34" rx="2" fill="#38BDF8" fill-opacity="0.2" stroke="#38BDF8" stroke-width="1" transform="rotate(18 198 155)"/>
+  </svg>

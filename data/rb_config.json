@@ -1,0 +1,2381 @@
+{
+  "schemaVersion": "0.3.1-2v2-3d-wavesync",
+  "_todoVerify": [
+    "economy.startingCrystals (开局0秒初始水晶)",
+    "tech.engineeringBay.randomSpawnUpgrade.maxUpgradeCount (工程站D键可升级总次数, 实机已观测上限至少达5)",
+    "tech.engineeringBay.unitUpgrades (工程站A/S键攻防科技真实费用与冷却)",
+    "tech.ghostAcademy.nuke.powerUpgrade (幽灵军校核弹升级真实费用、冷却与上限)",
+    "render3d.barrierVisualTheme (建造区与中央走廊隔离带的3D美术主题, 后续视觉推敲)"
+  ],
+  "sim": {
+    "tickRateHz": 10,
+    "baseUnitMoveSpeedTilesPerSec": 1.25,
+    "damageFormula": {
+      "physicalMinRatio": 0.05,
+      "maxMagicResPct": 85
+    },
+    "auraRadius": 3,
+    "contactRevealMargin": 0.06,
+    "collisionRadius": 0.39,
+    "defdrnReduction": 0.25,
+    "wdrrlFirstAoeRadius": 3,
+    "airAuraBonus": 1.5,
+    "branches": {
+      "坦克": {
+        "hp": 1.75,
+        "armor": 1,
+        "output": 0.74,
+        "taunt": 1
+      },
+      "突击": {
+        "hp": 1.29,
+        "armor": 0.55,
+        "output": 1.175,
+        "taunt": 0
+      },
+      "输出": {
+        "hp": 0.69,
+        "armor": 0.15,
+        "output": 1.35,
+        "taunt": 0
+      },
+      "辅助": {
+        "hp": 0.77,
+        "armor": 0.18,
+        "output": 0.8,
+        "taunt": -1
+      },
+      "治疗": {
+        "hp": 0.68,
+        "armor": 0.12,
+        "output": 0.85,
+        "taunt": 0
+      }
+    },
+    "falloff": {
+      "start": 1.5,
+      "full": 5.5,
+      "tank": [
+        0.12,
+        0.18,
+        0.24,
+        0.3,
+        0.36,
+        0.42
+      ],
+      "assault": [
+        0.07,
+        0.11,
+        0.15,
+        0.19,
+        0.23,
+        0.27
+      ],
+      "melee": [
+        0.04,
+        0.06,
+        0.09,
+        0.12,
+        0.15,
+        0.18
+      ]
+    },
+    "caretakerAidShare": 0.4,
+    "healingCurve": {
+      "teamScale": 1.8,
+      "soloMultiplier": 1.95,
+      "bonusDecay": 0.25,
+      "floor": 0.45
+    },
+    "elementGaugeMax": 500
+  },
+  "render3d": {
+    "engine": "threejs",
+    "tileSizeWorld": 1,
+    "flyingAltitudeWorld": 1.8,
+    "crowdLodThreshold": 120,
+    "crowdSpineUpdateStride": 2,
+    "barrierVisualTheme": "tbd_chasm_placeholder"
+  },
+  "network": {
+    "syncArchitecture": "wave_boundary_client_sim",
+    "serverRunsCombatSim": false,
+    "p2pEnabled": false,
+    "heartbeatIntervalSec": 2,
+    "nukeScheduleBufferTicks": 5,
+    "milestoneConsensusMinClients": 2,
+    "stateHashAuditOnWaveSpawn": true,
+    "teammatePlotSyncMode": "on_change_throttled_500ms",
+    "reconnectMode": "replay_wave_nuke_and_tactical_log",
+    "serverRunsFinale": true,
+    "tacticalLeadTicks": 19
+  },
+  "rules": {
+    "mode": "3v3",
+    "teamSize": 3,
+    "maxTier": 6,
+    "factionsEnabled": false,
+    "mergeCount": 2,
+    "mergeChoiceCount": 3,
+    "mergeComposition": {
+      "guaranteedSameTier": 1,
+      "guaranteedNextTier": 1,
+      "flexSlotUpgradeRates": {
+        "1": 0.75,
+        "2": 0.7,
+        "3": 0.65,
+        "4": 0.6,
+        "5": 1
+      },
+      "shuffleSlots": true,
+      "cancelPreservesRolledOptions": true,
+      "fifth": {
+        "materials": 2,
+        "guaranteedSameTier": 1,
+        "guaranteedNextTier": 2
+      }
+    },
+    "killBountyEnabled": false,
+    "structureDestroyBounty": {
+      "statue": 600,
+      "outpost": 300
+    },
+    "maxUnitsByTier": {
+      "5": 4,
+      "6": 1
+    },
+    "recruitPairPity": 6,
+    "f1Panels": 2,
+    "f2Panels": 5
+  },
+  "map": {
+    "widthTiles": 100,
+    "heightTiles": 42,
+    "xBounds": [
+      -50,
+      50
+    ],
+    "yBounds": [
+      -21,
+      21
+    ],
+    "corridor": {
+      "walkableXBounds": [
+        -48,
+        48
+      ],
+      "walkableYBounds": [
+        -7,
+        7
+      ]
+    },
+    "barrierZones": [
+      {
+        "id": "north_separator",
+        "xBounds": [
+          -50,
+          50
+        ],
+        "yBounds": [
+          -11,
+          -7
+        ],
+        "impassable": true,
+        "nukeForbidden": true
+      },
+      {
+        "id": "south_separator",
+        "xBounds": [
+          -50,
+          50
+        ],
+        "yBounds": [
+          7,
+          11
+        ],
+        "impassable": true,
+        "nukeForbidden": true
+      }
+    ],
+    "plot": {
+      "cols": 10,
+      "rows": 8,
+      "borderPaddingTiles": 1,
+      "unitFootprint": [
+        1,
+        1
+      ],
+      "pylonFootprint": [
+        1,
+        1
+      ],
+      "localFrontCol": 9,
+      "bluePlots": [
+        {
+          "slot": 0,
+          "anchor": "blue_outer",
+          "originX": -44,
+          "originY": 11
+        },
+        {
+          "slot": 1,
+          "anchor": "blue_middle",
+          "originX": -28,
+          "originY": 11
+        },
+        {
+          "slot": 2,
+          "anchor": "blue_inner",
+          "originX": -12,
+          "originY": 11
+        }
+      ],
+      "redPlots": [
+        {
+          "slot": 3,
+          "anchor": "red_outer",
+          "originX": 36,
+          "originY": 11
+        },
+        {
+          "slot": 4,
+          "anchor": "red_middle",
+          "originX": 20,
+          "originY": 11
+        },
+        {
+          "slot": 5,
+          "anchor": "red_inner",
+          "originX": 4,
+          "originY": 11
+        }
+      ],
+      "facilityCols": 2,
+      "islandSpacing": 16,
+      "commandGap": 4.4
+    },
+    "spawnBoard": {
+      "cols": 10,
+      "rows": 8,
+      "mappingMode": "exact_1to1",
+      "blueOrigin": {
+        "x": -48,
+        "y": -4
+      },
+      "redOrigin": {
+        "x": 38,
+        "y": -4
+      }
+    }
+  },
+  "spawning": {
+    "mode": "team_round_robin",
+    "turnIntervalSec": 30,
+    "syncLeadSec": 1.5,
+    "firstWaveDelaySec": 15,
+    "techAppliesToNewWavesOnly": true,
+    "syncWithAllyBossPassThrough": true
+  },
+  "economy": {
+    "startingCrystals": 200,
+    "drawUnitCost": 200,
+    "baseIncome": 30,
+    "incomeIntervalSec": 10,
+    "pylon": {
+      "hotkey": "S",
+      "firstCost": 0,
+      "cost": 100,
+      "cooldownSec": 260,
+      "baseMaxCount": 5,
+      "occupiesPlotTile": false,
+      "crystalPerTick": 4,
+      "tickIntervalSec": 5
+    },
+    "incomeWaveStep": 4,
+    "incomeWaveBonus": 5,
+    "maxBaseIncome": 200,
+    "bench": {
+      "maxCount": 2,
+      "cost": 400,
+      "cooldownSec": 180,
+      "cooldownTicks": 1800
+    }
+  },
+  "tech": {
+    "engineeringBay": {
+      "hotkey": "A",
+      "buildCost": 50,
+      "maxCount": 1,
+      "occupiesPlotTile": false,
+      "releaseProtocol": {
+        "cost": 300,
+        "researchTimeSec": 60
+      },
+      "autoBuy": {
+        "cost": 300,
+        "researchTimeSec": 60
+      },
+      "autoMerge": {
+        "cost": 300,
+        "researchTimeSec": 60
+      },
+      "randomSpawnUnlock": {
+        "cost": 300,
+        "researchTimeSec": 60,
+        "applyBuffHotkey": "Z",
+        "targetMode": "single_unit_exclusive",
+        "maxBuffedUnitsPerPlayer": 1,
+        "eligibleTiers": [
+          1,
+          2
+        ],
+        "minSpawnCount": 3,
+        "initialMaxSpawnCount": 4,
+        "recastCooldownSec": 0,
+        "onReassign": "transfer_to_new_target",
+        "onTargetMerged": "clear_target_allow_recast",
+        "extraCopyOffsetRadiusTiles": 0.35
+      },
+      "randomSpawnUpgrade": {
+        "cost": 120,
+        "researchTimeSec": 35,
+        "cooldownSec": 200,
+        "capBonusPerLevel": 1,
+        "maxUpgradeCount": 6
+      }
+    },
+    "ghostAcademy": {
+      "hotkey": "G",
+      "buildCost": 50,
+      "maxCount": 1,
+      "occupiesPlotTile": false,
+      "nukeLaunchHotkey": "N",
+      "nuke": {
+        "maxUsesPerMatch": 1,
+        "initialLockSec": 120,
+        "launchCrystalCost": 0,
+        "lockUpgradePermanentlyAfterUsed": true,
+        "validXBounds": [
+          -36,
+          36
+        ],
+        "validYBounds": [
+          -7,
+          7
+        ],
+        "warningDelaySec": 3,
+        "innerRadiusTiles": 3,
+        "outerRadiusTiles": 5.5,
+        "friendlyFire": false,
+        "structureDamageMultipliers": {
+          "boss": 0,
+          "statue": 0.15,
+          "outpost": 0.15
+        },
+        "powerUpgrade": {
+          "maxLevel": 10,
+          "costBase": 100,
+          "costStep": 40,
+          "researchTimeSec": 25,
+          "cooldownBaseSec": 30,
+          "cooldownStepSec": 2,
+          "innerTrueDamageByLevel": [
+            2200,
+            3400,
+            4700,
+            6100,
+            7600,
+            9200,
+            11000,
+            13000,
+            15200,
+            17600,
+            20500
+          ],
+          "outerTrueDamageByLevel": [
+            1300,
+            2000,
+            2800,
+            3600,
+            4500,
+            5500,
+            6600,
+            7800,
+            9100,
+            10500,
+            12300
+          ]
+        }
+      }
+    }
+  },
+  "structuresBlue": {
+    "boss": {
+      "id": "team_boss",
+      "position": [
+        -34.5,
+        0
+      ],
+      "radiusTiles": 2.8,
+      "allyPassThrough": true,
+      "attackMode": "single_target_with_limited_pulse",
+      "hp": 2100000,
+      "sc2RefHp": 300000,
+      "def": 0,
+      "res": 0,
+      "damageType": "TRUE",
+      "atk": 1800,
+      "bonusAtkVsEliteOrBoss": 2900,
+      "sc2RefAtk": 160,
+      "atkIntervalSec": 0.6,
+      "rangeTiles": 10,
+      "antiAir": true,
+      "trueSight": true,
+      "trueSightRadiusTiles": 10,
+      "isVictoryObjective": true,
+      "pulse": {
+        "cooldownTicks": 180,
+        "radius": 1.8,
+        "extraTargets": 3,
+        "damageRatio": 0.4
+      },
+      "ignoreDefPct": 0
+    },
+    "statue": {
+      "modelId": "enemy_9017_achunt",
+      "name": "假想敌：铳",
+      "skel": "/assets/spine/enemy/enemy_9017_achunt/enemy_9017_achunt.skel",
+      "modelScale": 1,
+      "modelScaleY": 1,
+      "visualWidth": 2.28408,
+      "visualHeight": 1.92909,
+      "visualBase": 0.00588,
+      "bodyRadius": 0.68,
+      "attackSeconds": 0.9090909090909092,
+      "windupTicks": 4,
+      "position": [
+        -23.5,
+        0
+      ],
+      "radiusTiles": 1.5,
+      "allyPassThrough": false,
+      "hp": 182000,
+      "def": 180,
+      "res": 25,
+      "atk": 1300,
+      "damageType": "PHYSICAL",
+      "ignoreDefPct": 0.75,
+      "atkIntervalSec": 1.0666666666666667,
+      "rangeTiles": 8,
+      "antiAir": true,
+      "trueSight": true,
+      "trueSightRadiusTiles": 8,
+      "immuneDebuffs": true
+    }
+  },
+  "matchPool": {
+    "fixedPoolMode": false,
+    "tierCaps": {
+      "1": {
+        "total": 14,
+        "quotas": {
+          "坦克": 2,
+          "突击": 3,
+          "输出": 4,
+          "辅助": 2,
+          "治疗": 1
+        }
+      },
+      "2": {
+        "total": 18,
+        "quotas": {
+          "坦克": 3,
+          "突击": 4,
+          "输出": 3,
+          "辅助": 2,
+          "治疗": 1
+        }
+      },
+      "3": {
+        "total": 18,
+        "quotas": {
+          "坦克": 4,
+          "突击": 3,
+          "输出": 2,
+          "辅助": 1
+        },
+        "randomRemainder": true
+      },
+      "4": {
+        "total": 14,
+        "mode": "random",
+        "quotas": {
+          "坦克": 1,
+          "突击": 1,
+          "输出": 1,
+          "治疗": 1
+        }
+      },
+      "5": {
+        "total": 9,
+        "mode": "random",
+        "quotas": {
+          "坦克": 1,
+          "突击": 1,
+          "输出": 1,
+          "治疗": 1
+        }
+      },
+      "6": {
+        "total": 4,
+        "mode": "random",
+        "quotas": {},
+        "excludedIds": [
+          "rb_op_haruka"
+        ]
+      }
+    }
+  },
+  "tierValuation": {
+    "balance": {
+      "hpMultiplier": 0.72,
+      "resCaps": {
+        "1": 12,
+        "2": 16,
+        "3": 20,
+        "4": 24,
+        "5": 30,
+        "6": 34
+      },
+      "defCaps": {
+        "1": 60,
+        "2": 78,
+        "3": 102,
+        "4": 132,
+        "5": 172,
+        "6": 205
+      },
+      "curve": {
+        "hp": 0.3,
+        "dps": 0.22,
+        "def": 0.32,
+        "res": 0.3,
+        "range": 0.9
+      },
+      "roleMultipliers": {
+        "坦克": [
+          1.75,
+          1,
+          0.74
+        ],
+        "突击": [
+          1.29,
+          0.55,
+          1.175
+        ],
+        "输出": [
+          0.69,
+          0.15,
+          1.35
+        ],
+        "近战输出": [
+          1.03,
+          0.36,
+          1.35
+        ],
+        "辅助": [
+          0.77,
+          0.18,
+          0.8
+        ],
+        "近战辅助": [
+          1.08,
+          0.38,
+          0.8
+        ],
+        "治疗": [
+          0.68,
+          0.12,
+          0.85
+        ]
+      },
+      "skillCost": {
+        "1018": 1.3,
+        "1021": 1.35,
+        "1024": 1.3,
+        "1045": 1.15,
+        "1050": 2.25,
+        "1067": 1.35,
+        "1069": 1.12,
+        "1072": 1.3,
+        "1074": 1.55,
+        "1076": 1.2,
+        "1112": 1.25,
+        "1148": 1.12,
+        "1152": 1.4,
+        "1161": 1.4,
+        "1172": 1.35,
+        "1183": 1.14,
+        "1229": 1.12,
+        "1256": 1.45,
+        "1270": 1.22,
+        "1288": 1.1,
+        "1292": 1.2,
+        "1305": 1.12,
+        "1320": 1.12,
+        "1376": 1.22,
+        "1413": 1.25,
+        "1427": 1.6,
+        "1439": 1.45,
+        "1500": 1.1,
+        "1501": 1.3,
+        "1507": 1.55,
+        "1509": 1.28,
+        "1511": 1.32,
+        "1513": 1.65,
+        "1516": 1.3,
+        "1517": 1.4,
+        "1525": 1.45,
+        "1528": 2.4,
+        "1535": 1.4,
+        "1539": 1.38,
+        "2005": 1.45,
+        "2009": 1.12,
+        "2039": 2.15,
+        "2050": 1.5,
+        "2082": 1.55,
+        "2089": 2.1,
+        "2124": 3.2,
+        "3002": 1.9,
+        "10018": 1.4,
+        "10054": 1.45,
+        "10087": 1.3,
+        "10094": 1.12,
+        "10098": 1.25,
+        "10099": 1.12,
+        "10118": 1.8,
+        "10122": 1.5,
+        "10123": 1.85,
+        "10147": 2.1,
+        "10156": 1.2,
+        "10162": 2.45,
+        "10229": 1.3
+      },
+      "meleeBonus": {
+        "hp": 1.13,
+        "def": 1.12,
+        "res": 1.1
+      },
+      "operatorHpMultiplier": 1.65,
+      "operatorAtkMultiplier": 1.35,
+      "longRangeStretch": 0.2,
+      "mechanism": {
+        "1162": {
+          "atk": 0.82
+        },
+        "1172": {
+          "hp": 0.82
+        },
+        "1234": {
+          "atk": 0.85
+        },
+        "1272": {
+          "atk": 0.85
+        },
+        "1409": {
+          "hp": 0.88
+        },
+        "1511": {
+          "hp": 0.85
+        },
+        "1512": {
+          "atk": 0.85
+        },
+        "1535": {
+          "hp": 0.8
+        },
+        "2085": {
+          "hp": 0.64
+        },
+        "2089": {
+          "hp": 0.85
+        },
+        "2124": {
+          "hp": 0.55,
+          "atk": 0.58
+        },
+        "10027": {
+          "atk": 0.68
+        },
+        "10097": {
+          "hp": 0.7
+        },
+        "10098": {
+          "hp": 0.8
+        },
+        "10127": {
+          "hp": 0.7
+        },
+        "enemy_1113_empace_2": {
+          "skillCost": 1.35,
+          "hp": 1
+        },
+        "enemy_1114_rgrdmn_2": {
+          "skillCost": 1.95,
+          "hp": 0.9
+        },
+        "enemy_1123_spsbr": {
+          "skillCost": 1,
+          "hp": 1
+        },
+        "enemy_1125_spshld": {
+          "skillCost": 1,
+          "hp": 1
+        },
+        "enemy_1128_spmage": {
+          "skillCost": 1.12,
+          "hp": 1
+        },
+        "enemy_1129_spklr": {
+          "skillCost": 1.25,
+          "hp": 0.89
+        },
+        "enemy_1154_dsmant": {
+          "skillCost": 1.65,
+          "hp": 1
+        },
+        "enemy_1163_hvymot_2": {
+          "skillCost": 1.3,
+          "hp": 1.10956,
+          "atk": 0.9,
+          "speed": 0.964
+        },
+        "enemy_1171_durokt": {
+          "skillCost": 1,
+          "hp": 1
+        },
+        "enemy_1184_cadkgt": {
+          "skillCost": 1.35,
+          "hp": 1
+        },
+        "enemy_1184_cadkgt_3": {
+          "skillCost": 1.45,
+          "hp": 1.37,
+          "atk": 0.61898,
+          "bat": 1.02664,
+          "range": 4.8,
+          "speed": 1.14
+        },
+        "enemy_1192_krgscr": {
+          "skillCost": 1.55,
+          "hp": 1.09,
+          "atk": 1.1,
+          "bat": 0.92,
+          "speed": 1.14
+        },
+        "enemy_1216_cansld_2": {
+          "skillCost": 1.24,
+          "hp": 1
+        },
+        "enemy_1241_ltmage_2": {
+          "skillCost": 1.9,
+          "hp": 1
+        },
+        "enemy_1250_lyengs": {
+          "skillCost": 1,
+          "hp": 1,
+          "atk": 1.12
+        },
+        "enemy_1259_durwar_2": {
+          "skillCost": 1,
+          "hp": 1.00548,
+          "atk": 1.5006,
+          "speed": 0.974
+        },
+        "enemy_1264_durgrd_2": {
+          "skillCost": 1.8,
+          "hp": 1
+        },
+        "enemy_1274_stmram": {
+          "skillCost": 1.3,
+          "hp": 1.09
+        },
+        "enemy_1277_sgman": {
+          "skillCost": 1,
+          "hp": 1
+        },
+        "enemy_1278_sgbow": {
+          "skillCost": 1,
+          "hp": 1
+        },
+        "enemy_1279_sgbdg_2": {
+          "skillCost": 1,
+          "hp": 0.96
+        },
+        "enemy_1307_mhrhcr_2": {
+          "skillCost": 1,
+          "hp": 0.5418
+        },
+        "enemy_1332_cbterm_2": {
+          "skillCost": 1.25,
+          "hp": 1.15
+        },
+        "enemy_1344_ddlamb_2": {
+          "skillCost": 1,
+          "hp": 0.96,
+          "atk": 0.9
+        },
+        "enemy_1345_tplamb_2": {
+          "skillCost": 1,
+          "hp": 1
+        },
+        "enemy_1349_rckshp": {
+          "skillCost": 1.3,
+          "hp": 1
+        },
+        "enemy_1350_mgcshp": {
+          "skillCost": 1.18,
+          "hp": 1,
+          "atk": 0.81,
+          "bat": 1.1,
+          "statTier": 2
+        },
+        "enemy_1352_eslime": {
+          "skillCost": 1.45,
+          "hp": 1,
+          "atk": 0.8
+        },
+        "enemy_1395_dhxts": {
+          "skillCost": 1,
+          "hp": 1.288,
+          "speed": 0.906,
+          "atk": 1.13
+        },
+        "enemy_1417_mmdudu_2": {
+          "skillCost": 1.35,
+          "hp": 1,
+          "atk": 1.08
+        },
+        "enemy_1508_faust": {
+          "skillCost": 1.35,
+          "hp": 1.17,
+          "atk": 1.12
+        },
+        "enemy_1514_smephi": {
+          "skillCost": 1.3,
+          "hp": 0.83
+        },
+        "enemy_1546_cliff": {
+          "skillCost": 1.7,
+          "hp": 0.9028,
+          "atk": 1.50831,
+          "bat": 0.9
+        },
+        "enemy_1547_blord": {
+          "skillCost": 1.7,
+          "hp": 1.75697,
+          "def": 1.8,
+          "atk": 0.7446,
+          "bat": 0.80001,
+          "range": 4.4,
+          "speed": 1.4
+        },
+        "enemy_1557_trcerb": {
+          "skillCost": 1.55,
+          "hp": 1.10484,
+          "atk": 1.4042
+        },
+        "enemy_1580_mnchrn": {
+          "skillCost": 1.3,
+          "hp": 0.9438,
+          "atk": 2.2116,
+          "bat": 0.82
+        },
+        "enemy_1588_ubbphw": {
+          "skillCost": 1,
+          "hp": 0.92
+        },
+        "enemy_2007_flwitch": {
+          "skillCost": 1.45,
+          "hp": 1
+        },
+        "enemy_2014_csicer": {
+          "skillCost": 1.15,
+          "hp": 1
+        },
+        "enemy_2015_csicem": {
+          "skillCost": 1.15,
+          "hp": 1
+        },
+        "enemy_2022_syzeni": {
+          "skillCost": 1,
+          "hp": 1
+        },
+        "enemy_2023_sypult": {
+          "skillCost": 1.45,
+          "hp": 1,
+          "atk": 0.78
+        },
+        "enemy_2026_syudg": {
+          "skillCost": 1.42,
+          "hp": 1
+        },
+        "enemy_2038_sydonq": {
+          "skillCost": 1.3,
+          "hp": 1.01442,
+          "speed": 1.25,
+          "atk": 1.15,
+          "bat": 0.8
+        },
+        "enemy_2043_smsbr": {
+          "skillCost": 1,
+          "hp": 1
+        },
+        "enemy_2071_skzdny": {
+          "skillCost": 1.2,
+          "hp": 1.08,
+          "atk": 1.21,
+          "bat": 0.91
+        },
+        "enemy_2075_skgly2": {
+          "skillCost": 1.25,
+          "hp": 1.15,
+          "bat": 0.5
+        },
+        "enemy_2110_dyyrzf": {
+          "skillCost": 1.18,
+          "hp": 1
+        },
+        "enemy_2111_dyyrz2": {
+          "skillCost": 1.18,
+          "hp": 1
+        },
+        "enemy_2112_dyhlgy": {
+          "skillCost": 1.28,
+          "hp": 1.155,
+          "bat": 0.85
+        },
+        "enemy_2126_dycyue": {
+          "skillCost": 1.5,
+          "hp": 0.88,
+          "atk": 0.9
+        },
+        "enemy_2134_shrshep": {
+          "skillCost": 1.12,
+          "hp": 1
+        },
+        "enemy_2141_shsgz2": {
+          "skillCost": 1.55,
+          "hp": 1.155,
+          "atk": 1.23
+        },
+        "enemy_6032_fxdjj": {
+          "skillCost": 1.4,
+          "hp": 0.76,
+          "atk": 1.12
+        },
+        "enemy_7005_xbbull": {
+          "skillCost": 1,
+          "hp": 1.02816,
+          "atk": 0.8742,
+          "speed": 0.976
+        },
+        "enemy_7012_wilder": {
+          "skillCost": 1.5,
+          "hp": 0.95634,
+          "atk": 1.4396,
+          "bat": 0.82,
+          "speed": 1.1362
+        },
+        "enemy_7015_xbcrab2": {
+          "skillCost": 1,
+          "hp": 1.15
+        },
+        "enemy_7054_xbsmi": {
+          "skillCost": 1.55,
+          "hp": 0.85
+        },
+        "enemy_7070_xbrckg": {
+          "skillCost": 1.65,
+          "hp": 0.8554,
+          "atk": 0.6888
+        },
+        "enemy_10052_cjshld": {
+          "skillCost": 1,
+          "hp": 1
+        },
+        "enemy_10077_mpbarr_2": {
+          "skillCost": 1.6,
+          "hp": 1.31891,
+          "atk": 1.2,
+          "bat": 0.96
+        },
+        "enemy_10089_hlsprt": {
+          "skillCost": 1,
+          "hp": 1
+        },
+        "enemy_10103_mjcppp": {
+          "skillCost": 1,
+          "hp": 0.8
+        },
+        "enemy_10193_ubhh": {
+          "skillCost": 1,
+          "hp": 1
+        },
+        "enemy_10210_muwiz": {
+          "skillCost": 1.6,
+          "hp": 0.9
+        },
+        "enemy_18005_lhwand": {
+          "skillCost": 1.15,
+          "hp": 0.94,
+          "atk": 0.6
+        },
+        "enemy_1571_mirbst": {
+          "skillCost": 1.55,
+          "hp": 0.64269,
+          "atk": 0.7548,
+          "bat": 0.686
+        },
+        "enemy_2145_cadejo": {
+          "skillCost": 1.6,
+          "hp": 1.04013,
+          "speed": 0.973
+        },
+        "enemy_2114_dylbgg": {
+          "skillCost": 1.25,
+          "hp": 0.95,
+          "atk": 1.13,
+          "bat": 0.92
+        },
+        "enemy_2115_dylbg2": {
+          "skillCost": 1.25,
+          "hp": 0.95,
+          "atk": 0.9
+        },
+        "enemy_2080_skzlwy": {
+          "skillCost": 1.8,
+          "hp": 1.116,
+          "atk": 1.526,
+          "bat": 0.78,
+          "range": 4.6,
+          "speed": 1.35
+        },
+        "enemy_2006_flsnip": {
+          "skillCost": 1.42,
+          "hp": 1.16,
+          "atk": 1.08
+        },
+        "enemy_2008_flking": {
+          "skillCost": 1.2,
+          "hp": 1.278,
+          "atk": 1.35,
+          "bat": 0.7225,
+          "range": 4.5,
+          "speed": 1.25
+        },
+        "enemy_1070_iced": {
+          "skillCost": 1.45,
+          "hp": 1,
+          "statTier": 2
+        },
+        "enemy_1092_mdgint_2": {
+          "skillCost": 1,
+          "hp": 1.222,
+          "atk": 1.45
+        },
+        "enemy_1134_diamd_2": {
+          "skillCost": 1,
+          "hp": 1
+        },
+        "enemy_1144_merlgd_2": {
+          "skillCost": 1.42,
+          "hp": 1.03986,
+          "atk": 1.06,
+          "speed": 0.951
+        },
+        "enemy_1157_hymwr": {
+          "skillCost": 1.7,
+          "hp": 1.99584,
+          "atk": 1.5042,
+          "bat": 0.69,
+          "range": 4.5,
+          "speed": 1.15
+        },
+        "enemy_1217_rescar": {
+          "skillCost": 1.36,
+          "hp": 1,
+          "atk": 1.13
+        },
+        "enemy_1233_dsshtr": {
+          "skillCost": 1.65,
+          "hp": 1,
+          "atk": 1.16,
+          "bat": 0.9
+        },
+        "enemy_1300_ymmir": {
+          "skillCost": 1.2,
+          "hp": 1
+        },
+        "enemy_1309_mhboar": {
+          "skillCost": 1.3,
+          "hp": 0.91,
+          "atk": 0.81
+        },
+        "enemy_2037_sygirl": {
+          "skillCost": 2,
+          "hp": 0.98918,
+          "atk": 0.98325,
+          "bat": 0.605
+        },
+        "enemy_2150_shchmr": {
+          "skillCost": 1.85,
+          "hp": 0.7686,
+          "atk": 1.001
+        },
+        "enemy_7002_veingd_2": {
+          "skillCost": 1.15,
+          "hp": 1.0864,
+          "atk": 1.197,
+          "bat": 0.82
+        },
+        "enemy_10026_vtzepl_2": {
+          "skillCost": 1.25,
+          "hp": 1,
+          "atk": 1.1
+        },
+        "enemy_10044_wintun_2": {
+          "skillCost": 1.35,
+          "hp": 1
+        },
+        "enemy_10087_hlchgr_2": {
+          "skillCost": 1.65,
+          "hp": 1.113,
+          "atk": 1.1,
+          "speed": 0.964
+        },
+        "enemy_10088_hlsnip_2": {
+          "skillCost": 1.15,
+          "hp": 1,
+          "atk": 1.04,
+          "bat": 1.12
+        },
+        "enemy_10122_uacann": {
+          "skillCost": 1.5,
+          "hp": 1,
+          "atk": 0.8,
+          "bat": 1.12
+        },
+        "enemy_10185_pppshd_2": {
+          "skillCost": 1,
+          "hp": 0.9352
+        },
+        "enemy_10161_mnserv": {
+          "skillCost": 1,
+          "hp": 0.8,
+          "atk": 0.83
+        },
+        "enemy_10157_mnggyl": {
+          "skillCost": 1,
+          "hp": 1,
+          "atk": 1.18
+        },
+        "enemy_1104_lfkght_3": {
+          "skillCost": 1.25,
+          "hp": 0.72,
+          "atk": 1.18,
+          "bat": 0.8,
+          "speed": 1.2
+        },
+        "enemy_1222_dpvt": {
+          "skillCost": 1.1,
+          "hp": 0.85
+        },
+        "enemy_1224_dsuply_2": {
+          "skillCost": 1.15,
+          "hp": 1
+        },
+        "enemy_1222_dpvt_2": {
+          "skillCost": 1.1,
+          "hp": 0.85
+        },
+        "enemy_1225_dkmage_2": {
+          "skillCost": 1.95,
+          "hp": 0.82
+        },
+        "enemy_1225_dkmage": {
+          "skillCost": 1.95,
+          "hp": 0.82
+        },
+        "enemy_1229_darmy_2": {
+          "skillCost": 1.12,
+          "hp": 1
+        },
+        "enemy_1309_mhboar_2": {
+          "skillCost": 1.3,
+          "hp": 1,
+          "speed": 1.2
+        },
+        "enemy_1388_wingnt": {
+          "skillCost": 1.15,
+          "hp": 1
+        },
+        "enemy_10163_mnctur_2": {
+          "skillCost": 1.2,
+          "hp": 1
+        },
+        "enemy_1362_dfat_2": {
+          "skillCost": 1.35,
+          "hp": 0.85
+        },
+        "enemy_1363_spnshd_2": {
+          "skillCost": 1,
+          "hp": 0.95
+        },
+        "enemy_1385_winbom": {
+          "skillCost": 1.25,
+          "hp": 0.95
+        },
+        "enemy_1437_dsfull": {
+          "skillCost": 1,
+          "hp": 0.85
+        },
+        "enemy_1132_sarchn": {
+          "skillCost": 1.1,
+          "hp": 0.8
+        },
+        "enemy_1132_sarchn_2": {
+          "skillCost": 1.1,
+          "hp": 0.8
+        },
+        "enemy_1103_wdkght_2": {
+          "skillCost": 1.5,
+          "hp": 1
+        },
+        "enemy_1191_krgrg_2": {
+          "skillCost": 1.2,
+          "hp": 1
+        },
+        "enemy_1191_krgrg": {
+          "skillCost": 1.2,
+          "hp": 1
+        },
+        "enemy_1203_sfhu_2": {
+          "skillCost": 1.3,
+          "hp": 1
+        },
+        "enemy_1207_sfji_2": {
+          "skillCost": 1.35,
+          "hp": 1,
+          "atk": 1.1,
+          "bat": 0.81818,
+          "speed": 1.15
+        },
+        "enemy_1195_sfyin_2": {
+          "skillCost": 1,
+          "hp": 1
+        },
+        "enemy_1375_ltnclr": {
+          "skillCost": 1.18,
+          "hp": 1
+        },
+        "enemy_1361_dthrow": {
+          "skillCost": 1.25,
+          "hp": 0.86
+        },
+        "enemy_1409_bdguad_2": {
+          "skillCost": 1.2,
+          "hp": 0.88,
+          "atk": 0.92
+        },
+        "enemy_2032_syboy2": {
+          "skillCost": 1.38,
+          "hp": 1
+        },
+        "enemy_2139_shdbj2": {
+          "skillCost": 1.5,
+          "hp": 0.92,
+          "atk": 0.93
+        },
+        "enemy_8010_mcnist_3": {
+          "skillCost": 1.85,
+          "hp": 0.4745,
+          "atk": 1.1
+        },
+        "enemy_1059_buster_2": {
+          "skillCost": 1.1,
+          "hp": 1
+        },
+        "enemy_1075_dmgswd": {
+          "skillCost": 1,
+          "hp": 1
+        },
+        "enemy_1093_ccsbr": {
+          "skillCost": 1,
+          "hp": 1
+        },
+        "enemy_1094_ccspm": {
+          "skillCost": 1,
+          "hp": 1
+        },
+        "enemy_1095_ccripr_2": {
+          "skillCost": 1,
+          "hp": 1
+        },
+        "enemy_1110_uamord_2": {
+          "skillCost": 1,
+          "hp": 1
+        },
+        "enemy_1187_krghd": {
+          "skillCost": 1,
+          "hp": 1
+        },
+        "enemy_1240_ltgint": {
+          "skillCost": 1,
+          "hp": 1.15,
+          "atk": 1.26
+        },
+        "enemy_1279_sgbdg": {
+          "skillCost": 1,
+          "hp": 1
+        },
+        "enemy_1377_ltnclo_2": {
+          "skillCost": 1.28,
+          "hp": 0.9
+        },
+        "enemy_1394_dhzts_2": {
+          "skillCost": 1.15,
+          "hp": 0.72
+        },
+        "enemy_5511_bigfish": {
+          "skillCost": 1.45,
+          "hp": 1
+        },
+        "enemy_7023_gatbb": {
+          "skillCost": 1,
+          "hp": 0.78
+        },
+        "enemy_1603_hlystp2": {
+          "skillCost": 1.8,
+          "hp": 1,
+          "atk": 1.344,
+          "bat": 0.9
+        },
+        "enemy_2125_dylnpp": {
+          "skillCost": 0.8,
+          "hp": 0.901,
+          "atk": 1.07
+        },
+        "enemy_1002_nsabr": {
+          "skillCost": 1,
+          "hp": 1.06,
+          "atk": 1.11
+        },
+        "enemy_1031_mrogue": {
+          "skillCost": 1,
+          "hp": 1
+        },
+        "enemy_1038_lunmag_2": {
+          "skillCost": 1.35,
+          "hp": 1
+        },
+        "enemy_1066_snbow": {
+          "skillCost": 1,
+          "hp": 1
+        },
+        "enemy_1099_nbkght": {
+          "skillCost": 1,
+          "hp": 1
+        },
+        "enemy_1104_lfkght_2": {
+          "skillCost": 1.1,
+          "hp": 0.66
+        },
+        "enemy_1143_merrpg": {
+          "skillCost": 1.12,
+          "hp": 1
+        },
+        "enemy_1193_krgbsk_2": {
+          "skillCost": 1,
+          "hp": 1
+        },
+        "enemy_1344_ddlamb": {
+          "skillCost": 1,
+          "hp": 1
+        },
+        "enemy_1350_mgcshp_2": {
+          "skillCost": 1.65,
+          "hp": 1
+        },
+        "enemy_10078_mprein_2": {
+          "skillCost": 1.22,
+          "hp": 1.25,
+          "atk": 1.35
+        },
+        "enemy_1101_plkght": {
+          "skillCost": 1.1,
+          "hp": 0.85
+        },
+        "enemy_1101_plkght_2": {
+          "skillCost": 1.1,
+          "hp": 0.85
+        },
+        "enemy_1101_plkght_3": {
+          "skillCost": 1.1,
+          "hp": 0.85
+        },
+        "rb_op_closur": {
+          "bat": 0.8,
+          "atk": 1.0622
+        },
+        "enemy_2016_csphtm": {
+          "statTier": 4,
+          "hp": 0.693,
+          "atk": 0.7198,
+          "bat": 0.78,
+          "speed": 1.14
+        },
+        "enemy_10162_mnctpt": {
+          "range": 6.28,
+          "atk": 0.572,
+          "bat": 1.32
+        },
+        "enemy_1041_lazerd": {
+          "hp": 1.3307,
+          "atk": 1.09242,
+          "maxRange": 3,
+          "bat": 0.9,
+          "speed": 0.932
+        },
+        "enemy_1041_lazerd_2": {
+          "hp": 1,
+          "atk": 0.94,
+          "maxRange": 3.9
+        },
+        "enemy_10123_uareap_2": {
+          "hp": 1.32,
+          "atk": 1.2995
+        },
+        "enemy_10044_wintun": {
+          "hp": 0.9435,
+          "atk": 0.85
+        },
+        "enemy_1320_wdrrl_2": {
+          "statRole": "坦克",
+          "atk": 1.51512,
+          "bat": 0.73,
+          "speed": 1.08,
+          "hp": 1.09
+        },
+        "enemy_1321_wdarft": {
+          "atk": 0.855,
+          "hp": 1.2768,
+          "bat": 0.88
+        },
+        "enemy_1112_emppnt": {
+          "range": 4.23,
+          "shellRadius": 1.9
+        },
+        "enemy_1112_emppnt_2": {
+          "range": 4.28,
+          "shellRadius": 1.9,
+          "atk": 0.95
+        },
+        "enemy_1503_talula": {
+          "hp": 1.08808,
+          "atk": 0.38419,
+          "bat": 0.85
+        },
+        "enemy_3002_ftrtal": {
+          "hp": 1.55232,
+          "atk": 0.85351,
+          "bat": 0.684,
+          "speed": 1.12
+        },
+        "enemy_1427_lrnazg": {
+          "hp": 1.22,
+          "bat": 0.82,
+          "atk": 1.07616
+        },
+        "enemy_1430_lrrook_2": {
+          "hp": 1.755,
+          "speed": 1.06
+        },
+        "enemy_1513_dekght_2": {
+          "hp": 1.16,
+          "atk": 0.96
+        },
+        "enemy_2002_bearmi": {
+          "hp": 1.22,
+          "atk": 1.22
+        },
+        "enemy_1024_mortar": {
+          "atk": 0.603,
+          "maxRange": 6,
+          "bat": 1.415
+        },
+        "enemy_2039_syskad": {
+          "hp": 1.704,
+          "atk": 1.782,
+          "range": 6.5,
+          "bat": 0.6734
+        },
+        "enemy_1506_patrt": {
+          "hp": 1.3,
+          "atk": 1.4,
+          "def": 1.2,
+          "res": 1.3
+        },
+        "rb_op_kalts2": {
+          "range": 5.9,
+          "hp": 1.09,
+          "speed": 0.942,
+          "atk": 0.55
+        },
+        "rb_op_amgoat": {
+          "range": 5.5,
+          "atk": 0.836
+        },
+        "rb_op_hsgma2": {
+          "hp": 1.25396,
+          "atk": 1.45848
+        },
+        "rb_op_clemnt": {
+          "hp": 1.4924,
+          "atk": 0.76245,
+          "bat": 0.72
+        },
+        "rb_op_oxi": {
+          "hp": 0.75,
+          "atk": 0.45942
+        },
+        "rb_op_thorn2": {
+          "atk": 0.81734,
+          "hp": 1.1445,
+          "speed": 0.962
+        },
+        "rb_op_wisdel": {
+          "hp": 1.2744,
+          "atk": 0.82568,
+          "bat": 0.85,
+          "speed": 1.4
+        },
+        "rb_op_svash2": {
+          "hp": 0.84,
+          "atk": 0.675,
+          "bat": 1.05
+        },
+        "enemy_1000_gopro_2": {
+          "hp": 1.311,
+          "speed": 0.914,
+          "atk": 1.1
+        },
+        "enemy_1195_sfyin": {
+          "hp": 1.44256,
+          "speed": 0.934,
+          "atk": 1.254,
+          "bat": 0.9
+        },
+        "enemy_1118_lidbox": {
+          "hp": 1.33,
+          "speed": 0.935,
+          "atk": 1.15,
+          "bat": 0.78
+        },
+        "enemy_1118_lidbox_2": {
+          "hp": 1.32,
+          "speed": 0.925,
+          "atk": 1.12,
+          "bat": 0.8
+        },
+        "enemy_1062_rager_2": {
+          "hp": 1.37813,
+          "atk": 1.5768,
+          "speed": 0.9911,
+          "bat": 0.92
+        },
+        "enemy_1019_jshoot_2": {
+          "atk": 0.9
+        },
+        "enemy_10034_cnvsax": {
+          "atk": 1.632,
+          "hp": 1.3225,
+          "speed": 1.2,
+          "bat": 0.85
+        },
+        "enemy_1168_dumage": {
+          "atk": 0.81
+        },
+        "enemy_1056_ganwar": {
+          "atk": 1.68728,
+          "hp": 1.07
+        },
+        "enemy_1057_gansho": {
+          "atk": 1.4514,
+          "bat": 0.93
+        },
+        "enemy_1057_gansho_2": {
+          "atk": 1.08
+        },
+        "enemy_2046_smwar": {
+          "atk": 1.08
+        },
+        "enemy_1006_shield": {
+          "hp": 1.06
+        },
+        "enemy_1501_demonk": {
+          "hp": 1.08,
+          "atk": 0.66,
+          "bat": 1.22
+        },
+        "enemy_1172_dugago_2": {
+          "hp": 1.0332,
+          "bat": 0.6
+        },
+        "rb_op_logos": {
+          "atk": 0.44109,
+          "hp": 1.3302,
+          "speed": 0.948,
+          "bat": 1.22
+        },
+        "rb_op_demkni": {
+          "hp": 1.02256,
+          "atk": 1.22,
+          "bat": 0.9
+        },
+        "enemy_1500_skulsr": {
+          "hp": 1.5,
+          "atk": 1.42,
+          "bat": 0.75,
+          "range": 4.7,
+          "speed": 1.2
+        },
+        "enemy_1513_dekght": {
+          "hp": 1.1,
+          "atk": 1.17,
+          "bat": 0.92
+        },
+        "enemy_1439_dslntf_2": {
+          "hp": 1.12,
+          "atk": 1.1448
+        },
+        "enemy_1509_mousek": {
+          "hp": 1.196,
+          "atk": 1.02,
+          "bat": 0.817,
+          "speed": 1.25
+        },
+        "enemy_1209_sfden_2": {
+          "hp": 1.25,
+          "atk": 1.28,
+          "bat": 0.9,
+          "speed": 1.35
+        },
+        "enemy_1275_dwlock_2": {
+          "hp": 1.25,
+          "atk": 1.196,
+          "bat": 0.9,
+          "range": 4.5
+        },
+        "enemy_1364_spnaxe_2": {
+          "hp": 1.15,
+          "atk": 1.05,
+          "bat": 0.9,
+          "speed": 1.12
+        },
+        "enemy_10027_vtsk": {
+          "atk": 0.74562,
+          "hp": 1.16,
+          "bat": 0.77,
+          "speed": 1.2
+        },
+        "rb_op_mantra": {
+          "atk": 0.31039,
+          "range": 5.4,
+          "hp": 1.452,
+          "speed": 0.952
+        },
+        "rb_op_agoat2": {
+          "atk": 0.5
+        },
+        "enemy_1291_dusrch_2": {
+          "hp": 0.84,
+          "atk": 0.88
+        },
+        "enemy_1234_dsubrl": {
+          "atk": 1.25664,
+          "hp": 1.071,
+          "bat": 0.87
+        },
+        "enemy_1409_bdguad_3": {
+          "hp": 0.8228,
+          "atk": 0.8816,
+          "bat": 0.9
+        },
+        "enemy_10127_rkmbst_2": {
+          "hp": 0.749,
+          "atk": 0.85
+        },
+        "enemy_10116_ymgtop": {
+          "atk": 0.8652
+        },
+        "enemy_1050_lslime": {
+          "atk": 0.6192
+        },
+        "enemy_1512_mcmstr": {
+          "atk": 0.46366,
+          "bat": 1.09,
+          "hp": 1.04
+        },
+        "enemy_1511_mdrock": {
+          "hp": 0.85,
+          "atk": 0.9
+        },
+        "enemy_10094_crstf": {
+          "atk": 1.14
+        },
+        "enemy_10087_hlchgr": {
+          "atk": 1.06,
+          "hp": 1.092,
+          "speed": 0.964
+        },
+        "enemy_10031_cnvsld": {
+          "atk": 0.88
+        },
+        "enemy_1014_rogue_2": {
+          "atk": 1.13,
+          "hp": 1.1025,
+          "speed": 0.972
+        },
+        "enemy_1021_bslime": {
+          "atk": 0.79
+        },
+        "enemy_1116_liprr": {
+          "atk": 1.16,
+          "hp": 1.134,
+          "bat": 0.9,
+          "speed": 0.968
+        },
+        "enemy_1147_dshond": {
+          "hp": 1.15,
+          "speed": 0.91
+        },
+        "enemy_1148_dssbr": {
+          "atk": 1.04,
+          "hp": 1.05,
+          "speed": 0.982
+        },
+        "enemy_1148_dssbr_2": {
+          "atk": 1.04,
+          "hp": 1.05,
+          "speed": 0.982
+        },
+        "enemy_1165_duhond": {
+          "hp": 1.1845,
+          "speed": 0.922
+        },
+        "enemy_1165_duhond_2": {
+          "hp": 1.15,
+          "speed": 0.922
+        },
+        "enemy_1267_nhpbr": {
+          "atk": 0.74,
+          "bat": 1.09
+        },
+        "enemy_1325_cbgpro": {
+          "hp": 1.1845,
+          "speed": 0.92
+        },
+        "enemy_1325_cbgpro_2": {
+          "hp": 1.15,
+          "speed": 0.92
+        },
+        "enemy_1422_lrsldr": {
+          "atk": 0.91
+        },
+        "enemy_1433_dsbasi": {
+          "hp": 1.1845,
+          "speed": 0.928
+        },
+        "enemy_1433_dsbasi_2": {
+          "hp": 1.15,
+          "speed": 0.928
+        },
+        "enemy_2021_syfish": {
+          "atk": 1.07,
+          "hp": 1.092,
+          "speed": 0.964
+        },
+        "enemy_1005_yokai_2": {
+          "atk": 0.92
+        },
+        "enemy_1019_jshoot": {
+          "atk": 0.738
+        },
+        "enemy_1040_bombd": {
+          "atk": 0.952
+        },
+        "enemy_1213_mtrsnp": {
+          "atk": 0.84,
+          "bat": 1.1
+        },
+        "enemy_1407_hummbd": {
+          "atk": 1.13
+        },
+        "enemy_1092_mdgint": {
+          "hp": 1.209,
+          "atk": 1.2615
+        },
+        "enemy_1169_duphlx_2": {
+          "hp": 1.08
+        },
+        "enemy_1254_lypa": {
+          "hp": 1.155,
+          "speed": 0.97
+        },
+        "enemy_2009_csaudc": {
+          "hp": 1.155,
+          "speed": 0.98
+        },
+        "enemy_10042_prtrop_2": {
+          "atk": 0.84
+        },
+        "enemy_1025_reveng_2": {
+          "atk": 0.85
+        },
+        "enemy_1166_dusbr_2": {
+          "atk": 0.94
+        },
+        "enemy_1299_ymkilr": {
+          "atk": 0.79
+        },
+        "enemy_1502_crowns": {
+          "atk": 1.1,
+          "hp": 1.09,
+          "speed": 0.94
+        },
+        "enemy_10099_crvln": {
+          "atk": 0.8,
+          "bat": 1.15
+        },
+        "enemy_1074_dbskar": {
+          "atk": 1.09,
+          "hp": 1.13,
+          "bat": 0.77,
+          "speed": 1.18
+        },
+        "enemy_1168_dumage_2": {
+          "atk": 0.77,
+          "hp": 1.05,
+          "speed": 0.976
+        },
+        "enemy_1275_dwlock": {
+          "atk": 0.85
+        },
+        "enemy_1376_ltndru": {
+          "atk": 1.25,
+          "hp": 1.12,
+          "bat": 0.75,
+          "speed": 1.14
+        },
+        "enemy_1047_sagent": {
+          "atk": 0.91,
+          "bat": 1.05
+        },
+        "enemy_1174_duholy": {
+          "hp": 1.07
+        },
+        "enemy_1292_duskld": {
+          "bat": 0.8,
+          "hp": 1.12
+        },
+        "enemy_1175_dushdo_2": {
+          "bat": 0.85
+        },
+        "enemy_10067_ftsjc": {
+          "atk": 0.92
+        },
+        "enemy_1197_sfshu_2": {
+          "atk": 1.1978,
+          "hp": 1.3663,
+          "bat": 0.78,
+          "speed": 0.931
+        },
+        "enemy_1439_dslntf": {
+          "hp": 1.15,
+          "atk": 1.14,
+          "speed": 1.17
+        },
+        "enemy_1161_tidmag": {
+          "atk": 0.93,
+          "bat": 1.15
+        },
+        "enemy_1161_tidmag_2": {
+          "atk": 0.93,
+          "bat": 1.15
+        },
+        "enemy_1022_dmage_2": {
+          "atk": 1.08
+        },
+        "enemy_1024_mortar_2": {
+          "atk": 0.68,
+          "bat": 1.24
+        },
+        "enemy_1069_icebrk_2": {
+          "atk": 1.19,
+          "hp": 1.1,
+          "bat": 0.83
+        },
+        "enemy_1076_bsthmr": {
+          "atk": 1.29,
+          "hp": 1.15,
+          "bat": 0.76,
+          "speed": 1.17
+        },
+        "enemy_1162_magmot": {
+          "atk": 0.42509,
+          "bat": 1.4384
+        },
+        "enemy_1182_flasrt_3": {
+          "atk": 0.66,
+          "bat": 1.3
+        },
+        "enemy_1183_mlasrt": {
+          "atk": 0.74,
+          "bat": 1.23
+        },
+        "enemy_1183_mlasrt_3": {
+          "atk": 0.76,
+          "bat": 1.21
+        },
+        "enemy_1389_winbab_2": {
+          "atk": 0.8,
+          "bat": 1.12
+        },
+        "enemy_1427_lrnazg_2": {
+          "atk": 1.17558,
+          "hp": 1.1305,
+          "bat": 0.65,
+          "speed": 1.13
+        },
+        "enemy_1504_cqbw": {
+          "hp": 1.05,
+          "speed": 0.974
+        },
+        "enemy_2135_shkrbt": {
+          "atk": 1.368
+        },
+        "enemy_2085_skzjxd": {
+          "hp": 0.8064
+        },
+        "enemy_1528_manfri": {
+          "atk": 0.972
+        },
+        "enemy_1539_reid": {
+          "atk": 0.91
+        },
+        "enemy_10229_agactr_2": {
+          "atk": 1.12,
+          "bat": 0.94
+        },
+        "enemy_2089_skzjkl": {
+          "hp": 0.76712,
+          "atk": 0.7315,
+          "speed": 1.16
+        },
+        "enemy_10122_uacann_2": {
+          "atk": 0.76,
+          "bat": 1.17
+        },
+        "rb_op_rosmon": {
+          "atk": 0.85
+        },
+        "rb_op_sbell2": {
+          "hp": 1.155,
+          "speed": 0.963,
+          "atk": 0.76873
+        },
+        "enemy_2124_dyjsfg": {
+          "hp": 0.85217,
+          "atk": 0.522
+        },
+        "rb_op_leizi2": {
+          "atk": 1.0176,
+          "hp": 1.15
+        },
+        "rb_op_glady": {
+          "atk": 0.91661,
+          "hp": 1.14
+        },
+        "rb_op_yato2": {
+          "atk": 1.9836,
+          "hp": 0.56925,
+          "speed": 1.15
+        },
+        "enemy_1507_mephi": {
+          "hp": 0.84,
+          "atk": 0.72,
+          "bat": 0.66667
+        },
+        "rb_op_haruka": {
+          "atk": 0.6
+        },
+        "rb_op_monstr": {
+          "hp": 0.688,
+          "atk": 0.77
+        },
+        "rb_op_ela": {
+          "atk": 1.8
+        },
+        "enemy_1510_frstar2": {
+          "hp": 1.15,
+          "bat": 0.88
+        },
+        "enemy_1535_wlfmster": {
+          "hp": 0.8,
+          "atk": 0.828
+        },
+        "enemy_2005_axetro": {
+          "atk": 1.14,
+          "hp": 1.1
+        },
+        "enemy_2082_skzdd": {
+          "atk": 0.855,
+          "hp": 0.93
+        },
+        "rb_op_shu": {
+          "bat": 0.9
+        },
+        "rb_op_aglna2": {
+          "atk": 1.13
+        },
+        "enemy_2003_rockman": {
+          "hp": 1.17,
+          "atk": 1.24
+        },
+        "rb_op_mostma": {
+          "atk": 0.92
+        },
+        "rb_op_huang": {
+          "hp": 1.12,
+          "atk": 1.1
+        },
+        "rb_op_phenxi": {
+          "atk": 0.94
+        },
+        "enemy_10147_nsbomb": {
+          "atk": 2.5
+        },
+        "enemy_1517_xi": {
+          "hp": 0.93
+        },
+        "enemy_1273_stmgun_2": {
+          "atk": 1.1
+        }
+      },
+      "phaseHp": {
+        "1162": 0.88,
+        "1163": 0.88,
+        "1172": 0.68,
+        "1288": 0.82,
+        "1292": 0.82,
+        "1332": 0.92,
+        "1506": 0.64,
+        "1510": 0.66,
+        "1512": 0.82,
+        "1514": 0.69,
+        "1516": 0.66,
+        "1517": 0.62,
+        "1525": 0.64,
+        "1528": 0.64,
+        "1535": 0.64,
+        "1539": 0.84,
+        "1546": 0.76,
+        "1547": 0.7,
+        "1571": 0.88,
+        "1580": 0.59,
+        "2037": 0.76,
+        "2038": 0.92,
+        "2039": 0.69,
+        "2080": 0.72,
+        "2082": 0.62,
+        "2089": 0.56,
+        "2150": 0.64,
+        "7012": 0.72,
+        "10098": 0.66,
+        "rb_op_hsgma2": 0.68
+      },
+      "healerAtkByTier": [
+        0.16,
+        0.21,
+        0.26,
+        0.4,
+        1.34,
+        1.52
+      ]
+    },
+    "tierLabels": {
+      "1": {
+        "code": "I",
+        "name": "I",
+        "color": "#FFFFFF"
+      },
+      "2": {
+        "code": "II",
+        "name": "II",
+        "color": "#4ADE80"
+      },
+      "3": {
+        "code": "III",
+        "name": "III",
+        "color": "#38BDF8"
+      },
+      "4": {
+        "code": "IV",
+        "name": "IV",
+        "color": "#F87171"
+      },
+      "5": {
+        "code": "V",
+        "name": "V",
+        "color": "#FACC15"
+      },
+      "6": {
+        "code": "VI",
+        "name": "VI",
+        "color": "#CC95FF"
+      }
+    },
+    "tierStatTargets": {
+      "1": {
+        "hp": 1150,
+        "dps": 95,
+        "multiplier": 1,
+        "rangedReach": 3.6
+      },
+      "2": {
+        "hp": 1550,
+        "dps": 125,
+        "multiplier": 1,
+        "rangedReach": 4
+      },
+      "3": {
+        "hp": 2220,
+        "dps": 165,
+        "multiplier": 1,
+        "rangedReach": 4.45
+      },
+      "4": {
+        "hp": 2980,
+        "dps": 215,
+        "siegeMultiplierOnSiegeTag": 2.2,
+        "multiplier": 1,
+        "rangedReach": 4.95
+      },
+      "5": {
+        "hp": 4000,
+        "dps": 280,
+        "siegeMultiplierOnSiegeTag": 2.5,
+        "multiplier": 1,
+        "rangedReach": 5.45
+      },
+      "6": {
+        "hp": 4600,
+        "dps": 315,
+        "siegeMultiplierOnSiegeTag": 2.5,
+        "multiplier": 1,
+        "rangedReach": 5.9,
+        "healerDps": 355
+      }
+    },
+    "abilityMultipliers": {
+      "S0_STAT": 1,
+      "stealth": 1.15,
+      "berserk": 1.15,
+      "slowOnHit": 1.2,
+      "stunOnHit": 1.2,
+      "armorAura": 1.25,
+      "heal": 1.25,
+      "trueDamage": 1.25,
+      "splash": 1.3,
+      "deathBoom": 1.3,
+      "summonMinion": 1.3,
+      "multiTarget": 1.35,
+      "hasPhase2": 1.45
+    },
+    "maxAbilityMultiplierCap": 1.85,
+    "roleDefenseCaps": {
+      "AIR": {
+        "def": [
+          60,
+          260
+        ],
+        "res": [
+          5,
+          30
+        ]
+      },
+      "RANGED_PHYS": {
+        "def": [
+          60,
+          300
+        ],
+        "res": [
+          0,
+          25
+        ]
+      },
+      "RANGED_ARTS": {
+        "def": [
+          60,
+          320
+        ],
+        "res": [
+          15,
+          50
+        ]
+      },
+      "AOE": {
+        "def": [
+          80,
+          380
+        ],
+        "res": [
+          10,
+          35
+        ]
+      },
+      "SUPPORT": {
+        "def": [
+          80,
+          350
+        ],
+        "res": [
+          15,
+          45
+        ]
+      },
+      "MELEE_DPS": {
+        "def": [
+          120,
+          650
+        ],
+        "res": [
+          5,
+          35
+        ]
+      },
+      "TANK": {
+        "def": [
+          220,
+          1300
+        ],
+        "res": [
+          0,
+          40
+        ]
+      }
+    }
+  },
+  "patrol": {
+    "modelId": "enemy_9037_aceel",
+    "name": "假想敌：鳍",
+    "skel": "/assets/spine/enemy/enemy_9037_aceel/enemy_9037_aceel.skel",
+    "modelScale": 1,
+    "modelScaleY": 1,
+    "visualWidth": 2.15475,
+    "visualHeight": 1.37116,
+    "visualBase": -0.08449,
+    "bodyRadius": 0.542,
+    "attackSeconds": 0.5654601861427094,
+    "windupTicks": 4,
+    "hp": 90000,
+    "atk": 750,
+    "def": 180,
+    "res": 30,
+    "damageType": "ARTS",
+    "bat": 2.5,
+    "range": 1.8,
+    "speed": 1.6,
+    "targetMask": "GROUND"
+  },
+  "treasure": {
+    "modelId": "enemy_9038_achest",
+    "name": "“模拟宝藏”",
+    "skel": "/assets/spine/enemy/enemy_9038_achest/enemy_9038_achest.skel",
+    "modelScale": 1,
+    "modelScaleY": 1,
+    "visualWidth": 0.7,
+    "visualHeight": 0.54438,
+    "visualBase": 0.00547,
+    "bodyRadius": 0.25,
+    "positions": [
+      [
+        0,
+        -5
+      ],
+      [
+        0,
+        -3
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        5
+      ]
+    ],
+    "hp": 3000,
+    "bounty": 10
+  },
+  "coreShield": {
+    "durationSec": 20,
+    "reduction": 0.6
+  },
+  "finale": {
+    "warningSec": 5100,
+    "startSec": 5400,
+    "maxDurationSec": 300
+  },
+  "outpost": {
+    "modelId": "enemy_1179_aruarw_2",
+    "skel": "/assets/local/spine/enemy/enemy_1179_aruarw_2/enemy_1179_aruarw_2.skel",
+    "modelScale": 1,
+    "modelScaleY": 1,
+    "visualWidth": 1.6435,
+    "visualHeight": 1.26026,
+    "visualBase": 0.01286,
+    "bodyRadius": 0.479,
+    "name": "无胄盟弩手组长",
+    "idleClip": "Idle",
+    "attackClip": "Attack",
+    "attackSeconds": 0.8571428717399134,
+    "windupTicks": 4,
+    "fxKind": "crossbow",
+    "trueSight": true,
+    "trueSightRadiusTiles": 6,
+    "position": [
+      -12.75,
+      0
+    ],
+    "hpRatio": 0.4,
+    "def": 200,
+    "res": 30,
+    "taunt": 0,
+    "damageType": "PHYSICAL",
+    "atk": 780,
+    "rangeTiles": 6,
+    "atkIntervalSec": 1.8,
+    "antiAir": true
+  }
+}

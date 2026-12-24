@@ -1,0 +1,2292 @@
+{
+  "version": 1,
+  "explicit": true,
+  "enemies": [
+    {
+      "id": "enemy_1009_lurker",
+      "name": "潜伏者",
+      "role": "突击",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1017_defdrn",
+      "name": "御4",
+      "role": "辅助",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1019_jshoot",
+      "name": "隐形弩手",
+      "role": "输出",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1019_jshoot_2",
+      "name": "隐形弩手组长",
+      "role": "输出",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1021_bslime",
+      "name": "高能源石虫",
+      "role": "突击",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1023_jmage",
+      "name": "隐形术师",
+      "role": "输出",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1025_reveng",
+      "name": "寻仇者",
+      "role": "突击",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1040_bombd",
+      "name": "暴鸰",
+      "role": "输出",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1042_frostd",
+      "name": "寒霜",
+      "role": "辅助",
+      "tier": 2
+    },
+    {
+      "id": "enemy_1045_hammer",
+      "name": "粉碎攻坚手",
+      "role": "坦克",
+      "tier": 2
+    },
+    {
+      "id": "enemy_1045_hammer_2",
+      "name": "粉碎攻坚组长",
+      "role": "坦克",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1050_lslime",
+      "name": "“庞贝”",
+      "role": "输出",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1067_snslime",
+      "name": "冰爆源石虫",
+      "role": "突击",
+      "tier": 2
+    },
+    {
+      "id": "enemy_1072_dlancer",
+      "name": "萨卡兹穿刺手",
+      "role": "突击",
+      "tier": 2
+    },
+    {
+      "id": "enemy_1081_sotisd",
+      "name": "游击队盾卫",
+      "role": "坦克",
+      "tier": 2
+    },
+    {
+      "id": "enemy_1112_emppnt",
+      "name": "帝国炮火先兆者",
+      "role": "输出",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1112_emppnt_2",
+      "name": "帝国炮火中枢先兆者",
+      "role": "输出",
+      "tier": 4
+    },
+    {
+      "id": "enemy_1116_liprr",
+      "name": "普通囚犯",
+      "role": "突击",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1118_lidbox_2",
+      "name": "拳师囚犯",
+      "role": "突击",
+      "tier": 2
+    },
+    {
+      "id": "enemy_1119_vofsd",
+      "name": "强壮囚犯",
+      "role": "坦克",
+      "tier": 2
+    },
+    {
+      "id": "enemy_1121_lifbos_2",
+      "name": "传奇重犯",
+      "role": "坦克",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1148_dssbr",
+      "name": "底海滑动者",
+      "role": "突击",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1148_dssbr_2",
+      "name": "富营养的滑动者",
+      "role": "突击",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1158_divman",
+      "name": "潜水员",
+      "role": "输出",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1160_hvyslr",
+      "name": "码头水手",
+      "role": "坦克",
+      "tier": 2
+    },
+    {
+      "id": "enemy_1161_tidmag",
+      "name": "控潮术师",
+      "role": "输出",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1161_tidmag_2",
+      "name": "领潮员",
+      "role": "输出",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1162_magmot",
+      "name": "术师快艇",
+      "role": "输出",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1165_duhond_2",
+      "name": "深池侦察犬pro",
+      "role": "突击",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1166_dusbr_2",
+      "name": "深池侦察队长",
+      "role": "突击",
+      "tier": 2
+    },
+    {
+      "id": "enemy_1168_dumage",
+      "name": "深池暗影术师",
+      "role": "输出",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1168_dumage_2",
+      "name": "深池暗影术师队长",
+      "role": "输出",
+      "tier": 2
+    },
+    {
+      "id": "enemy_1169_duphlx",
+      "name": "深池方阵战士",
+      "role": "坦克",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1169_duphlx_2",
+      "name": "深池方阵指挥官",
+      "role": "坦克",
+      "tier": 2
+    },
+    {
+      "id": "enemy_1170_dushld",
+      "name": "深池重甲卫士",
+      "role": "坦克",
+      "tier": 2
+    },
+    {
+      "id": "enemy_1170_dushld_2",
+      "name": "深池重甲卫士队长",
+      "role": "坦克",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1172_dugago",
+      "name": "守墓石像",
+      "role": "坦克",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1172_dugago_2",
+      "name": "愤怒的守墓石像",
+      "role": "坦克",
+      "tier": 4
+    },
+    {
+      "id": "enemy_1174_duholy",
+      "name": "深池伙友卫队",
+      "role": "坦克",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1174_duholy_2",
+      "name": "深池伙友卫队精英",
+      "role": "坦克",
+      "tier": 4
+    },
+    {
+      "id": "enemy_1175_dushdo_2",
+      "name": "深池伙友影刃精英",
+      "role": "突击",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1183_mlasrt",
+      "name": "无胄盟清扫小队",
+      "role": "输出",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1195_sfyin",
+      "name": "磨砻",
+      "role": "突击",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1197_sfshu_2",
+      "name": "雅气",
+      "role": "突击",
+      "tier": 2
+    },
+    {
+      "id": "enemy_1209_sfden_2",
+      "name": "堂皇",
+      "role": "坦克",
+      "tier": 4
+    },
+    {
+      "id": "enemy_1229_darmy",
+      "name": "萨卡兹王庭军战士",
+      "role": "突击",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1234_dsubrl",
+      "name": "深溟巢涌者",
+      "role": "输出",
+      "tier": 2
+    },
+    {
+      "id": "enemy_1234_dsubrl_2",
+      "name": "富营养的巢涌者",
+      "role": "坦克",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1249_lysdb_2",
+      "name": "莱茵生命防卫科高级成员",
+      "role": "坦克",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1267_nhpbr",
+      "name": "萨卡兹枯朽战士",
+      "role": "突击",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1267_nhpbr_2",
+      "name": "萨卡兹枯朽战士组长",
+      "role": "突击",
+      "tier": 2
+    },
+    {
+      "id": "enemy_1270_nhstlk",
+      "name": "逐腐兽",
+      "role": "突击",
+      "tier": 2
+    },
+    {
+      "id": "enemy_1270_nhstlk_2",
+      "name": "疯狂的逐腐兽",
+      "role": "突击",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1272_nhtank_2",
+      "name": "尖端萨卡兹枯朽战车",
+      "role": "输出",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1273_stmgun_2",
+      "name": "高准度伦蒂尼姆城防自行炮",
+      "role": "输出",
+      "tier": 4
+    },
+    {
+      "id": "enemy_1275_dwlock_2",
+      "name": "萨卡兹王庭军精锐术师",
+      "role": "输出",
+      "tier": 4
+    },
+    {
+      "id": "enemy_1288_duskls",
+      "name": "深池逐火战士",
+      "role": "突击",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1288_duskls_2",
+      "name": "深池逐火精锐战士",
+      "role": "突击",
+      "tier": 2
+    },
+    {
+      "id": "enemy_1292_duskld",
+      "name": "深池逐火护卫",
+      "role": "突击",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1299_ymkilr",
+      "name": "山海众头目",
+      "role": "突击",
+      "tier": 2
+    },
+    {
+      "id": "enemy_1299_ymkilr_2",
+      "name": "山海众秘使",
+      "role": "突击",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1305_mhslim_2",
+      "name": "炽焰源石虫",
+      "role": "输出",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1320_wdrrl_2",
+      "name": "萨卡兹悖谬暴虐兵长",
+      "role": "输出",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1321_wdarft",
+      "name": "枯朽萃聚使徒",
+      "role": "输出",
+      "tier": 4
+    },
+    {
+      "id": "enemy_1328_cbjedi",
+      "name": "弧光锋卫",
+      "role": "突击",
+      "tier": 2
+    },
+    {
+      "id": "enemy_1329_cbshld",
+      "name": "弧光镜卫",
+      "role": "坦克",
+      "tier": 2
+    },
+    {
+      "id": "enemy_1329_cbshld_2",
+      "name": "弧光镜卫长",
+      "role": "坦克",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1355_mrfly_2",
+      "name": "护障·P",
+      "role": "辅助",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1364_spnaxe_2",
+      "name": "萨卡兹骸骨拷打者",
+      "role": "输出",
+      "tier": 4
+    },
+    {
+      "id": "enemy_1389_winbab_2",
+      "name": "访问团强攻冠军",
+      "role": "输出",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1402_tgshd_2",
+      "name": "重装侦察兵",
+      "role": "坦克",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1407_hummbd",
+      "name": "远眺",
+      "role": "输出",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1422_lrsldr",
+      "name": "萨卡兹枯朽前锋",
+      "role": "突击",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1422_lrsldr_2",
+      "name": "萨卡兹枯朽辟路前锋",
+      "role": "突击",
+      "tier": 2
+    },
+    {
+      "id": "enemy_1425_lrcmra_2",
+      "name": "渎罪奇美拉",
+      "role": "坦克",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1427_lrnazg",
+      "name": "“灵幛”",
+      "role": "突击",
+      "tier": 4
+    },
+    {
+      "id": "enemy_1439_dslntf",
+      "name": "元核孽生者",
+      "role": "突击",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1439_dslntf_2",
+      "name": "异光体孽生者",
+      "role": "突击",
+      "tier": 4
+    },
+    {
+      "id": "enemy_1500_skulsr",
+      "name": "碎骨",
+      "role": "输出",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1501_demonk",
+      "name": "萨卡兹百夫长",
+      "role": "突击",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1502_crowns",
+      "name": "弑君者",
+      "role": "突击",
+      "tier": 2
+    },
+    {
+      "id": "enemy_1504_cqbw",
+      "name": "W",
+      "role": "输出",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1509_mousek",
+      "name": "“鼠王”",
+      "role": "输出",
+      "tier": 4
+    },
+    {
+      "id": "enemy_1511_mdrock",
+      "name": "泥岩",
+      "role": "坦克",
+      "tier": 4
+    },
+    {
+      "id": "enemy_1512_mcmstr",
+      "name": "“巨大的丑东西”",
+      "role": "突击",
+      "tier": 4
+    },
+    {
+      "id": "enemy_1513_dekght",
+      "name": "腐败骑士",
+      "role": "坦克",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1513_dekght_2",
+      "name": "凋零骑士",
+      "role": "输出",
+      "tier": 4
+    },
+    {
+      "id": "enemy_1516_jakill",
+      "name": "杰斯顿·威廉姆斯",
+      "role": "坦克",
+      "tier": 4
+    },
+    {
+      "id": "enemy_1517_xi",
+      "name": "“自在”",
+      "role": "坦克",
+      "tier": 4
+    },
+    {
+      "id": "enemy_1525_blkswb",
+      "name": "锏",
+      "role": "输出",
+      "tier": 4
+    },
+    {
+      "id": "enemy_1535_wlfmster",
+      "name": "扎罗，“狼之主”",
+      "role": "坦克",
+      "tier": 4
+    },
+    {
+      "id": "enemy_1539_reid",
+      "name": "“复仇者”",
+      "role": "突击",
+      "tier": 4
+    },
+    {
+      "id": "enemy_2003_rockman",
+      "name": "迷路的巨像",
+      "role": "坦克",
+      "tier": 4
+    },
+    {
+      "id": "enemy_2005_axetro",
+      "name": "“遗弃者”",
+      "role": "输出",
+      "tier": 3
+    },
+    {
+      "id": "enemy_2009_csaudc",
+      "name": "骇笑看客",
+      "role": "坦克",
+      "tier": 2
+    },
+    {
+      "id": "enemy_2010_csdcr",
+      "name": "绯红歌伶",
+      "role": "输出",
+      "tier": 3
+    },
+    {
+      "id": "enemy_2016_csphtm",
+      "name": "卢西恩，“猩红血钻”",
+      "role": "输出",
+      "tier": 3
+    },
+    {
+      "id": "enemy_2021_syfish",
+      "name": "骨海漂流体",
+      "role": "突击",
+      "tier": 1
+    },
+    {
+      "id": "enemy_2025_syufo",
+      "name": "掠海漂移体",
+      "role": "输出",
+      "tier": 3
+    },
+    {
+      "id": "enemy_2050_smsha",
+      "name": "陷落雪祀",
+      "role": "输出",
+      "tier": 3
+    },
+    {
+      "id": "enemy_2052_smgia",
+      "name": "纠缠藤蔓",
+      "role": "坦克",
+      "tier": 3
+    },
+    {
+      "id": "enemy_2085_skzjxd",
+      "name": "圆仔",
+      "role": "坦克",
+      "tier": 4
+    },
+    {
+      "id": "enemy_2124_dyjsfg",
+      "name": "矩兽",
+      "role": "坦克",
+      "tier": 5
+    },
+    {
+      "id": "enemy_10018_sgrobh",
+      "name": "“独轮车玩具”",
+      "role": "输出",
+      "tier": 2
+    },
+    {
+      "id": "enemy_10027_vtsk",
+      "name": "“帝国的甲胄”",
+      "role": "输出",
+      "tier": 4
+    },
+    {
+      "id": "enemy_10031_cnvsld",
+      "name": "业余竞演者",
+      "role": "突击",
+      "tier": 1
+    },
+    {
+      "id": "enemy_10034_cnvsax",
+      "name": "节日爵士乐手",
+      "role": "输出",
+      "tier": 2
+    },
+    {
+      "id": "enemy_10042_prtrop_2",
+      "name": "扶桥老手",
+      "role": "突击",
+      "tier": 2
+    },
+    {
+      "id": "enemy_10044_wintun",
+      "name": "咸鳞汁推荐者",
+      "role": "坦克",
+      "tier": 2
+    },
+    {
+      "id": "enemy_10054_cjhot",
+      "name": "鼎沸",
+      "role": "坦克",
+      "tier": 3
+    },
+    {
+      "id": "enemy_10067_ftsjc",
+      "name": "灼藤",
+      "role": "突击",
+      "tier": 3
+    },
+    {
+      "id": "enemy_10084_hlegle",
+      "name": "“萨科塔之眼”",
+      "role": "输出",
+      "tier": 2
+    },
+    {
+      "id": "enemy_10087_hlchgr",
+      "name": "圣堂剑士",
+      "role": "突击",
+      "tier": 1
+    },
+    {
+      "id": "enemy_10094_crstf",
+      "name": "临时收音师",
+      "role": "突击",
+      "tier": 1
+    },
+    {
+      "id": "enemy_10097_crshd",
+      "name": "心虚设计师",
+      "role": "坦克",
+      "tier": 2
+    },
+    {
+      "id": "enemy_10098_crhro",
+      "name": "主角阵营角色",
+      "role": "坦克",
+      "tier": 2
+    },
+    {
+      "id": "enemy_10099_crvln",
+      "name": "反派阵营角色",
+      "role": "输出",
+      "tier": 2
+    },
+    {
+      "id": "enemy_10112_ymgds",
+      "name": "冒失的小弟",
+      "role": "突击",
+      "tier": 1
+    },
+    {
+      "id": "enemy_10116_ymgtop",
+      "name": "水遁忍者",
+      "role": "突击",
+      "tier": 3
+    },
+    {
+      "id": "enemy_10118_ymgprc",
+      "name": "澪",
+      "role": "坦克",
+      "tier": 3
+    },
+    {
+      "id": "enemy_10122_uacann_2",
+      "name": "集团军重型火炮",
+      "role": "输出",
+      "tier": 4
+    },
+    {
+      "id": "enemy_10127_rkmbst_2",
+      "name": "异质裂兽·α",
+      "role": "坦克",
+      "tier": 3
+    },
+    {
+      "id": "enemy_10138_xdsnow",
+      "name": "雪孩子",
+      "role": "突击",
+      "tier": 1
+    },
+    {
+      "id": "enemy_10144_xdelk_2",
+      "name": "乌顶巨角卢鲁",
+      "role": "坦克",
+      "tier": 2
+    },
+    {
+      "id": "enemy_10156_mncrer",
+      "name": "新手祭司学徒",
+      "role": "坦克",
+      "tier": 1
+    },
+    {
+      "id": "enemy_10162_mnctpt",
+      "name": "自制投石机",
+      "role": "输出",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1000_gopro_2",
+      "name": "猎狗pro",
+      "role": "突击",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1001_bigbo",
+      "name": "大鲍勃",
+      "role": "坦克",
+      "tier": 2
+    },
+    {
+      "id": "enemy_1005_yokai_2",
+      "name": "妖怪MKII",
+      "role": "输出",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1005_yokai_3",
+      "name": "威龙",
+      "role": "输出",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1006_shield_2",
+      "name": "重装防御组长",
+      "role": "坦克",
+      "tier": 2
+    },
+    {
+      "id": "enemy_1006_shield_3",
+      "name": "重装五十夫长",
+      "role": "坦克",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1010_demon",
+      "name": "萨卡兹大剑手",
+      "role": "突击",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1041_lazerd",
+      "name": "法术大师A1",
+      "role": "输出",
+      "tier": 2
+    },
+    {
+      "id": "enemy_1041_lazerd_2",
+      "name": "法术大师A2",
+      "role": "输出",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1043_zomsbr",
+      "name": "宿主士兵",
+      "role": "突击",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1046_agent",
+      "name": "步兵",
+      "role": "突击",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1061_zomshd",
+      "name": "宿主重装士兵",
+      "role": "坦克",
+      "tier": 2
+    },
+    {
+      "id": "enemy_1071_dftman",
+      "name": "萨卡兹刀兵",
+      "role": "突击",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1092_mdgint",
+      "name": "泥岩巨像",
+      "role": "坦克",
+      "tier": 2
+    },
+    {
+      "id": "enemy_1213_mtrsnp",
+      "name": "寻路者狙击手",
+      "role": "输出",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1249_lysdb",
+      "name": "莱茵生命防卫科成员",
+      "role": "突击",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1254_lypa",
+      "name": "实验用动力装甲",
+      "role": "坦克",
+      "tier": 2
+    },
+    {
+      "id": "enemy_1275_dwlock",
+      "name": "萨卡兹王庭军术师",
+      "role": "输出",
+      "tier": 2
+    },
+    {
+      "id": "enemy_1325_cbgpro",
+      "name": "军用猎狗",
+      "role": "突击",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1325_cbgpro_2",
+      "name": "高级军用猎狗",
+      "role": "突击",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1376_ltndru",
+      "name": "残党乐团鼓手",
+      "role": "输出",
+      "tier": 2
+    },
+    {
+      "id": "enemy_1381_winman",
+      "name": "访问团新兵",
+      "role": "突击",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1381_winman_2",
+      "name": "访问团老兵",
+      "role": "突击",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1413_mmstck",
+      "name": "赏金猎人“骑士”",
+      "role": "突击",
+      "tier": 2
+    },
+    {
+      "id": "enemy_1415_mmkabi_2",
+      "name": "温顺的武装大驮兽",
+      "role": "坦克",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1433_dsbasi",
+      "name": "单核掠食者",
+      "role": "突击",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1433_dsbasi_2",
+      "name": "异光体掠食者",
+      "role": "突击",
+      "tier": 1
+    },
+    {
+      "id": "enemy_2002_bearmi",
+      "name": "高普尼克",
+      "role": "坦克",
+      "tier": 3
+    },
+    {
+      "id": "enemy_2135_shkrbt",
+      "name": "聆风猎手",
+      "role": "输出",
+      "tier": 3
+    },
+    {
+      "id": "enemy_10043_sailor",
+      "name": "寻险水手",
+      "role": "突击",
+      "tier": 1
+    },
+    {
+      "id": "enemy_10124_uashld_2",
+      "name": "集团军中坚盾卫",
+      "role": "坦克",
+      "tier": 3
+    },
+    {
+      "id": "enemy_10147_nsbomb",
+      "name": "遮天面包机",
+      "role": "突击",
+      "tier": 3
+    },
+    {
+      "id": "enemy_10196_ubba",
+      "name": "搏命养家者",
+      "role": "坦克",
+      "tier": 2
+    },
+    {
+      "id": "enemy_10229_agactr_2",
+      "name": "炫目刀技厨师",
+      "role": "突击",
+      "tier": 4
+    },
+    {
+      "id": "enemy_1014_rogue_2",
+      "name": "双持剑士组长",
+      "role": "突击",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1016_diaman",
+      "name": "磐蟹",
+      "role": "突击",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1018_aoemag_2",
+      "name": "高阶术师组长",
+      "role": "输出",
+      "tier": 2
+    },
+    {
+      "id": "enemy_1022_dmage",
+      "name": "萨卡兹术师",
+      "role": "输出",
+      "tier": 2
+    },
+    {
+      "id": "enemy_1022_dmage_2",
+      "name": "萨卡兹术师组长",
+      "role": "输出",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1024_mortar_2",
+      "name": "炮击组长",
+      "role": "输出",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1025_reveng_2",
+      "name": "复仇者",
+      "role": "突击",
+      "tier": 2
+    },
+    {
+      "id": "enemy_1027_mob",
+      "name": "暴徒",
+      "role": "突击",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1028_mocock",
+      "name": "鸡尾酒投掷者",
+      "role": "输出",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1030_wteeth",
+      "name": "拾荒者",
+      "role": "突击",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1030_wteeth_2",
+      "name": "流浪者",
+      "role": "突击",
+      "tier": 2
+    },
+    {
+      "id": "enemy_1033_handax",
+      "name": "伐木机",
+      "role": "坦克",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1038_lunmag",
+      "name": "特战术师",
+      "role": "输出",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1044_zomstr_2",
+      "name": "宿主流浪者",
+      "role": "突击",
+      "tier": 2
+    },
+    {
+      "id": "enemy_1056_ganwar",
+      "name": "打手",
+      "role": "突击",
+      "tier": 2
+    },
+    {
+      "id": "enemy_1057_gansho_2",
+      "name": "神射手",
+      "role": "输出",
+      "tier": 2
+    },
+    {
+      "id": "enemy_1074_dbskar",
+      "name": "萨卡兹积怨者",
+      "role": "输出",
+      "tier": 2
+    },
+    {
+      "id": "enemy_1118_lidbox",
+      "name": "拳手囚犯",
+      "role": "突击",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1134_diamd",
+      "name": "源石畸变体",
+      "role": "坦克",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1147_dshond",
+      "name": "壳海狂奔者",
+      "role": "突击",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1149_dsbow",
+      "name": "脊海喷吐者",
+      "role": "输出",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1150_dsjely",
+      "name": "浮海飘航者",
+      "role": "输出",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1152_dsurch",
+      "name": "囊海爬行者",
+      "role": "坦克",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1153_dsexcu",
+      "name": "始海穿刺者",
+      "role": "输出",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1182_flasrt_3",
+      "name": "青金，莫妮克",
+      "role": "输出",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1183_mlasrt_3",
+      "name": "青金，罗伊",
+      "role": "输出",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1189_krgaxe",
+      "name": "冰原战士",
+      "role": "突击",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1212_mtrfol",
+      "name": "寻路者战士",
+      "role": "突击",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1214_mtrmgc",
+      "name": "寻路者术师",
+      "role": "输出",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1255_lybgpa_2",
+      "name": "R-31a重型动力装甲",
+      "role": "坦克",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1256_lyacpa",
+      "name": "R-11突击动力装甲",
+      "role": "输出",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1256_lyacpa_2",
+      "name": "R-11a突击动力装甲",
+      "role": "输出",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1291_dusrch_2",
+      "name": "重型沼泽探照车",
+      "role": "辅助",
+      "tier": 2
+    },
+    {
+      "id": "enemy_1292_duskld_2",
+      "name": "深池逐火精锐护卫",
+      "role": "坦克",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1363_spnshd",
+      "name": "萨卡兹骸骨卫士",
+      "role": "坦克",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1402_tgshd",
+      "name": "装甲侦察兵",
+      "role": "坦克",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1409_bdguad_3",
+      "name": "马特奥的亲卫",
+      "role": "输出",
+      "tier": 2
+    },
+    {
+      "id": "enemy_1423_lrfkkt_2",
+      "name": "萨卡兹枯朽不屈宿卫",
+      "role": "坦克",
+      "tier": 2
+    },
+    {
+      "id": "enemy_1427_lrnazg_2",
+      "name": "“慰朽灵幛”",
+      "role": "突击",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1503_talula",
+      "name": "塔露拉",
+      "role": "突击",
+      "tier": 4
+    },
+    {
+      "id": "enemy_1506_patrt",
+      "name": "爱国者",
+      "role": "突击",
+      "tier": 5
+    },
+    {
+      "id": "enemy_1507_mephi",
+      "name": "梅菲斯特",
+      "role": "治疗",
+      "tier": 5
+    },
+    {
+      "id": "enemy_1510_frstar2",
+      "name": "霜星，“冬痕”",
+      "role": "输出",
+      "tier": 4
+    },
+    {
+      "id": "enemy_1528_manfri",
+      "name": "曼弗雷德",
+      "role": "突击",
+      "tier": 4
+    },
+    {
+      "id": "enemy_2039_syskad",
+      "name": "伊莎玛拉，腐化之心",
+      "role": "输出",
+      "tier": 6
+    },
+    {
+      "id": "enemy_2046_smwar",
+      "name": "木裂战士",
+      "role": "坦克",
+      "tier": 2
+    },
+    {
+      "id": "enemy_2082_skzdd",
+      "name": "博卓卡斯替，圣卫铳骑",
+      "role": "坦克",
+      "tier": 5
+    },
+    {
+      "id": "enemy_2089_skzjkl",
+      "name": "奎隆，摩诃萨埵权化",
+      "role": "突击",
+      "tier": 4
+    },
+    {
+      "id": "enemy_3002_ftrtal",
+      "name": "斗士塔露拉",
+      "role": "突击",
+      "tier": 4
+    },
+    {
+      "id": "enemy_10123_uareap_2",
+      "name": "破城者·Ⅱ型",
+      "role": "输出",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1113_empace_2",
+      "name": "帝国前锋百战精锐",
+      "role": "输出",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1114_rgrdmn_2",
+      "name": "萨卡兹宿主卫巢百夫长",
+      "role": "输出",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1123_spsbr",
+      "name": "“阿咬”",
+      "role": "突击",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1125_spshld",
+      "name": "“偷闲”",
+      "role": "坦克",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1128_spmage",
+      "name": "“妒”",
+      "role": "输出",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1129_spklr",
+      "name": "“盛怒”",
+      "role": "坦克",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1154_dsmant",
+      "name": "首言者",
+      "role": "输出",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1163_hvymot_2",
+      "name": "水手长重艇",
+      "role": "坦克",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1171_durokt",
+      "name": "深池飞行兵",
+      "role": "输出",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1184_cadkgt",
+      "name": "散华骑士团学徒",
+      "role": "输出",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1184_cadkgt_3",
+      "name": "烛骑士薇薇安娜",
+      "role": "输出",
+      "tier": 4
+    },
+    {
+      "id": "enemy_1192_krgscr",
+      "name": "冰原术师",
+      "role": "输出",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1216_cansld_2",
+      "name": "寻路者阵地撕裂者",
+      "role": "输出",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1241_ltmage_2",
+      "name": "历战高塔术师",
+      "role": "输出",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1250_lyengs",
+      "name": "莱茵生命工程科成员",
+      "role": "输出",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1259_durwar_2",
+      "name": "湖畔救生员",
+      "role": "突击",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1264_durgrd_2",
+      "name": "烈酒级醒酒助手",
+      "role": "坦克",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1274_stmram",
+      "name": "蒸汽战车",
+      "role": "坦克",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1277_sgman",
+      "name": "家族士兵",
+      "role": "突击",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1278_sgbow",
+      "name": "家族弩手",
+      "role": "输出",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1279_sgbdg_2",
+      "name": "家族强暴恫吓者",
+      "role": "坦克",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1307_mhrhcr_2",
+      "name": "坚岩冠兽",
+      "role": "突击",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1332_cbterm_2",
+      "name": "“交通亭”试做型",
+      "role": "输出",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1344_ddlamb_2",
+      "name": "温泉“乐淘淘气包”",
+      "role": "突击",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1345_tplamb_2",
+      "name": "风情街“健美操盘手”",
+      "role": "输出",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1349_rckshp",
+      "name": "“大个子”",
+      "role": "坦克",
+      "tier": 2
+    },
+    {
+      "id": "enemy_1350_mgcshp",
+      "name": "风情街“星术师”",
+      "role": "输出",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1352_eslime",
+      "name": "辐能源石虫",
+      "role": "突击",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1395_dhxts",
+      "name": "田鼷",
+      "role": "突击",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1417_mmdudu_2",
+      "name": "自由佣兵“主音吉他”",
+      "role": "输出",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1508_faust",
+      "name": "浮士德",
+      "role": "输出",
+      "tier": 4
+    },
+    {
+      "id": "enemy_1514_smephi",
+      "name": "梅菲斯特，“歌者”",
+      "role": "治疗",
+      "tier": 5
+    },
+    {
+      "id": "enemy_1546_cliff",
+      "name": "“桥夹”克里夫",
+      "role": "输出",
+      "tier": 4
+    },
+    {
+      "id": "enemy_1547_blord",
+      "name": "杜卡雷，“君主之红”",
+      "role": "输出",
+      "tier": 6
+    },
+    {
+      "id": "enemy_1557_trcerb",
+      "name": "“三头犬”",
+      "role": "坦克",
+      "tier": 4
+    },
+    {
+      "id": "enemy_1580_mnchrn",
+      "name": "赞索斯，复仇者",
+      "role": "坦克",
+      "tier": 4
+    },
+    {
+      "id": "enemy_1588_ubbphw",
+      "name": "“私人安全顾问”",
+      "role": "坦克",
+      "tier": 4
+    },
+    {
+      "id": "enemy_2007_flwitch",
+      "name": "“寒灾”",
+      "role": "输出",
+      "tier": 3
+    },
+    {
+      "id": "enemy_2014_csicer",
+      "name": "“雪牝”",
+      "role": "输出",
+      "tier": 3
+    },
+    {
+      "id": "enemy_2015_csicem",
+      "name": "“霜牡”",
+      "role": "突击",
+      "tier": 3
+    },
+    {
+      "id": "enemy_2022_syzeni",
+      "name": "固海凿石者",
+      "role": "输出",
+      "tier": 1
+    },
+    {
+      "id": "enemy_2023_sypult",
+      "name": "投嗣育母",
+      "role": "输出",
+      "tier": 3
+    },
+    {
+      "id": "enemy_2026_syudg",
+      "name": "圣徒卡门",
+      "role": "输出",
+      "tier": 3
+    },
+    {
+      "id": "enemy_2038_sydonq",
+      "name": "最后的骑士",
+      "role": "坦克",
+      "tier": 5
+    },
+    {
+      "id": "enemy_2043_smsbr",
+      "name": "染污躯壳",
+      "role": "突击",
+      "tier": 1
+    },
+    {
+      "id": "enemy_2071_skzdny",
+      "name": "菈玛莲",
+      "role": "输出",
+      "tier": 4
+    },
+    {
+      "id": "enemy_2075_skgly2",
+      "name": "遗忘创伤的战士",
+      "role": "坦克",
+      "tier": 4
+    },
+    {
+      "id": "enemy_2110_dyyrzf",
+      "name": "炭长矛",
+      "role": "突击",
+      "tier": 3
+    },
+    {
+      "id": "enemy_2111_dyyrz2",
+      "name": "桓君",
+      "role": "突击",
+      "tier": 3
+    },
+    {
+      "id": "enemy_2112_dyhlgy",
+      "name": "枣大刀",
+      "role": "坦克",
+      "tier": 4
+    },
+    {
+      "id": "enemy_2126_dycyue",
+      "name": "朔壳",
+      "role": "输出",
+      "tier": 4
+    },
+    {
+      "id": "enemy_2134_shrshep",
+      "name": "颂水贤者",
+      "role": "输出",
+      "tier": 2
+    },
+    {
+      "id": "enemy_2141_shsgz2",
+      "name": "“征服者”德莱昂",
+      "role": "突击",
+      "tier": 4
+    },
+    {
+      "id": "enemy_6032_fxdjj",
+      "name": "“绝对安保”试做型",
+      "role": "输出",
+      "tier": 3
+    },
+    {
+      "id": "enemy_7005_xbbull",
+      "name": "苔生兽",
+      "role": "突击",
+      "tier": 1
+    },
+    {
+      "id": "enemy_7012_wilder",
+      "name": "无阻冲锋官",
+      "role": "突击",
+      "tier": 4
+    },
+    {
+      "id": "enemy_7015_xbcrab2",
+      "name": "“钳钳生风”",
+      "role": "坦克",
+      "tier": 2
+    },
+    {
+      "id": "enemy_7054_xbsmi",
+      "name": "香草翼兽",
+      "role": "输出",
+      "tier": 3
+    },
+    {
+      "id": "enemy_7070_xbrckg",
+      "name": "遗落的巨型岩石像",
+      "role": "突击",
+      "tier": 3
+    },
+    {
+      "id": "enemy_10052_cjshld",
+      "name": "“果腹”",
+      "role": "坦克",
+      "tier": 1
+    },
+    {
+      "id": "enemy_10077_mpbarr_2",
+      "name": "自助出餐终端原型机",
+      "role": "坦克",
+      "tier": 4
+    },
+    {
+      "id": "enemy_10089_hlsprt",
+      "name": "圣堂保育员",
+      "role": "治疗",
+      "tier": 3
+    },
+    {
+      "id": "enemy_10103_mjcppp",
+      "name": "浅睡的臼齿",
+      "role": "突击",
+      "tier": 1
+    },
+    {
+      "id": "enemy_10193_ubhh",
+      "name": "撬棍巡逻者",
+      "role": "突击",
+      "tier": 1
+    },
+    {
+      "id": "enemy_10210_muwiz",
+      "name": "乌萨斯战争术师",
+      "role": "输出",
+      "tier": 3
+    },
+    {
+      "id": "enemy_18005_lhwand",
+      "name": "“徘徊者”",
+      "role": "坦克",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1571_mirbst",
+      "name": "狂躁异质裂兽",
+      "role": "突击",
+      "tier": 4
+    },
+    {
+      "id": "enemy_2145_cadejo",
+      "name": "卡德霍，黑流之源",
+      "role": "坦克",
+      "tier": 4
+    },
+    {
+      "id": "enemy_2114_dylbgg",
+      "name": "玉双剑",
+      "role": "突击",
+      "tier": 3
+    },
+    {
+      "id": "enemy_2115_dylbg2",
+      "name": "昭烈君",
+      "role": "突击",
+      "tier": 3
+    },
+    {
+      "id": "enemy_2080_skzlwy",
+      "name": "弗莱蒙特，诸思之解答",
+      "role": "输出",
+      "tier": 5
+    },
+    {
+      "id": "enemy_2006_flsnip",
+      "name": "锈锤战士",
+      "role": "输出",
+      "tier": 4
+    },
+    {
+      "id": "enemy_2008_flking",
+      "name": "“墓碑”",
+      "role": "输出",
+      "tier": 5
+    },
+    {
+      "id": "enemy_1070_iced",
+      "name": "虚幻",
+      "role": "输出",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1092_mdgint_2",
+      "name": "巫术巨像",
+      "role": "坦克",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1134_diamd_2",
+      "name": "源石畸变体α",
+      "role": "坦克",
+      "tier": 2
+    },
+    {
+      "id": "enemy_1144_merlgd_2",
+      "name": "传奇战争幽灵",
+      "role": "突击",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1157_hymwr",
+      "name": "荷谟伊勇士",
+      "role": "突击",
+      "tier": 5
+    },
+    {
+      "id": "enemy_1217_rescar",
+      "name": "寻路者甜品商",
+      "role": "输出",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1233_dsshtr",
+      "name": "深溟喷溅者",
+      "role": "输出",
+      "tier": 2
+    },
+    {
+      "id": "enemy_1300_ymmir",
+      "name": "山海众窥魅人",
+      "role": "输出",
+      "tier": 2
+    },
+    {
+      "id": "enemy_1309_mhboar",
+      "name": "凶豕兽",
+      "role": "突击",
+      "tier": 3
+    },
+    {
+      "id": "enemy_2037_sygirl",
+      "name": "“偏执泡影”",
+      "role": "输出",
+      "tier": 5
+    },
+    {
+      "id": "enemy_2150_shchmr",
+      "name": "玻利瓦尔，症结之核",
+      "role": "输出",
+      "tier": 5
+    },
+    {
+      "id": "enemy_7002_veingd_2",
+      "name": "狂化矿脉守卫",
+      "role": "坦克",
+      "tier": 4
+    },
+    {
+      "id": "enemy_10026_vtzepl_2",
+      "name": "大容量物资运输艇",
+      "role": "输出",
+      "tier": 3
+    },
+    {
+      "id": "enemy_10044_wintun_2",
+      "name": "朗姆酒推荐者",
+      "role": "突击",
+      "tier": 3
+    },
+    {
+      "id": "enemy_10087_hlchgr_2",
+      "name": "精锐圣堂剑士",
+      "role": "突击",
+      "tier": 2
+    },
+    {
+      "id": "enemy_10088_hlsnip_2",
+      "name": "精锐圣堂射手",
+      "role": "输出",
+      "tier": 2
+    },
+    {
+      "id": "enemy_10122_uacann",
+      "name": "集团军轻型火炮",
+      "role": "输出",
+      "tier": 3
+    },
+    {
+      "id": "enemy_10185_pppshd_2",
+      "name": "沉默收音机",
+      "role": "坦克",
+      "tier": 2
+    },
+    {
+      "id": "enemy_10161_mnserv",
+      "name": "英雄的理想",
+      "role": "突击",
+      "tier": 2
+    },
+    {
+      "id": "enemy_10157_mnggyl",
+      "name": "疑问的雕像",
+      "role": "输出",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1062_rager_2",
+      "name": "狂暴宿主组长",
+      "role": "突击",
+      "tier": 2
+    },
+    {
+      "id": "enemy_1069_icebrk_2",
+      "name": "雪怪小队破冰者",
+      "role": "输出",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1165_duhond",
+      "name": "深池侦察犬",
+      "role": "突击",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1166_dusbr",
+      "name": "深池侦察兵",
+      "role": "突击",
+      "tier": 2
+    },
+    {
+      "id": "enemy_1355_mrfly",
+      "name": "护障",
+      "role": "辅助",
+      "tier": 2
+    },
+    {
+      "id": "enemy_1006_shield",
+      "name": "重装防御者",
+      "role": "坦克",
+      "tier": 2
+    },
+    {
+      "id": "enemy_1007_slime",
+      "name": "源石虫",
+      "role": "突击",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1003_ncbow",
+      "name": "弩手",
+      "role": "输出",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1011_wizard",
+      "name": "术师",
+      "role": "输出",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1015_litamr",
+      "name": "轻甲卫兵",
+      "role": "坦克",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1018_aoemag",
+      "name": "高阶术师",
+      "role": "输出",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1020_obsv",
+      "name": "技术侦察兵",
+      "role": "辅助",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1024_mortar",
+      "name": "炮手",
+      "role": "输出",
+      "tier": 2
+    },
+    {
+      "id": "enemy_1047_sagent",
+      "name": "狙击步兵",
+      "role": "辅助",
+      "tier": 2
+    },
+    {
+      "id": "enemy_1057_gansho",
+      "name": "射手",
+      "role": "输出",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1068_snmage",
+      "name": "雪怪术师",
+      "role": "辅助",
+      "tier": 2
+    },
+    {
+      "id": "enemy_1076_bsthmr",
+      "name": "爆破攻坚手",
+      "role": "输出",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1080_sotidp",
+      "name": "游击队传令兵",
+      "role": "辅助",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1291_dusrch",
+      "name": "沼泽探照车",
+      "role": "辅助",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1430_lrrook_2",
+      "name": "殉亡魂灵圣杯",
+      "role": "辅助",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1104_lfkght_3",
+      "name": "“左手”泰特斯·白杨",
+      "role": "输出",
+      "tier": 4
+    },
+    {
+      "id": "enemy_1222_dpvt",
+      "name": "萨卡兹子裔战士",
+      "role": "突击",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1224_dsuply_2",
+      "name": "萨卡兹子裔改装补给车",
+      "role": "输出",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1222_dpvt_2",
+      "name": "萨卡兹子裔战士组长",
+      "role": "突击",
+      "tier": 2
+    },
+    {
+      "id": "enemy_1225_dkmage_2",
+      "name": "萨卡兹子裔链术师组长",
+      "role": "输出",
+      "tier": 4
+    },
+    {
+      "id": "enemy_1225_dkmage",
+      "name": "萨卡兹子裔链术师",
+      "role": "输出",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1229_darmy_2",
+      "name": "萨卡兹王庭军精锐战士",
+      "role": "突击",
+      "tier": 2
+    },
+    {
+      "id": "enemy_1309_mhboar_2",
+      "name": "狂暴凶豕兽",
+      "role": "突击",
+      "tier": 4
+    },
+    {
+      "id": "enemy_1388_wingnt",
+      "name": "“投石机”",
+      "role": "突击",
+      "tier": 2
+    },
+    {
+      "id": "enemy_10163_mnctur_2",
+      "name": "神勇的帕拉杜利斯",
+      "role": "坦克",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1362_dfat_2",
+      "name": "萨卡兹子裔惩戒者",
+      "role": "突击",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1363_spnshd_2",
+      "name": "萨卡兹骸骨卫士长",
+      "role": "坦克",
+      "tier": 4
+    },
+    {
+      "id": "enemy_1385_winbom",
+      "name": "“喷射罐”",
+      "role": "输出",
+      "tier": 2
+    },
+    {
+      "id": "enemy_1437_dsfull",
+      "name": "蕴核饲育者",
+      "role": "坦克",
+      "tier": 2
+    },
+    {
+      "id": "enemy_1132_sarchn",
+      "name": "变异岩蛛",
+      "role": "突击",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1132_sarchn_2",
+      "name": "变异岩蛛α",
+      "role": "突击",
+      "tier": 2
+    },
+    {
+      "id": "enemy_1103_wdkght_2",
+      "name": "沸血骑士团精锐",
+      "role": "坦克",
+      "tier": 4
+    },
+    {
+      "id": "enemy_1191_krgrg_2",
+      "name": "冰原御法者",
+      "role": "突击",
+      "tier": 2
+    },
+    {
+      "id": "enemy_1191_krgrg",
+      "name": "冰原卫法者",
+      "role": "突击",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1203_sfhu_2",
+      "name": "沏虹",
+      "role": "输出",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1207_sfji_2",
+      "name": "新硎",
+      "role": "突击",
+      "tier": 4
+    },
+    {
+      "id": "enemy_1195_sfyin_2",
+      "name": "明鉴",
+      "role": "突击",
+      "tier": 2
+    },
+    {
+      "id": "enemy_1375_ltnclr",
+      "name": "残党乐团管乐家",
+      "role": "坦克",
+      "tier": 2
+    },
+    {
+      "id": "enemy_1361_dthrow",
+      "name": "萨卡兹子裔轰击者",
+      "role": "输出",
+      "tier": 2
+    },
+    {
+      "id": "enemy_1409_bdguad_2",
+      "name": "马特奥的近卫",
+      "role": "输出",
+      "tier": 3
+    },
+    {
+      "id": "enemy_2032_syboy2",
+      "name": "延命塑路者",
+      "role": "坦克",
+      "tier": 4
+    },
+    {
+      "id": "enemy_2139_shdbj2",
+      "name": "“大总统”汉科",
+      "role": "输出",
+      "tier": 4
+    },
+    {
+      "id": "enemy_8010_mcnist_3",
+      "name": "“Mechanist”，机械之心",
+      "role": "坦克",
+      "tier": 5
+    },
+    {
+      "id": "enemy_1059_buster_2",
+      "name": "末路狂徒",
+      "role": "突击",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1075_dmgswd",
+      "name": "萨卡兹魔剑士",
+      "role": "突击",
+      "tier": 2
+    },
+    {
+      "id": "enemy_1093_ccsbr",
+      "name": "提亚卡乌战士",
+      "role": "突击",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1094_ccspm",
+      "name": "提亚卡乌投矛手",
+      "role": "输出",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1095_ccripr_2",
+      "name": "提亚卡乌撕裂者",
+      "role": "突击",
+      "tier": 2
+    },
+    {
+      "id": "enemy_1110_uamord_2",
+      "name": "乌萨斯高级着铠术师",
+      "role": "输出",
+      "tier": 2
+    },
+    {
+      "id": "enemy_1187_krghd",
+      "name": "爪兽",
+      "role": "突击",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1240_ltgint",
+      "name": "量产巨像",
+      "role": "坦克",
+      "tier": 2
+    },
+    {
+      "id": "enemy_1279_sgbdg",
+      "name": "家族恫吓者",
+      "role": "坦克",
+      "tier": 2
+    },
+    {
+      "id": "enemy_1377_ltnclo_2",
+      "name": "巫王乐团大提琴家",
+      "role": "坦克",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1394_dhzts_2",
+      "name": "鄙瘴",
+      "role": "输出",
+      "tier": 3
+    },
+    {
+      "id": "enemy_5511_bigfish",
+      "name": "“大吨位！”源石虫",
+      "role": "坦克",
+      "tier": 3
+    },
+    {
+      "id": "enemy_7023_gatbb",
+      "name": "翠梦使者",
+      "role": "输出",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1603_hlystp2",
+      "name": "最后的圣愚",
+      "role": "输出",
+      "tier": 5
+    },
+    {
+      "id": "enemy_2125_dylnpp",
+      "name": "小八界",
+      "role": "坦克",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1002_nsabr",
+      "name": "士兵",
+      "role": "突击",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1031_mrogue",
+      "name": "法术近卫",
+      "role": "突击",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1038_lunmag_2",
+      "name": "特战术师组长",
+      "role": "输出",
+      "tier": 2
+    },
+    {
+      "id": "enemy_1066_snbow",
+      "name": "雪怪狙击手",
+      "role": "输出",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1099_nbkght",
+      "name": "无名独立骑士",
+      "role": "突击",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1104_lfkght_2",
+      "name": "锋盔骑士团精锐",
+      "role": "突击",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1143_merrpg",
+      "name": "反装甲步兵",
+      "role": "输出",
+      "tier": 2
+    },
+    {
+      "id": "enemy_1193_krgbsk_2",
+      "name": "冰原狂战士队长",
+      "role": "坦克",
+      "tier": 2
+    },
+    {
+      "id": "enemy_1344_ddlamb",
+      "name": "温泉“淘气包”",
+      "role": "突击",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1350_mgcshp_2",
+      "name": "风情街“超新星术师”",
+      "role": "输出",
+      "tier": 3
+    },
+    {
+      "id": "enemy_10078_mprein_2",
+      "name": "活性源石巨像",
+      "role": "坦克",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1101_plkght_3",
+      "name": "“塑料”瑟奇亚克",
+      "role": "输出",
+      "tier": 3
+    },
+    {
+      "id": "enemy_1101_plkght",
+      "name": "呼啸骑士团学徒",
+      "role": "输出",
+      "tier": 1
+    },
+    {
+      "id": "enemy_1101_plkght_2",
+      "name": "呼啸骑士团精锐",
+      "role": "输出",
+      "tier": 2
+    },
+    {
+      "id": "enemy_9012_acloon",
+      "name": "炎佑",
+      "role": "输出",
+      "tier": 4
+    }
+  ]
+}

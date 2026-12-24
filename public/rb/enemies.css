@@ -1,0 +1,253 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #0e1315;
+  color: #e8efee;
+  font:
+    14px/1.55 'Microsoft YaHei UI',
+    sans-serif;
+}
+main {
+  max-width: 1280px;
+  margin: auto;
+  padding: 26px 3vw;
+}
+header,
+.bar,
+.actions,
+nav,
+.status,
+footer {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  flex-wrap: wrap;
+}
+header,
+.status {
+  justify-content: space-between;
+}
+small,
+#chosen {
+  color: #66e0bb;
+  letter-spacing: 0.05em;
+}
+h1 {
+  margin: 4px 0;
+  font-size: 30px;
+}
+button,
+label,
+select,
+input {
+  cursor: pointer;
+  background: #273335;
+  border: 1px solid #445354;
+  color: #e4eeeb;
+  padding: 9px 13px;
+  font: inherit;
+  border-radius: 3px;
+}
+input:focus, select:focus {
+  border-color: #64efc1;
+}
+@media (hover: hover) and (pointer: fine) {
+  button:hover, label:hover {
+    border-color: #64efc1;
+  }
+}
+button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+button.on,
+#save {
+  background: #60e4bc;
+  color: #112723;
+  font-weight: bold;
+  border-color: #60e4bc;
+}
+p {
+  color: #a7b9b6;
+}
+.notes {
+  font-size: 13px;
+}
+section {
+  position: sticky;
+  top: 0;
+  background: #0e1315;
+  z-index: 2;
+  padding: 12px 0;
+  border-bottom: 1px solid #415252;
+}
+.bar {
+  margin: 12px 0;
+}
+.bar input {
+  flex: 1;
+  min-width: 230px;
+  cursor: text;
+}
+article {
+  display: grid;
+  grid-template-columns: 24px 68px minmax(0, 1fr) minmax(150px, 18%) 108px 104px;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 13px;
+  background: #192122;
+  margin: 3px 0;
+  border-left: 3px solid transparent;
+}
+article.picked {
+  background: #16352f;
+  border-color: #60e4bc;
+}
+article input {
+  accent-color: #60e4bc;
+  width: 18px;
+  height: 18px;
+}
+img {
+  width: 66px;
+  height: 66px;
+  object-fit: contain;
+  background: #0b1012;
+}
+summary {
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 17px;
+}
+@media (hover: hover) and (pointer: fine) {
+  summary:hover {
+    color: #65efc5;
+  }
+}
+em {
+  font-size: 12px;
+  font-style: normal;
+  color: #aec0bd;
+  font-weight: 400;
+  margin-left: 10px;
+}
+code {
+  font-size: 12px;
+  color: #8fa9a4;
+  overflow-wrap: anywhere;
+}
+article p {
+  margin: 3px 0;
+  color: #b6c7c4;
+}
+details:not([open]) + p {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+article b {
+  color: #ffcf76;
+}
+article b.live {
+  color: #60e4bc;
+}
+article b.lock {
+  color: #ed9189;
+}
+article select {
+  padding: 7px;
+  width: 100%;
+}
+footer {
+  justify-content: center;
+  padding: 20px;
+}
+#list.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(124px, 1fr));
+  gap: 9px;
+  align-items: stretch;
+}
+#list.gallery article {
+  margin: 0;
+}
+#list.gallery article:has(details[open]) {
+  grid-column: 1/-1;
+  border: 1px solid #78dec7;
+}
+#list.gallery article:not(:has(details[open])) {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  padding: 14px 6px;
+  gap: 9px;
+  cursor: pointer;
+  border: 1px solid #31403e;
+  border-bottom: 3px solid #31403e;
+  text-align: center;
+}
+#list.gallery article.picked:not(:has(details[open])) {
+  border-bottom-color: #60e4bc;
+}
+@media (hover: hover) and (pointer: fine) {
+  #list.gallery article:not(:has(details[open])):hover {
+    background: #274842;
+  }
+}
+#list.gallery article:not(:has(details[open])) > :is(select, input, div:last-of-type) {
+  display: none;
+}
+#list.gallery article:not(:has(details[open])) summary {
+  list-style: none;
+  font-size: 14px;
+  line-height: 1.35;
+}
+#list.gallery article:not(:has(details[open])) img {
+  height: 86px;
+  width: 86px;
+}
+#list.gallery article code {
+  display: block;
+}
+footer strong {
+  min-width: 92px;
+  text-align: center;
+}
+@media (max-width: 840px) {
+  article {
+    grid-template-columns: 24px 56px minmax(0, 1fr) 100px;
+    gap: 7px;
+  }
+  article select {
+    grid-row: 2;
+    grid-column: 3;
+  }
+  article select:last-child {
+    grid-column: 4;
+  }
+  img {
+    width: 54px;
+    height: 54px;
+  }
+  section {
+    position: static;
+  }
+  main {
+    padding: 13px;
+  }
+  .bar select,
+  nav button {
+    padding: 6px;
+  }
+  summary {
+    font-size: 15px;
+  }
+  em {
+    display: block;
+    margin-left: 0;
+  }
+}
+
+:focus-visible { outline: 2px solid #fff; outline-offset: 3px; box-shadow: 0 0 0 5px #091019; }

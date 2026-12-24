@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "units": {
+    "enemy_1169_duphlx": {
+      "hp": 1300
+    },
+    "enemy_2039_syskad": {
+      "atk": 929,
+      "range": 6
+    },
+    "rb_op_thorn2": {
+      "range": 4.5
+    },
+    "enemy_1580_mnchrn": {
+      "role": "突击",
+      "speed": 1.1
+    },
+    "rb_op_logos": {
+      "atk": 160
+    },
+    "enemy_2080_skzlwy": {
+      "hp": 1421,
+      "atk": 996
+    },
+    "rb_op_shu": {
+      "atk": 489
+    },
+    "enemy_9012_acloon": {
+      "range": 4.5,
+      "atk": 1050,
+      "hp": 3700,
+      "speed": 2.2
+    },
+    "rb_op_blaze2": {
+      "atk": 190
+    },
+    "rb_op_nearl2": {
+      "atk": 1960,
+      "hp": 10000,
+      "speed": 2.4
+    },
+    "rb_op_yu": {
+      "atk": 2150,
+      "hp": 13000,
+      "def": 800,
+      "res": 72,
+      "speed": 1
+    }
+  }
+}

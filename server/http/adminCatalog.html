@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>敌人编选 · 卫戍协议：拉锯战</title>
+    <link rel="stylesheet" href="enemies.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <div>
+          <small>Stronghold Protocol: Tug of War</small>
+          <h1>敌人编选</h1>
+        </div>
+        <div class="actions">
+          <button id="view" aria-pressed="false">批量调配</button
+          ><button id="native">勾选已接入的原项目技能敌人</button
+          ><label>导入选择<input hidden type="file" accept=".json" id="file" /></label
+          ><button id="save">导出选择</button>
+        </div>
+      </header>
+      <p>
+        已载入新版调配名单。六阶已开放。点击头像或名称查看技能、原表属性及 3v3
+        调整。勾选后可调整职能及期望阶位，导出后把 JSON 文件发回即可。
+      </p>
+      <section>
+        <nav id="tabs"></nav>
+        <div class="bar">
+          <input type="search" placeholder="搜索名称、技能、编号或机制" id="search" />
+          <select id="role" aria-label="按职能筛选">
+            <option value="">全部职能</option>
+          </select>
+          <select id="rank" aria-label="按阶位筛选">
+            <option value="">全部阶位</option>
+            <option value="0">自动阶位</option>
+          </select>
+          <select id="type" aria-label="原项目实现">
+            <option value="">全部实现方式</option>
+            <option>专属逻辑</option>
+            <option>基础属性</option>
+            <option>仅登记</option>
+            <option>未登记</option>
+          </select>
+          <select id="state" aria-label="可用状态">
+            <option value="">全部状态</option>
+            <option>可用</option>
+            <option>待接入</option>
+            <option>待审核</option>
+            <option>缺素材</option>
+            <option>排除</option>
+          </select>
+        </div>
+        <div class="status"><b id="count"></b><span id="chosen"></span></div>
+      </section>
+      <p class="notes">
+        「首领专属」为独立制作的 3v3
+        版本，展开名字可对照原图鉴。「专属逻辑」指原项目中有相同编号的技能代码。「可用」表示当前 3v3
+        已开放抽取，未逐项实测。待接入与待审核项可先提名。明显的衍生物、隐藏单位和机制实体已锁定，其他候选仍需人工筛选。
+      </p>
+      <div id="list" class="gallery"></div>
+      <footer>
+        <button id="prev">上一页</button><strong id="page"></strong><button id="next">下一页</button>
+      </footer>
+      <p>
+        来源为本机 Stronghold
+        敌人数据与技能注册表、中文敌人图鉴及本地模型。属性显示原表基础值，实战按职能和阶位校准。选择保存在当前浏览器，切换浏览器前请先导出。
+      </p>
+    </main>
+    <script src="../assets/local/rb/catalog.js"></script>
+    <script type="module" src="enemies.js"></script>
+  </body>
+</html>

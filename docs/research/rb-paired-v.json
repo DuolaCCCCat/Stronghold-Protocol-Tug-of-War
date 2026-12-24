@@ -1,0 +1,1102 @@
+{
+  "sourceVersion": 1,
+  "version": 2,
+  "rows": [
+    {
+      "id": "enemy_1157_hymwr",
+      "tier": 5,
+      "single": 1.833,
+      "fourth": -19
+    },
+    {
+      "id": "enemy_1506_patrt",
+      "tier": 5,
+      "single": 8.833,
+      "fourth": -35.6667
+    },
+    {
+      "id": "enemy_1507_mephi",
+      "tier": 5,
+      "single": 10.667,
+      "fourth": -23.5
+    },
+    {
+      "id": "enemy_1514_smephi",
+      "tier": 5,
+      "single": -4,
+      "fourth": -18.5
+    },
+    {
+      "id": "enemy_1603_hlystp2",
+      "tier": 5,
+      "single": -14.333,
+      "fourth": -20.6667
+    },
+    {
+      "id": "enemy_2008_flking",
+      "tier": 5,
+      "single": -0.167,
+      "fourth": -4.1667
+    },
+    {
+      "id": "enemy_2037_sygirl",
+      "tier": 5,
+      "single": 4.833,
+      "fourth": -28.1667
+    },
+    {
+      "id": "enemy_2038_sydonq",
+      "tier": 5,
+      "single": -17.333,
+      "fourth": -38.1667
+    },
+    {
+      "id": "enemy_2080_skzlwy",
+      "tier": 5,
+      "single": -3.667,
+      "fourth": -30.8333
+    },
+    {
+      "id": "enemy_2082_skzdd",
+      "tier": 5,
+      "single": 17.167,
+      "fourth": 17.5
+    },
+    {
+      "id": "enemy_2124_dyjsfg",
+      "tier": 5,
+      "single": -2.167,
+      "fourth": -25.5
+    },
+    {
+      "id": "enemy_2150_shchmr",
+      "tier": 5,
+      "single": 3.333,
+      "fourth": -9.3333
+    },
+    {
+      "id": "enemy_8010_mcnist_3",
+      "tier": 5,
+      "single": 3.167,
+      "fourth": -16.8333
+    },
+    {
+      "id": "rb_op_logos",
+      "tier": 5,
+      "single": 13.833,
+      "fourth": -26
+    },
+    {
+      "id": "rb_op_kalts2",
+      "tier": 5,
+      "single": 7.5,
+      "fourth": 17
+    },
+    {
+      "id": "rb_op_agoat2",
+      "tier": 5,
+      "single": 1.667,
+      "fourth": 4.5
+    },
+    {
+      "id": "rb_op_demkni",
+      "tier": 5,
+      "single": -7.5,
+      "fourth": -38.5
+    },
+    {
+      "id": "rb_op_clemnt",
+      "tier": 5,
+      "single": -0.333,
+      "fourth": -29.5
+    },
+    {
+      "id": "rb_op_oxi",
+      "tier": 5,
+      "single": -3.5,
+      "fourth": -38.5
+    },
+    {
+      "id": "rb_op_monstr",
+      "tier": 5,
+      "single": 6.5,
+      "fourth": -23.1667
+    },
+    {
+      "id": "rb_op_yato2",
+      "tier": 5,
+      "single": 6.167,
+      "fourth": -42.6667
+    },
+    {
+      "id": "rb_op_phenxi",
+      "tier": 5,
+      "single": 14,
+      "fourth": 6.3333
+    },
+    {
+      "id": "rb_op_ela",
+      "tier": 5,
+      "single": 1.833,
+      "fourth": -34.5
+    },
+    {
+      "id": "rb_op_mostma",
+      "tier": 5,
+      "single": -2,
+      "fourth": -34.8333
+    }
+  ],
+  "hundredControls": [
+    {
+      "layout": "balanced",
+      "seed": 31,
+      "at10": 97,
+      "at20": 84,
+      "left": 21,
+      "right": 0,
+      "liveHome": 21,
+      "liveAway": 0,
+      "win": 1,
+      "unresolved": 0,
+      "seconds": 73.5,
+      "damage": 280961.4,
+      "enemyDamage": 286679.73,
+      "survival": 43.026000000000174,
+      "enemyHealing": 29594,
+      "healing": 71850,
+      "medicHealing": 57878,
+      "margin": 21,
+      "control": 478.3,
+      "hard": 122.7,
+      "core": null
+    },
+    {
+      "layout": "balanced",
+      "seed": 97,
+      "at10": 96,
+      "at20": 79,
+      "left": 29,
+      "right": 0,
+      "liveHome": 29,
+      "liveAway": 0,
+      "win": 1,
+      "unresolved": 0,
+      "seconds": 74.7,
+      "damage": 326023.58999999997,
+      "enemyDamage": 290647,
+      "survival": 42.031000000000084,
+      "enemyHealing": 65608,
+      "healing": 67280,
+      "medicHealing": 64592,
+      "margin": 29,
+      "control": 310.5,
+      "hard": 102.8,
+      "core": null
+    },
+    {
+      "layout": "heavy",
+      "seed": 31,
+      "at10": 97,
+      "at20": 83,
+      "left": 2,
+      "right": 0,
+      "liveHome": 2,
+      "liveAway": 0,
+      "win": 1,
+      "unresolved": 0,
+      "seconds": 110.9,
+      "damage": 342178.74,
+      "enemyDamage": 332722.52999999997,
+      "survival": 52.593999999999994,
+      "enemyHealing": 49109,
+      "healing": 58315,
+      "medicHealing": 45650,
+      "margin": 2,
+      "control": 941.2,
+      "hard": 257.6,
+      "core": null
+    },
+    {
+      "layout": "heavy",
+      "seed": 97,
+      "at10": 98,
+      "at20": 88,
+      "left": 0,
+      "right": 15,
+      "liveHome": 0,
+      "liveAway": 15,
+      "win": 0,
+      "unresolved": 0,
+      "seconds": 108.9,
+      "damage": 369158.53,
+      "enemyDamage": 384105.4,
+      "survival": 52.68000000000007,
+      "enemyHealing": 101956,
+      "healing": 73957,
+      "medicHealing": 71579,
+      "margin": -15,
+      "control": 345.5,
+      "hard": 153.9,
+      "core": null
+    },
+    {
+      "layout": "ranged",
+      "seed": 31,
+      "at10": 93,
+      "at20": 79,
+      "left": 29,
+      "right": 0,
+      "liveHome": 32,
+      "liveAway": 0,
+      "win": 1,
+      "unresolved": 0,
+      "seconds": 69.4,
+      "damage": 264837.45999999996,
+      "enemyDamage": 261515.33000000002,
+      "survival": 41.193000000000254,
+      "enemyHealing": 30182,
+      "healing": 75398,
+      "medicHealing": 47770,
+      "margin": 29,
+      "control": 399.8,
+      "hard": 98.1,
+      "core": null
+    },
+    {
+      "layout": "ranged",
+      "seed": 97,
+      "at10": 95,
+      "at20": 73,
+      "left": 0,
+      "right": 10,
+      "liveHome": 0,
+      "liveAway": 10,
+      "win": 0,
+      "unresolved": 0,
+      "seconds": 88.3,
+      "damage": 282818.13,
+      "enemyDamage": 315044,
+      "survival": 34.8380000000002,
+      "enemyHealing": 58351,
+      "healing": 68445,
+      "medicHealing": 59148,
+      "margin": -10,
+      "control": 244.4,
+      "hard": 96.6,
+      "core": null
+    }
+  ],
+  "snowballControls": [
+    {
+      "seed": 31,
+      "layout": "balanced",
+      "samples": [
+        {
+          "spawnTick": 150,
+          "end": 749,
+          "blue": {
+            "count": 20,
+            "summons": 2,
+            "contact": {
+              "tick": 428,
+              "carry": null
+            },
+            "tower": 0,
+            "base": 0
+          },
+          "red": {
+            "count": 20,
+            "summons": 0,
+            "contact": {
+              "tick": 428,
+              "carry": null
+            },
+            "tower": 0,
+            "base": 0
+          },
+          "margin": 0,
+          "push": -0.236
+        },
+        {
+          "spawnTick": 450,
+          "end": 1049,
+          "blue": {
+            "count": 28,
+            "summons": 3,
+            "contact": {
+              "tick": 670,
+              "carry": {
+                "count": 23,
+                "hpRatio": 0.5536
+              }
+            },
+            "tower": 0,
+            "base": 0
+          },
+          "red": {
+            "count": 23,
+            "summons": 0,
+            "contact": {
+              "tick": 763,
+              "carry": {
+                "count": 18,
+                "hpRatio": 0.4244
+              }
+            },
+            "tower": 0,
+            "base": 0
+          },
+          "margin": 5,
+          "push": 1.1482
+        },
+        {
+          "spawnTick": 750,
+          "end": 1349,
+          "blue": {
+            "count": 36,
+            "summons": 0,
+            "contact": {
+              "tick": 984,
+              "carry": {
+                "count": 21,
+                "hpRatio": 0.4319
+              }
+            },
+            "tower": 0,
+            "base": 0
+          },
+          "red": {
+            "count": 14,
+            "summons": 0,
+            "contact": {
+              "tick": 1055,
+              "carry": {
+                "count": 17,
+                "hpRatio": 0.3879
+              }
+            },
+            "tower": 0,
+            "base": 0
+          },
+          "margin": 22,
+          "push": 2.2695
+        },
+        {
+          "spawnTick": 1050,
+          "end": 1649,
+          "blue": {
+            "count": 50,
+            "summons": 0,
+            "contact": {
+              "tick": 1292,
+              "carry": {
+                "count": 19,
+                "hpRatio": 0.3732
+              }
+            },
+            "tower": 0,
+            "base": 0
+          },
+          "red": {
+            "count": 5,
+            "summons": 0,
+            "contact": {
+              "tick": 1344,
+              "carry": {
+                "count": 8,
+                "hpRatio": 0.1725
+              }
+            },
+            "tower": 0,
+            "base": 0
+          },
+          "margin": 45,
+          "push": 6.9524
+        }
+      ],
+      "first": 0,
+      "fourth": 45,
+      "slope": null,
+      "push": 6.9524,
+      "tower": 0,
+      "base": 0,
+      "netDamage": 0
+    },
+    {
+      "seed": 97,
+      "layout": "balanced",
+      "samples": [
+        {
+          "spawnTick": 150,
+          "end": 749,
+          "blue": {
+            "count": 19,
+            "summons": 3,
+            "contact": {
+              "tick": 475,
+              "carry": null
+            },
+            "tower": 0,
+            "base": 0
+          },
+          "red": {
+            "count": 25,
+            "summons": 3,
+            "contact": {
+              "tick": 475,
+              "carry": null
+            },
+            "tower": 0,
+            "base": 0
+          },
+          "margin": -6,
+          "push": -2.2752
+        },
+        {
+          "spawnTick": 450,
+          "end": 1049,
+          "blue": {
+            "count": 32,
+            "summons": 3,
+            "contact": {
+              "tick": 651,
+              "carry": {
+                "count": 23,
+                "hpRatio": 0.5911
+              }
+            },
+            "tower": 0,
+            "base": 0
+          },
+          "red": {
+            "count": 31,
+            "summons": 3,
+            "contact": {
+              "tick": 771,
+              "carry": {
+                "count": 24,
+                "hpRatio": 0.6656
+              }
+            },
+            "tower": 0,
+            "base": 0
+          },
+          "margin": 1,
+          "push": -1.2635
+        },
+        {
+          "spawnTick": 750,
+          "end": 1349,
+          "blue": {
+            "count": 39,
+            "summons": 3,
+            "contact": {
+              "tick": 951,
+              "carry": {
+                "count": 24,
+                "hpRatio": 0.587
+              }
+            },
+            "tower": 0,
+            "base": 0
+          },
+          "red": {
+            "count": 29,
+            "summons": 1,
+            "contact": {
+              "tick": 1024,
+              "carry": {
+                "count": 21,
+                "hpRatio": 0.5406
+              }
+            },
+            "tower": 0,
+            "base": 0
+          },
+          "margin": 10,
+          "push": 0.1916
+        },
+        {
+          "spawnTick": 1050,
+          "end": 1649,
+          "blue": {
+            "count": 44,
+            "summons": 3,
+            "contact": {
+              "tick": 1273,
+              "carry": {
+                "count": 23,
+                "hpRatio": 0.4585
+              }
+            },
+            "tower": 0,
+            "base": 0
+          },
+          "red": {
+            "count": 31,
+            "summons": 0,
+            "contact": {
+              "tick": 1298,
+              "carry": {
+                "count": 21,
+                "hpRatio": 0.4911
+              }
+            },
+            "tower": 0,
+            "base": 0
+          },
+          "margin": 13,
+          "push": 0.9614
+        }
+      ],
+      "first": -6,
+      "fourth": 13,
+      "slope": -2.1667,
+      "push": 0.9614,
+      "tower": 0,
+      "base": 0,
+      "netDamage": 0
+    },
+    {
+      "seed": 31,
+      "layout": "heavy",
+      "samples": [
+        {
+          "spawnTick": 150,
+          "end": 749,
+          "blue": {
+            "count": 23,
+            "summons": 2,
+            "contact": {
+              "tick": 500,
+              "carry": null
+            },
+            "tower": 0,
+            "base": 0
+          },
+          "red": {
+            "count": 24,
+            "summons": 0,
+            "contact": {
+              "tick": 500,
+              "carry": null
+            },
+            "tower": 0,
+            "base": 0
+          },
+          "margin": -1,
+          "push": 0.2768
+        },
+        {
+          "spawnTick": 450,
+          "end": 1049,
+          "blue": {
+            "count": 31,
+            "summons": 0,
+            "contact": {
+              "tick": 711,
+              "carry": {
+                "count": 27,
+                "hpRatio": 0.6684
+              }
+            },
+            "tower": 0,
+            "base": 0
+          },
+          "red": {
+            "count": 33,
+            "summons": 0,
+            "contact": {
+              "tick": 798,
+              "carry": {
+                "count": 19,
+                "hpRatio": 0.4685
+              }
+            },
+            "tower": 0,
+            "base": 0
+          },
+          "margin": -2,
+          "push": -1.3035
+        },
+        {
+          "spawnTick": 750,
+          "end": 1349,
+          "blue": {
+            "count": 37,
+            "summons": 1,
+            "contact": {
+              "tick": 958,
+              "carry": {
+                "count": 25,
+                "hpRatio": 0.6923
+              }
+            },
+            "tower": 0,
+            "base": 0
+          },
+          "red": {
+            "count": 25,
+            "summons": 0,
+            "contact": {
+              "tick": 1125,
+              "carry": {
+                "count": 14,
+                "hpRatio": 0.2702
+              }
+            },
+            "tower": 0,
+            "base": 0
+          },
+          "margin": 12,
+          "push": 1.5545
+        },
+        {
+          "spawnTick": 1050,
+          "end": 1649,
+          "blue": {
+            "count": 50,
+            "summons": 1,
+            "contact": {
+              "tick": 1297,
+              "carry": {
+                "count": 24,
+                "hpRatio": 0.6241
+              }
+            },
+            "tower": 0,
+            "base": 0
+          },
+          "red": {
+            "count": 8,
+            "summons": 0,
+            "contact": {
+              "tick": 1383,
+              "carry": {
+                "count": 11,
+                "hpRatio": 0.1764
+              }
+            },
+            "tower": 0,
+            "base": 0
+          },
+          "margin": 42,
+          "push": 6.2536
+        }
+      ],
+      "first": -1,
+      "fourth": 42,
+      "slope": -42,
+      "push": 6.2536,
+      "tower": 0,
+      "base": 0,
+      "netDamage": 0
+    },
+    {
+      "seed": 97,
+      "layout": "heavy",
+      "samples": [
+        {
+          "spawnTick": 150,
+          "end": 749,
+          "blue": {
+            "count": 21,
+            "summons": 5,
+            "contact": {
+              "tick": 408,
+              "carry": null
+            },
+            "tower": 0,
+            "base": 0
+          },
+          "red": {
+            "count": 26,
+            "summons": 0,
+            "contact": {
+              "tick": 408,
+              "carry": null
+            },
+            "tower": 0,
+            "base": 0
+          },
+          "margin": -5,
+          "push": -0.6051
+        },
+        {
+          "spawnTick": 450,
+          "end": 1049,
+          "blue": {
+            "count": 29,
+            "summons": 3,
+            "contact": {
+              "tick": 603,
+              "carry": {
+                "count": 31,
+                "hpRatio": 0.9091
+              }
+            },
+            "tower": 0,
+            "base": 0
+          },
+          "red": {
+            "count": 43,
+            "summons": 2,
+            "contact": {
+              "tick": 708,
+              "carry": {
+                "count": 30,
+                "hpRatio": 0.8909
+              }
+            },
+            "tower": 0,
+            "base": 0
+          },
+          "margin": -14,
+          "push": -2.1129
+        },
+        {
+          "spawnTick": 750,
+          "end": 1349,
+          "blue": {
+            "count": 31,
+            "summons": 5,
+            "contact": {
+              "tick": 905,
+              "carry": {
+                "count": 31,
+                "hpRatio": 0.865
+              }
+            },
+            "tower": 0,
+            "base": 0
+          },
+          "red": {
+            "count": 43,
+            "summons": 4,
+            "contact": {
+              "tick": 1000,
+              "carry": {
+                "count": 29,
+                "hpRatio": 0.9327
+              }
+            },
+            "tower": 0,
+            "base": 0
+          },
+          "margin": -12,
+          "push": -3.3665
+        },
+        {
+          "spawnTick": 1050,
+          "end": 1649,
+          "blue": {
+            "count": 33,
+            "summons": 6,
+            "contact": {
+              "tick": 1192,
+              "carry": {
+                "count": 28,
+                "hpRatio": 0.8053
+              }
+            },
+            "tower": 0,
+            "base": 0
+          },
+          "red": {
+            "count": 32,
+            "summons": 1,
+            "contact": {
+              "tick": 1322,
+              "carry": {
+                "count": 26,
+                "hpRatio": 0.7552
+              }
+            },
+            "tower": 0,
+            "base": 0
+          },
+          "margin": 1,
+          "push": -2.8291
+        }
+      ],
+      "first": -5,
+      "fourth": 1,
+      "slope": -0.2,
+      "push": -2.8291,
+      "tower": 0,
+      "base": 0,
+      "netDamage": 0
+    },
+    {
+      "seed": 31,
+      "layout": "ranged",
+      "samples": [
+        {
+          "spawnTick": 150,
+          "end": 749,
+          "blue": {
+            "count": 17,
+            "summons": 9,
+            "contact": {
+              "tick": 425,
+              "carry": null
+            },
+            "tower": 0,
+            "base": 0
+          },
+          "red": {
+            "count": 17,
+            "summons": 0,
+            "contact": {
+              "tick": 425,
+              "carry": null
+            },
+            "tower": 0,
+            "base": 0
+          },
+          "margin": 0,
+          "push": -1.5963
+        },
+        {
+          "spawnTick": 450,
+          "end": 1049,
+          "blue": {
+            "count": 26,
+            "summons": 6,
+            "contact": {
+              "tick": 658,
+              "carry": {
+                "count": 23,
+                "hpRatio": 0.5387
+              }
+            },
+            "tower": 0,
+            "base": 0
+          },
+          "red": {
+            "count": 17,
+            "summons": 0,
+            "contact": {
+              "tick": 767,
+              "carry": {
+                "count": 17,
+                "hpRatio": 0.3477
+              }
+            },
+            "tower": 0,
+            "base": 0
+          },
+          "margin": 9,
+          "push": -0.3656
+        },
+        {
+          "spawnTick": 750,
+          "end": 1349,
+          "blue": {
+            "count": 22,
+            "summons": 0,
+            "contact": {
+              "tick": 982,
+              "carry": {
+                "count": 21,
+                "hpRatio": 0.4089
+              }
+            },
+            "tower": 0,
+            "base": 0
+          },
+          "red": {
+            "count": 13,
+            "summons": 0,
+            "contact": {
+              "tick": 1050,
+              "carry": {
+                "count": 11,
+                "hpRatio": 0.1721
+              }
+            },
+            "tower": 0,
+            "base": 0
+          },
+          "margin": 9,
+          "push": 0.1037
+        },
+        {
+          "spawnTick": 1050,
+          "end": 1649,
+          "blue": {
+            "count": 32,
+            "summons": 0,
+            "contact": {
+              "tick": 1258,
+              "carry": {
+                "count": 25,
+                "hpRatio": 0.545
+              }
+            },
+            "tower": 0,
+            "base": 0
+          },
+          "red": {
+            "count": 19,
+            "summons": 0,
+            "contact": {
+              "tick": 1360,
+              "carry": {
+                "count": 10,
+                "hpRatio": 0.1598
+              }
+            },
+            "tower": 0,
+            "base": 0
+          },
+          "margin": 13,
+          "push": 0.6039
+        }
+      ],
+      "first": 0,
+      "fourth": 13,
+      "slope": null,
+      "push": 0.6039,
+      "tower": 0,
+      "base": 0,
+      "netDamage": 0
+    },
+    {
+      "seed": 97,
+      "layout": "ranged",
+      "samples": [
+        {
+          "spawnTick": 150,
+          "end": 749,
+          "blue": {
+            "count": 19,
+            "summons": 0,
+            "contact": {
+              "tick": 466,
+              "carry": null
+            },
+            "tower": 0,
+            "base": 0
+          },
+          "red": {
+            "count": 19,
+            "summons": 0,
+            "contact": {
+              "tick": 466,
+              "carry": null
+            },
+            "tower": 0,
+            "base": 0
+          },
+          "margin": 0,
+          "push": -0.3819
+        },
+        {
+          "spawnTick": 450,
+          "end": 1049,
+          "blue": {
+            "count": 29,
+            "summons": 3,
+            "contact": {
+              "tick": 584,
+              "carry": {
+                "count": 28,
+                "hpRatio": 0.8353
+              }
+            },
+            "tower": 0,
+            "base": 0
+          },
+          "red": {
+            "count": 29,
+            "summons": 0,
+            "contact": {
+              "tick": 619,
+              "carry": {
+                "count": 30,
+                "hpRatio": 0.9961
+              }
+            },
+            "tower": 0,
+            "base": 0
+          },
+          "margin": 0,
+          "push": -0.7834
+        },
+        {
+          "spawnTick": 750,
+          "end": 1349,
+          "blue": {
+            "count": 34,
+            "summons": 4,
+            "contact": {
+              "tick": 899,
+              "carry": {
+                "count": 29,
+                "hpRatio": 0.8624
+              }
+            },
+            "tower": 0,
+            "base": 0
+          },
+          "red": {
+            "count": 36,
+            "summons": 1,
+            "contact": {
+              "tick": 929,
+              "carry": {
+                "count": 30,
+                "hpRatio": 0.9954
+              }
+            },
+            "tower": 0,
+            "base": 0
+          },
+          "margin": -2,
+          "push": -1.1528
+        },
+        {
+          "spawnTick": 1050,
+          "end": 1649,
+          "blue": {
+            "count": 38,
+            "summons": 8,
+            "contact": {
+              "tick": 1208,
+              "carry": {
+                "count": 29,
+                "hpRatio": 0.8633
+              }
+            },
+            "tower": 0,
+            "base": 0
+          },
+          "red": {
+            "count": 31,
+            "summons": 0,
+            "contact": {
+              "tick": 1220,
+              "carry": {
+                "count": 29,
+                "hpRatio": 0.84
+              }
+            },
+            "tower": 0,
+            "base": 0
+          },
+          "margin": 7,
+          "push": 0.0163
+        }
+      ],
+      "first": 0,
+      "fourth": 7,
+      "slope": null,
+      "push": 0.0163,
+      "tower": 0,
+      "base": 0,
+      "netDamage": 0
+    }
+  ]
+}

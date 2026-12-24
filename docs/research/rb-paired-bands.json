@@ -1,0 +1,671 @@
+{
+  "version": 1,
+  "rows": [
+    {
+      "id": "enemy_10026_vtzepl_2",
+      "tier": 3,
+      "single": -14.167,
+      "fourth": -21.3333
+    },
+    {
+      "id": "enemy_1050_lslime",
+      "tier": 3,
+      "single": 5.167,
+      "fourth": 5.1667
+    },
+    {
+      "id": "enemy_1114_rgrdmn_2",
+      "tier": 3,
+      "single": -15.833,
+      "fourth": -20
+    },
+    {
+      "id": "enemy_1162_magmot",
+      "tier": 3,
+      "single": 0.667,
+      "fourth": -3.3333
+    },
+    {
+      "id": "enemy_1225_dkmage",
+      "tier": 3,
+      "single": 4,
+      "fourth": -10.8333
+    },
+    {
+      "id": "enemy_1389_winbab_2",
+      "tier": 3,
+      "single": 6,
+      "fourth": -3.1667
+    },
+    {
+      "id": "enemy_2007_flwitch",
+      "tier": 3,
+      "single": -0.333,
+      "fourth": -2.8333
+    },
+    {
+      "id": "enemy_10118_ymgprc",
+      "tier": 3,
+      "single": 1.833,
+      "fourth": 0.3333
+    },
+    {
+      "id": "enemy_10163_mnctur_2",
+      "tier": 3,
+      "single": 1.667,
+      "fourth": -5.8333
+    },
+    {
+      "id": "enemy_1264_durgrd_2",
+      "tier": 3,
+      "single": 3.333,
+      "fourth": -4.1667
+    },
+    {
+      "id": "enemy_10067_ftsjc",
+      "tier": 3,
+      "single": 7,
+      "fourth": 2.6667
+    },
+    {
+      "id": "enemy_1175_dushdo_2",
+      "tier": 3,
+      "single": 1.667,
+      "fourth": -0.3333
+    },
+    {
+      "id": "enemy_1307_mhrhcr_2",
+      "tier": 3,
+      "single": -1.5,
+      "fourth": 9.6667
+    },
+    {
+      "id": "enemy_2015_csicem",
+      "tier": 3,
+      "single": -8.5,
+      "fourth": -5.3333
+    },
+    {
+      "id": "enemy_10089_hlsprt",
+      "tier": 3,
+      "single": -12.167,
+      "fourth": -19.8333
+    },
+    {
+      "id": "enemy_1017_defdrn",
+      "tier": 3,
+      "single": -0.833,
+      "fourth": -17.3333
+    },
+    {
+      "id": "enemy_10027_vtsk",
+      "tier": 4,
+      "single": -16.5,
+      "fourth": -10
+    },
+    {
+      "id": "enemy_10077_mpbarr_2",
+      "tier": 4,
+      "single": -4.833,
+      "fourth": 5.1667
+    },
+    {
+      "id": "enemy_10122_uacann_2",
+      "tier": 4,
+      "single": 4.667,
+      "fourth": 6.5
+    },
+    {
+      "id": "enemy_10229_agactr_2",
+      "tier": 4,
+      "single": -6,
+      "fourth": -4.8333
+    },
+    {
+      "id": "enemy_1103_wdkght_2",
+      "tier": 4,
+      "single": -11.5,
+      "fourth": -4.5
+    },
+    {
+      "id": "enemy_1104_lfkght_3",
+      "tier": 4,
+      "single": -6.333,
+      "fourth": -5.8333
+    },
+    {
+      "id": "enemy_1112_emppnt_2",
+      "tier": 4,
+      "single": 6.333,
+      "fourth": 4.5
+    },
+    {
+      "id": "enemy_1157_hymwr",
+      "tier": 5,
+      "single": -5.167,
+      "fourth": -24.6667
+    },
+    {
+      "id": "enemy_1172_dugago_2",
+      "tier": 4,
+      "single": 2.833,
+      "fourth": 3
+    },
+    {
+      "id": "enemy_1174_duholy_2",
+      "tier": 4,
+      "single": 1,
+      "fourth": 2
+    },
+    {
+      "id": "enemy_1184_cadkgt_3",
+      "tier": 4,
+      "single": 2.167,
+      "fourth": 9.6667
+    },
+    {
+      "id": "enemy_1207_sfji_2",
+      "tier": 4,
+      "single": -6.833,
+      "fourth": 3.3333
+    },
+    {
+      "id": "enemy_1209_sfden_2",
+      "tier": 4,
+      "single": 1.333,
+      "fourth": 10.1667
+    },
+    {
+      "id": "enemy_1225_dkmage_2",
+      "tier": 4,
+      "single": -8,
+      "fourth": -13.8333
+    },
+    {
+      "id": "enemy_1273_stmgun_2",
+      "tier": 4,
+      "single": -2,
+      "fourth": -5.6667
+    },
+    {
+      "id": "enemy_1275_dwlock_2",
+      "tier": 4,
+      "single": -7.5,
+      "fourth": -4.6667
+    },
+    {
+      "id": "enemy_1309_mhboar_2",
+      "tier": 4,
+      "single": 6.833,
+      "fourth": -7.3333
+    },
+    {
+      "id": "enemy_1321_wdarft",
+      "tier": 4,
+      "single": -13.667,
+      "fourth": -11.5
+    },
+    {
+      "id": "enemy_1363_spnshd_2",
+      "tier": 4,
+      "single": -2,
+      "fourth": -9.8333
+    },
+    {
+      "id": "enemy_1364_spnaxe_2",
+      "tier": 4,
+      "single": -7.833,
+      "fourth": 2.5
+    },
+    {
+      "id": "enemy_1427_lrnazg",
+      "tier": 4,
+      "single": -0.167,
+      "fourth": -21.5
+    },
+    {
+      "id": "enemy_1439_dslntf_2",
+      "tier": 4,
+      "single": -10.833,
+      "fourth": -2.3333
+    },
+    {
+      "id": "enemy_1503_talula",
+      "tier": 4,
+      "single": 2.667,
+      "fourth": 11.8333
+    },
+    {
+      "id": "enemy_1506_patrt",
+      "tier": 5,
+      "single": 2,
+      "fourth": -39
+    },
+    {
+      "id": "enemy_1507_mephi",
+      "tier": 5,
+      "single": -9.333,
+      "fourth": -20.1667
+    },
+    {
+      "id": "enemy_1508_faust",
+      "tier": 4,
+      "single": -7.833,
+      "fourth": 2.5
+    },
+    {
+      "id": "enemy_1509_mousek",
+      "tier": 4,
+      "single": 0,
+      "fourth": -0.3333
+    },
+    {
+      "id": "enemy_1510_frstar2",
+      "tier": 4,
+      "single": -8,
+      "fourth": 5
+    },
+    {
+      "id": "enemy_1511_mdrock",
+      "tier": 4,
+      "single": 7.333,
+      "fourth": -2.3333
+    },
+    {
+      "id": "enemy_1512_mcmstr",
+      "tier": 4,
+      "single": 2.833,
+      "fourth": 6.8333
+    },
+    {
+      "id": "enemy_1513_dekght",
+      "tier": 4,
+      "single": 0.5,
+      "fourth": 0.3333
+    },
+    {
+      "id": "enemy_1514_smephi",
+      "tier": 5,
+      "single": -7.167,
+      "fourth": -17.1667
+    },
+    {
+      "id": "enemy_1516_jakill",
+      "tier": 4,
+      "single": 6.333,
+      "fourth": -9.1667
+    },
+    {
+      "id": "enemy_1517_xi",
+      "tier": 4,
+      "single": 5.833,
+      "fourth": 9.1667
+    },
+    {
+      "id": "enemy_1525_blkswb",
+      "tier": 4,
+      "single": -4.833,
+      "fourth": 1.8333
+    },
+    {
+      "id": "enemy_1528_manfri",
+      "tier": 4,
+      "single": 6.5,
+      "fourth": 7.8333
+    },
+    {
+      "id": "enemy_1535_wlfmster",
+      "tier": 4,
+      "single": 13.167,
+      "fourth": 5
+    },
+    {
+      "id": "enemy_1539_reid",
+      "tier": 4,
+      "single": -6,
+      "fourth": -6
+    },
+    {
+      "id": "enemy_1546_cliff",
+      "tier": 4,
+      "single": -7.833,
+      "fourth": -6.3333
+    },
+    {
+      "id": "enemy_1547_blord",
+      "tier": 6,
+      "single": 12.333,
+      "fourth": 18.1667
+    },
+    {
+      "id": "enemy_1557_trcerb",
+      "tier": 4,
+      "single": 10.167,
+      "fourth": 10.8333
+    },
+    {
+      "id": "enemy_1571_mirbst",
+      "tier": 4,
+      "single": -7.333,
+      "fourth": -8.8333
+    },
+    {
+      "id": "enemy_1580_mnchrn",
+      "tier": 4,
+      "single": -2,
+      "fourth": -14.3333
+    },
+    {
+      "id": "enemy_1588_ubbphw",
+      "tier": 4,
+      "single": -2,
+      "fourth": 6.3333
+    },
+    {
+      "id": "enemy_1603_hlystp2",
+      "tier": 5,
+      "single": 1,
+      "fourth": -25.3333
+    },
+    {
+      "id": "enemy_2003_rockman",
+      "tier": 4,
+      "single": -3.833,
+      "fourth": 7.5
+    },
+    {
+      "id": "enemy_2006_flsnip",
+      "tier": 4,
+      "single": -2,
+      "fourth": -3.6667
+    },
+    {
+      "id": "enemy_2008_flking",
+      "tier": 5,
+      "single": 3.833,
+      "fourth": -30.5
+    },
+    {
+      "id": "enemy_2032_syboy2",
+      "tier": 4,
+      "single": 2.667,
+      "fourth": 3.3333
+    },
+    {
+      "id": "enemy_2037_sygirl",
+      "tier": 5,
+      "single": 2.833,
+      "fourth": -38.6667
+    },
+    {
+      "id": "enemy_2038_sydonq",
+      "tier": 5,
+      "single": -3.167,
+      "fourth": -26.8333
+    },
+    {
+      "id": "enemy_2039_syskad",
+      "tier": 6,
+      "single": 5.667,
+      "fourth": 20.8333
+    },
+    {
+      "id": "enemy_2052_smgia",
+      "tier": 4,
+      "single": -2.167,
+      "fourth": -5
+    },
+    {
+      "id": "enemy_2071_skzdny",
+      "tier": 4,
+      "single": 2.167,
+      "fourth": -12
+    },
+    {
+      "id": "enemy_2075_skgly2",
+      "tier": 4,
+      "single": -9.833,
+      "fourth": -2.6667
+    },
+    {
+      "id": "enemy_2080_skzlwy",
+      "tier": 5,
+      "single": 0.333,
+      "fourth": -36.8333
+    },
+    {
+      "id": "enemy_2082_skzdd",
+      "tier": 5,
+      "single": 8.167,
+      "fourth": 5.8333
+    },
+    {
+      "id": "enemy_2085_skzjxd",
+      "tier": 4,
+      "single": 8,
+      "fourth": 6.6667
+    },
+    {
+      "id": "enemy_2089_skzjkl",
+      "tier": 4,
+      "single": 14,
+      "fourth": 3
+    },
+    {
+      "id": "enemy_2111_dyyrz2",
+      "tier": 4,
+      "single": -4,
+      "fourth": -6.1667
+    },
+    {
+      "id": "enemy_2112_dyhlgy",
+      "tier": 4,
+      "single": -5.167,
+      "fourth": 3
+    },
+    {
+      "id": "enemy_2124_dyjsfg",
+      "tier": 5,
+      "single": -6.167,
+      "fourth": -23.6667
+    },
+    {
+      "id": "enemy_2126_dycyue",
+      "tier": 4,
+      "single": 3.167,
+      "fourth": -11.8333
+    },
+    {
+      "id": "enemy_2139_shdbj2",
+      "tier": 4,
+      "single": 7.167,
+      "fourth": 1.1667
+    },
+    {
+      "id": "enemy_2141_shsgz2",
+      "tier": 4,
+      "single": 0.667,
+      "fourth": 7.6667
+    },
+    {
+      "id": "enemy_2145_cadejo",
+      "tier": 4,
+      "single": 2.5,
+      "fourth": -3
+    },
+    {
+      "id": "enemy_2150_shchmr",
+      "tier": 5,
+      "single": 4.333,
+      "fourth": -25.6667
+    },
+    {
+      "id": "enemy_3002_ftrtal",
+      "tier": 4,
+      "single": 7.333,
+      "fourth": -1.3333
+    },
+    {
+      "id": "enemy_7002_veingd_2",
+      "tier": 4,
+      "single": 0.333,
+      "fourth": 6.8333
+    },
+    {
+      "id": "enemy_7012_wilder",
+      "tier": 4,
+      "single": -1.333,
+      "fourth": 6.6667
+    },
+    {
+      "id": "enemy_8010_mcnist_3",
+      "tier": 5,
+      "single": 3.167,
+      "fourth": -23
+    },
+    {
+      "id": "rb_op_wisdel",
+      "tier": 6,
+      "single": 8.667,
+      "fourth": 22.8333
+    },
+    {
+      "id": "rb_op_logos",
+      "tier": 5,
+      "single": 7.667,
+      "fourth": -32.5
+    },
+    {
+      "id": "rb_op_thorn2",
+      "tier": 6,
+      "single": 8.167,
+      "fourth": 15.6667
+    },
+    {
+      "id": "rb_op_sbell2",
+      "tier": 4,
+      "single": 12,
+      "fourth": -13.8333
+    },
+    {
+      "id": "rb_op_glady",
+      "tier": 4,
+      "single": -1.333,
+      "fourth": 4.1667
+    },
+    {
+      "id": "rb_op_kalts2",
+      "tier": 5,
+      "single": -7.833,
+      "fourth": 12.5
+    },
+    {
+      "id": "rb_op_rosmon",
+      "tier": 4,
+      "single": 6.167,
+      "fourth": 3.5
+    },
+    {
+      "id": "rb_op_amgoat",
+      "tier": 4,
+      "single": -7.667,
+      "fourth": 3
+    },
+    {
+      "id": "rb_op_agoat2",
+      "tier": 5,
+      "single": 4,
+      "fourth": -7.5
+    },
+    {
+      "id": "rb_op_hsgma2",
+      "tier": 6,
+      "single": 7.667,
+      "fourth": 13
+    },
+    {
+      "id": "rb_op_shu",
+      "tier": 6,
+      "single": 7.667,
+      "fourth": 3.1667
+    },
+    {
+      "id": "rb_op_mantra",
+      "tier": 6,
+      "single": 10.833,
+      "fourth": 21
+    },
+    {
+      "id": "rb_op_demkni",
+      "tier": 5,
+      "single": -2.833,
+      "fourth": -30.8333
+    },
+    {
+      "id": "rb_op_clemnt",
+      "tier": 5,
+      "single": -1.833,
+      "fourth": -39.1667
+    },
+    {
+      "id": "rb_op_oxi",
+      "tier": 5,
+      "single": -2.833,
+      "fourth": -34
+    },
+    {
+      "id": "rb_op_monstr",
+      "tier": 5,
+      "single": 0.333,
+      "fourth": -11
+    },
+    {
+      "id": "rb_op_huang",
+      "tier": 4,
+      "single": -0.667,
+      "fourth": -1.8333
+    },
+    {
+      "id": "rb_op_closur",
+      "tier": 6,
+      "single": 5.333,
+      "fourth": 16.8333
+    },
+    {
+      "id": "rb_op_yato2",
+      "tier": 5,
+      "single": -5,
+      "fourth": -38.1667
+    },
+    {
+      "id": "rb_op_phenxi",
+      "tier": 5,
+      "single": -2.5,
+      "fourth": -20.3333
+    },
+    {
+      "id": "rb_op_haruka",
+      "tier": 6,
+      "single": 13.167,
+      "fourth": 21.1667
+    },
+    {
+      "id": "rb_op_aglna2",
+      "tier": 6,
+      "single": 4,
+      "fourth": 17.3333
+    },
+    {
+      "id": "rb_op_ela",
+      "tier": 5,
+      "single": 5.833,
+      "fourth": -18.3333
+    },
+    {
+      "id": "rb_op_mostma",
+      "tier": 5,
+      "single": -0.833,
+      "fourth": -31.6667
+    }
+  ]
+}

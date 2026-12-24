@@ -1,0 +1,266 @@
+:root {
+  /* 1rem = 100 design pixels at 1920×1080. Keep field picking in CSS client coordinates. */
+  font-size: max(100px, min(100vw / 19.2, 100dvh / 10.8));
+  /* --- Surface & Obsidian Glass --- */
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+  --rb-warning: #ffb252;
+  --rb-danger: #ff8176;
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --rb-bg-void: #0a0e14;
+  --rb-bg-floor-dark: #121720;
+  --rb-surface-glass: rgba(14, 19, 25, 0.78);
+  --rb-surface-panel: rgba(10, 14, 19, 0.90);
+  --rb-surface-elevated: rgba(20, 27, 38, 0.92);
+  --rb-surface-hover: rgba(255, 255, 255, 0.06);
+  --rb-blur-md: blur(0.14rem);
+  --rb-blur-lg: blur(0.2rem);
+
+  /* --- Borders & Tactical Hairlines --- */
+  --rb-border-subtle: rgba(255, 255, 255, 0.09);
+  --rb-border-default: rgba(255, 255, 255, 0.14);
+  --rb-border-strong: rgba(255, 255, 255, 0.28);
+  --rb-radius-xs: 0.1rem;
+  --rb-radius-sm: 0.12rem;
+  --rb-radius-md: 0.16rem;
+
+  /* --- Typography --- */
+  --rb-shadow: 0 0.24rem 0.64rem rgba(0, 0, 0, .65);
+  --rb-font-sans: "Noto Sans SC", "HarmonyOS Sans SC", "PingFang SC", "Microsoft YaHei", "Noto Sans JP", "Yu Gothic", "Noto Sans KR", "Malgun Gothic", "Noto Sans TC", "Microsoft JhengHei", "Inter", system-ui, sans-serif;
+  --rb-font-mono: "JetBrains Mono", "DIN Alternate", "Roboto Mono", Consolas, ui-monospace, monospace;
+  --rb-text-primary: #f1f5f9;
+  --rb-text-secondary: #94a3b8;
+  --rb-text-muted: #64748b;
+
+  /* --- Semantic & Accent Palette --- */
+  --rb-accent: #2ce5b5;           /* 卫戍协议主交互青（高对比唯一焦距） */
+  --rb-accent-dim: rgba(44, 229, 181, 0.16);
+  --rb-accent-glow: 0 0 0.18rem rgba(44, 229, 181, 0.28);
+  --rb-lime-cta: #d9f93d;         /* 可选生息演算高能荧光青柠点缀 */
+  --rb-gold: #f5b942;             /* 水晶资源 / 卫戍杯数琥珀金 */
+  --rb-gold-dim: rgba(245, 185, 66, 0.16);
+  --rb-blue: #38bdf8;             /* 蓝方阵营 */
+  --rb-blue-dim: rgba(56, 189, 248, 0.16);
+  --rb-red: #f05252;              /* 红方阵营 */
+  --rb-red-dim: rgba(240, 82, 82, 0.16);
+
+  --rb-tier-1: #ffffff;
+  --rb-tier-2: #4ade80;
+  --rb-tier-3: #38bdf8;
+  --rb-tier-4: #f87171;
+  --rb-tier-5: #facc15;
+  --rb-tier-6: #cc95ff;
+
+  /* --- Damage Type Colors (对齐现有作战统计) --- */
+  --rb-dmg-phys: #f59e0b;
+  --rb-dmg-arts: #38bdf8;
+  --rb-dmg-true: #f87171;
+  --rb-dmg-elem: #c084fc;
+
+  /* --- Z-Index Layers --- */
+  --rb-z-vignette: 10;
+  --rb-z-hud: 30;
+  --rb-z-subtray: 40;
+  --rb-z-drawer: 60;
+  --rb-z-modal: 80;
+  --rb-z-toast: 100;
+}
+
+/* 等宽数字工具类：所有计时/血量/水晶/杯数/DPS 强制挂载 */
+.rb-num {
+  font-family: var(--rb-font-mono);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.01em;
+}
+
+
+.tactical-grid {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image: linear-gradient(90deg, #ffffff08 1px, transparent 1px),
+    linear-gradient(#ffffff08 1px, transparent 1px);
+  background-size: 0.48rem 0.48rem;
+}
+.rb-glass-panel, .rb-glass-pill, .rb-btn-secondary {
+  background: var(--rb-surface-glass);
+  border: 1px solid #ffffff1c;
+  backdrop-filter: var(--rb-blur-md);
+  border-radius: var(--rb-radius-sm);
+  box-shadow: inset 0 1px #ffffff04, 0 4px 0.16rem #0002;
+}
+.rb-glass-pill, .rb-btn-secondary, .rb-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.09rem;
+  transition: border-color .18s, color .18s, background .18s, filter .18s, transform .18s;
+}
+.rb-btn-secondary, .rb-btn-primary {
+  padding-inline: 0.18rem;
+  height: 0.44rem;
+  color: #e2e8f0;
+  font: 600 0.14rem var(--rb-font-sans);
+  cursor: pointer;
+}
+@media (hover: hover) and (pointer: fine) {
+  .rb-glass-pill:enabled:hover, .rb-btn-secondary:hover {
+    border-color: var(--rb-border-strong);
+    background-color: #19212bef;
+    color: white;
+  }
+}
+.rb-btn-primary {
+  background: var(--rb-accent);
+  color: #0a0d10;
+  border: 1px solid #ffffff26;
+  border-radius: var(--rb-radius-sm);
+  font-weight: 800;
+  letter-spacing: .04em;
+  box-shadow: 0 0.06rem 0.3rem #2ce5b514;
+}
+@media (hover: hover) and (pointer: fine) {
+  .rb-btn-primary:enabled:hover { filter: brightness(1.08); }
+}
+
+.rb-btn-primary:disabled { color: #94a3b8; background: #94a3b823; box-shadow: none; cursor: default; }
+.rb-brackets { border-top-left-radius: 0 !important; border-bottom-right-radius: 0 !important; position: relative; --bracket: rgba(44,229,181,.65); }
+.rb-brackets.RED { --bracket: rgba(240,82,82,.65); }
+.rb-brackets::before, .rb-brackets::after {
+  content: "";
+  position: absolute;
+  inset: auto;
+  width: 0.07rem;
+  height: 0.07rem;
+  border: solid var(--bracket);
+  background: none;
+  z-index: 3;
+  pointer-events: none;
+}
+.rb-brackets::before { top: 0; left: 0; border-width: 1px 0 0 1px; }
+.rb-brackets::after { bottom: 0; right: 0; border-width: 0 1px 1px 0; }
+.glass-panel-deep, .modal__box.rb-glass-modal {
+  background: var(--rb-surface-panel);
+  backdrop-filter: var(--rb-blur-lg);
+  border: 1px solid var(--rb-border-default);
+  border-radius: var(--rb-radius-md);
+  box-shadow: var(--rb-shadow);
+}
+.rb-toast, .toast {
+  position: fixed;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: var(--rb-z-toast);
+  padding: 0.09rem 0.18rem;
+  background: var(--rb-surface-panel);
+  backdrop-filter: var(--rb-blur-md);
+  border: 1px solid #2ce5b565;
+  border-radius: 0.99rem;
+  color: white;
+  font-size: 0.13rem;
+  pointer-events: none;
+}
+
+.rb-portrait:not([hidden]) {
+  position: fixed; inset: 0; z-index: 2147483647; display: grid; place-content: center;
+  justify-items: center; gap: .28rem; padding: .28rem; text-align: center;
+  background: radial-gradient(ellipse at center, #13272c, #080d13 70%);
+  font: .2rem var(--rb-font-sans); color: #f0f9ff; touch-action: none;
+}
+.rb-portrait svg { width: .76rem; fill: none; stroke: var(--rb-accent); stroke-width: 3; stroke-linejoin: round; stroke-linecap: round; }
+
+html.rb-hand, html.rb-hand body, html.rb-hand body * { cursor: none !important; }
+.rb-hand-canvas {
+  position: fixed; inset: auto; top: 0; left: 0; margin: 0; padding: 0; border: 0;
+  pointer-events: none; background: transparent; z-index: 2147483647; will-change: transform;
+}
+.rb-hand-canvas.hot { filter: drop-shadow(0 1px 3px #2ce5b590); }
+
+/* Feather only artwork. Keep controls, team borders and text outside the mask. */
+:where(.rb-hero .rb-illustration, .rb-room-slot .rb-illustration, .settle-image, .personal-art,
+  .rb-id-photo img, .seat-info img, .bf-team article div > img, .settle-id img) {
+  mask-image:
+    linear-gradient(to right, transparent, black var(--art-fade-x, 8%),
+      black calc(100% - var(--art-fade-right, 8%)), transparent),
+    linear-gradient(to bottom, transparent, black var(--art-fade-y, 8%),
+      black calc(100% - var(--art-fade-bottom, 8%)), transparent);
+  mask-composite: intersect;
+}
+.rb-hero .rb-illustration { --art-fade-bottom: 20%; }
+.rb-room-slot .rb-illustration, .settle-image { --art-fade-bottom: 16%; }
+
+.commander-avatar {
+  display: block; position: relative; overflow: hidden; container-type: inline-size;
+  isolation: isolate; pointer-events: none; aspect-ratio: 1;
+  background: radial-gradient(ellipse, #389c90 0%, #174840 47%, #091316 78%);
+}
+.commander-avatar > img {
+  position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain;
+  filter: saturate(.82) brightness(1.12);
+  mask-image: radial-gradient(ellipse, black 48%, #000b 67%, transparent 84%);
+}
+.commander-avatar::after {
+  content: ''; position: absolute; inset: 0;
+  background: repeating-linear-gradient(#80ffed16 0 1px, transparent 1px 3px, #00161929 3px 4px),
+    linear-gradient(#38ffcf0c, #23ecc51a 65%, #061c2388);
+}
+.commander-avatar > span {
+  position: absolute; left: 5%; top: 4%; color: #b2ffebe0; opacity: .6;
+  font: 600 4.6cqw/1 var(--rb-font-mono); letter-spacing: .09em; text-shadow: 0 1px 3px #001;
+}
+.commander-avatar > span:last-child { top: auto; bottom: 4%; }
+@container (max-width: 159px) {
+  .commander-avatar > span { display: none; }
+}
+
+:is(.rb-hub,.rb-room,.rb-briefing,.laneDraft,.hud,.settlement) { font-variant-numeric: tabular-nums; }
+:root:lang(ja) { --rb-font-sans: "Noto Sans JP", "Yu Gothic", system-ui, sans-serif; }
+:root:lang(ko) { --rb-font-sans: "Noto Sans KR", "Malgun Gothic", system-ui, sans-serif; }
+:root:lang(zh-TW) { --rb-font-sans: "Noto Sans TC", "Microsoft JhengHei", system-ui, sans-serif; }
+.commander-avatar[data-missing]::before {
+  content: ''; position: absolute; inset: 20%; border: 2px solid #cedee7; transform: rotate(45deg) scale(.7);
+}
+:where(.rb-hub,.rb-room,.rb-briefing,.laneDraft,.hud,.settlement,.rb-drawer) :focus-visible {
+  outline: 2px solid #fff !important;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 5px #07121c !important;
+}
+:is(.rb-btn-primary,.rb-btn-secondary) > span { display: inline-block; transition: transform 100ms var(--ease-out); }
+html:not(.rb-reduce-motion) :is(.rb-btn-primary,.rb-btn-secondary):enabled:active:not(:focus-visible) > span {
+  transform: scale(.97); transition-duration: 160ms;
+}
+.rb-gauge { display: block; overflow: hidden; background: #ffffff20; border-radius: 1rem; }
+.rb-gauge i { display: block; width: 100%; height: 100%; background: currentColor; transform-origin: left; }
+
+.rb-drawer.rb-drawer {
+  overflow: hidden; animation: none; visibility: visible; transition: none;
+}
+.rb-drawer.rb-drawer > aside {
+  transform: translateX(0); transition: transform 250ms var(--ease-drawer); animation: none;
+}
+.rb-drawer.rb-drawer[data-open=false] {
+  visibility: hidden; transition: visibility 0s 200ms;
+  pointer-events: none; background: transparent; backdrop-filter: none;
+}
+.rb-drawer[data-open=false] > aside {
+  transform: translateX(100%); transition-duration: 200ms; pointer-events: none; box-shadow: none;
+}
+html.rb-reduce-motion *,
+html.rb-reduce-motion *::before,
+html.rb-reduce-motion *::after {
+  transition: none !important; animation: none !important;
+}
+html.rb-reduce-motion .cards button.active { transform: none !important; }
+@media (hover: hover) and (pointer: fine) {
+  html.rb-reduce-motion .rb-entries button:hover i,
+  html.rb-reduce-motion .settle-card:hover .settle-art { transform: none !important; }
+}
+
+.rb-orbits { position: absolute; height: auto; overflow: visible; pointer-events: none; }
+.rb-orbits .orbit-cw, .rb-orbits .orbit-ccw {
+  transform-box: view-box;
+  transform-origin: center;
+  animation: rb-orbit 46s linear infinite;
+}
+.rb-orbits .orbit-ccw { animation-duration: 34s; animation-direction: reverse; }
+@keyframes rb-orbit { to { transform: rotate(360deg); } }
